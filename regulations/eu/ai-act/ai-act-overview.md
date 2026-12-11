@@ -68,6 +68,17 @@ The general date is still stated as 2 August 2026, but the original high-risk ti
 - **In scope**: life-insurance underwriting from applicant data (age, health, family history, lifestyle, occupation) and mortality tables; predicting a risk group's expected medical cost to set its premium.
 - **Out of scope**: **claims management** (validity of a claim, amount to pay, validating claimant data); **product design** that does not assess an individual's risk profile.
 
+**Art. 6(3) filter — the four conditions with examples (general part, para. 76–112; Service Desk "Horizontal issues")**
+- **Effect**: if the filter applies, the system is not high-risk — **neither provider nor deployer** Chapter III obligations apply. It rests on the **provider's documented self-assessment**, made before placing on the market or putting into service.
+- **(a) Narrow procedural task**: sorting applications into predefined categories without evaluating suitability; scanning, OCR, filing into fixed folders and flagging exact duplicates — as long as it doesn't rank, filter out, hide, label documents as more or less useful or suggest next steps; flagging incomplete forms for return.
+- **(b) Improving a completed human activity**: flagging errors or contradictions in **finalised** human work (quality assurance), mapping conclusions to evidence, converting validated content for accessibility. **Not** (b): proposing a **substantially different** solution.
+- **(c) Detecting patterns or deviations** in **past** decisions for quality assurance, without proposing outcomes on live cases or appraising staff.
+- **(d) Preparatory task**: before the assessment, very low impact on it — indexing, searching, processing, linking (recital 53); decisive factor is the task's role and proximity to the final decision (para. 104–107). Service Desk example: pointing the human to relevant legal provisions, jurisdiction and internal guidelines without analysing the case.
+- **Profiling still blocks the filter**: a system detecting deviations in recruitment decisions **while evaluating the recruiters' personal characteristics** profiles them → no filter. A customs risk tool assessing consignments, not persons, is not profiling.
+
+**"On behalf of" — AML for obliged entities (general part)**
+- An entity deploying an AML system **to meet its own AML obligations** acts **on its own behalf**, not on behalf of law-enforcement authorities → **not** high-risk under Annex III **point 6** (law enforcement). (It can still be 5(b) if also intended for credit scoring — see above.)
+
 **Art. 6(3) in practice — assistant-type tools (Service Desk examples, Annex III point 5)**
 - **Filter applies** (narrow procedural / preparatory, Art. 6(3)(a), (d)), as long as a human reviews the output and the tool doesn't evaluate the person: a chatbot answering **factual** questions (e.g. the applicant's age); **summarising** reports; **translating** applications; speech-to-text **summaries** checked by the case handler who was present.
 - **Stays high-risk**: a chatbot giving **personalised legal answers** that materially influence the eligibility decision; a tool **flagging** applications as possibly fraudulent when the flag decides further scrutiny, delay or refusal; prioritisation tools.

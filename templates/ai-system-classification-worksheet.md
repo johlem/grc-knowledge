@@ -60,6 +60,8 @@ Not high-risk only if **no significant risk of harm** to health, safety or funda
 | (c) Detects patterns/deviations in prior human decisions, not replacing/influencing them without proper human review | |
 | (d) Preparatory task for an Annex III assessment | |
 
+**Per condition (draft guidelines):** (a) sorting, OCR, filing, duplicate or incomplete-form flagging — no ranking, hiding or next-step suggestions; (b) flagging errors in *finalised* human work — not proposing a substantially different solution; (c) analysing *past* decisions for quality assurance — not live cases or staff appraisal; (d) indexing, searching, linking before the assessment, with very low impact on it.
+
 **Examples (AI Act Service Desk, Annex III point 5):** filter applies to a chatbot giving factual answers, report summarisation, translation, speech-to-text summaries — when a human reviews the output. It does **not** apply to a chatbot giving personalised legal answers that drive the decision, or to fraud-flagging that decides further scrutiny.
 
 **Override:** a system that performs **profiling of natural persons** is always high-risk (Art. 6(3), last subparagraph). Profiling = automated processing **of personal data** to **evaluate personal aspects** (all three needed — draft guidelines para. 110–112). A credit score is profiling; a local chatbot that doesn't evaluate people isn't.
