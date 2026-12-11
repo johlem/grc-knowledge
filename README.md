@@ -1,0 +1,29 @@
+# grc-knowledge
+
+Cybersecurity law & GRC knowledge base: regulations, standards and compliance notes (DORA, NIS2, GDPR, AI Act, ISO 27001…).
+
+Companion repos: `blueteam-knowledge` · `redteam-knowledge`.
+
+## Structure
+
+| Folder | Content |
+|---|---|
+| [`regulations/eu/`](regulations/eu/) | EU regulations and directives: DORA, NIS2, GDPR, AI Act, Cyber Resilience Act |
+| [`regulations/luxembourg/`](regulations/luxembourg/) | Luxembourg: CSSF circulars and national laws |
+| [`standards/`](standards/) | Standards and frameworks: ISO 27001/27002, ISO 22301, ISO 42001, NIST |
+| [`mappings/`](mappings/) | Cross-references between texts (e.g. DORA ↔ ISO 27001 controls) |
+| [`templates/`](templates/) | Note template and reusable GRC templates |
+| [`sources/`](sources/) | Index of official sources and reference documents |
+| [`GLOSSARY.md`](GLOSSARY.md) | GRC and legal vocabulary |
+
+## Conventions
+
+- Language: English.
+- One note per topic, self-contained: every term is explained on the spot or in the glossary. Links to other notes are welcome but never required.
+- Every note starts with the metadata block from [`templates/note-template.md`](templates/note-template.md).
+- File names: lowercase, hyphens, no numbering (e.g. `dora-ict-incident-reporting.md`).
+- Always cite the official source (article, paragraph, version/date). Laws change: record the date of the version you used.
+
+## Disclaimer
+
+Personal study notes. Not legal advice. Always check the official, current text.
