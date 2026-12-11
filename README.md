@@ -51,12 +51,16 @@ Personal study notes. Not legal advice. Always check the official, current text.
 
 ## License
 
+**Free to use, not for sale.** Own content (notes, data, tools, scripts) is licensed under [CC BY-NC 4.0](LICENSE), with an [extra permission](LICENSE-PERMISSIONS.md) that lets **any organisation use and modify it internally** for its own compliance, risk and security work. Credit the source; don't sell it or put it in a paid product or service.
+
 | Content | License |
 |---|---|
-| Notes, mappings, checklists, templates (everything not listed below) | [CC BY 4.0](LICENSE) — reuse freely, with credit to Johnny Lemarquis / JOHLEM |
-| [`scripts/`](scripts/) | [MIT](scripts/LICENSE) |
+| Notes, mappings, checklists, templates, `data/` (except `data/imported/`), `tools/`, `scripts/` | [CC BY-NC 4.0](LICENSE) + [internal-use permission](LICENSE-PERMISSIONS.md) — credit: Johnny Lemarquis (JOHLEM) |
 | [`texts/eu/`](texts/eu/) | © European Union, EUR-Lex reuse terms — see [`texts/eu/LICENSE.md`](texts/eu/LICENSE.md) |
 | [`texts/lu/`](texts/lu/) | Official Luxembourg legislation (Legilux) — see [`texts/lu/LICENSE.md`](texts/lu/LICENSE.md) |
 | [`texts/ecb/`](texts/ecb/) | © ECB — educational, non-commercial reproduction with source acknowledged — see [`texts/ecb/LICENSE.md`](texts/ecb/LICENSE.md) |
+| [`data/imported/ciso-assistant/`](data/imported/ciso-assistant/) | AGPLv3 (packaged by intuitem, CISO Assistant community) |
+
+Commits before 2026-12-11 were published under CC BY 4.0 (notes) and MIT (scripts); copies obtained then stay under those terms.
 
 ISO/IEC standards are not included: they are copyrighted and must be bought from ISO.
