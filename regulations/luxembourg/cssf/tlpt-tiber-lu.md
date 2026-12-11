@@ -55,6 +55,58 @@ Luxembourg runs threat-led penetration testing as a **joint BCL–CSSF programme
 - The CSSF is the TLPT authority for entities it supervises (CSSF page "ICT and cyber risk – for DORA entities", not stored).
 - For **ECB-supervised significant institutions**, research reported an ECB TIBER-EU SSM implementation guide applies to mandatory TLPT — **not stated in the TIBER-LU document; to verify** against ECB/CSSF sources.
 
+## Authority oversight — who decides what
+
+The **TIBER Cyber Team (TCT)** oversees; it does **not** run the test. The entity (control team) owns planning, risk controls and outcomes. For each test the TCT appoints a **test manager** (and alternate) who acts for the authority.
+
+### Approval and validation gates (RTS 2025/1190 Art. 8–13, checked)
+
+| Deliverable | Authority action | When |
+|---|---|---|
+| TLPT initiation pack (charter, high-level plan, control-team lead, tester choice, channels, code name) | **Validate** if complete and fit for an effective test | Within 3 months of notification |
+| Control-team composition (and changes) | **Validate** if adequate | After initiation |
+| Use of internal testers | **Approve** (DORA Art. 27(2)(a)) | Before testing |
+| Scope specification | **Management body approves first**, then the authority **approves** | Within 6 months of notification |
+| Targeted threat-intelligence report | **Approve** | Before the red-team plan |
+| Red-team test plan | **Approve** | Before active testing |
+| Changes to the plan (timeline, scope, targets, flags) | **Approve** — control-team lead + test managers | During testing |
+| Added or adapted leg-ups | **Approve** — control team + test managers | During testing |
+| Measures to continue secretly after detection | **Validate** (test managers) | If detected |
+| Limited purple teaming instead of continuing (exceptional risk) | **Prior validation** | Last resort |
+| Test summary report (Annex VII; non-sensitive version on request) | **Approve** | Within 8 weeks of the notice that the red- and blue-team reports are complete |
+| Remediation plan + Art. 26(6) documentation | To the TLPT authority (and competent authority if different) | Same 8 weeks (Art. 13) |
+
+**Not approval gates (checked):**
+- **Risk assessment and risk-management measures**: the control team must **consult** the test managers before testing and **revise** them if the authority finds them inadequate (Art. 8(10)).
+- **Red- and blue-team reports**: assessed for completeness against Annexes V and VI; the authority's notice starts the 8-week clock (Art. 12(7)).
+- **Weekly progress reports**: monitoring only.
+- **Provider selection**: the control team selects and documents compliance; it sends evidence to the test managers **before contracting** and **must not contract** if the authority considers a provider non-compliant (Art. 8(11)).
+
+**Closure (checked):** red-team report within 4 weeks of the end of active testing; **replay and purple teaming within 10 weeks**; mutual feedback between control team, blue team, testers and TI provider — test managers **may** give feedback (Art. 12).
+
+**Cross-border (checked):** host-country TLPT authorities have **20 working days** to decide whether to take part.
+
+### TLPT providers (RTS Art. 7(1), DORA Art. 27, checked)
+
+| Requirement | Threat-intelligence provider | External testers |
+|---|---|---|
+| Always external? | **Yes** (DORA Art. 27(2)(c), RTS definition) | Yes, by definition |
+| CVs and certifications to recognised market standards | ✓ | ✓ |
+| Professional indemnity insurance (misconduct, negligence) | ✓ | ✓ |
+| References | ≥ **3** | ≥ **5** |
+| Team | Manager **5 years** in TI + ≥ 1 member **2 years** | Manager **5 years** + ≥ **2** testers with **2 years** each |
+| Previous assignments (combined) | ≥ **3** | ≥ **5** |
+| Independence | No simultaneous blue-team or conflicting work for the entity or in-scope third parties; **separated from and not reporting to** the same company's red team | Not employed by a TI provider doing blue-team work for in-scope parties |
+
+- **Exception (Art. 7(2))**: a provider missing some requirements only in exceptional circumstances with documented risk mitigation — the authority can still block contracting.
+- No CSSF/BCL approved-vendor list; the TCT doesn't recommend suppliers.
+
+### Test manager role and attestation (TIBER-EU 2025, not stored)
+- Sector, cyber and project-management experience; must be able to challenge testers; approvals count as **authority decisions**.
+- TIBER-EU strongly encourages test-manager roles to be held by people **not** doing day-to-day supervision of that entity.
+- The test manager may **refuse TIBER recognition** if the test isn't run properly → no attestation, no mutual recognition.
+- **Attestation** (DORA Art. 26(7) for TLPT): issued after the test summary report and remediation plan are approved; records dates, critical functions in and out of scope, entities and third parties involved, internal testers used or not, provider compliance, length of active testing, authorities involved, documents examined.
+
 ## What an auditor / regulator expects
 - If notified: the notification, the preparation pack (charter, control team, tester choice), scope specification, approved TI report and red-team plan, closure reports, purple-team record, remediation plan within 8 weeks, Art. 26(6) documentation, and the attestation.
 - Tester due diligence against DORA Art. 27; for internal testers, authority approval and the RTS conditions.
@@ -66,6 +118,9 @@ Luxembourg runs threat-led penetration testing as a **joint BCL–CSSF programme
 - Using internal testers without approval, or not switching to external testers every three tests; significant credit institutions: external only.
 - Letting the blue team learn about the test early.
 - Missing the 8-week remediation deadline after closure.
+- Signing with a TI provider or red team before the test managers have seen the compliance evidence.
+- Treating the risk assessment as "approved" — it is consulted on, and must be revised if the authority disagrees.
+- Using the same company for TI and red team without staff separation.
 
 ## Open points
 - TIBER-LU Implementation Document read but not stored (CSSF/BCL reuse terms not checked) — link in Sources.

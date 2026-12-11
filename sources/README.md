@@ -70,6 +70,8 @@ Store links here rather than copies of copyrighted documents (ISO standards are 
 | SCA RTS page | CSSF | https://www.cssf.lu/en/Document/regulatory-technical-standards-for-strong-customer-authentication-and-common-and-secure-open-standards-of-communication/ | — |
 | Bill 8476 (AI Act implementation) — parliamentary dossier | Chambre des Députés | https://www.chd.lu/fr/dossier/8476 | deposited 23.12.2024 |
 | Bill 8476 — text | Legilux | https://legilux.public.lu/filestore/eli/dl/pl/2024/274/doc/dpl/1/fr/pdf/eli-dl-pl-2024-274-doc-dpl-1-fr-pdf.pdf | as deposited |
+| TIBER-EU Framework 2025 | ECB | https://www.ecb.europa.eu/pub/pdf/other/ecb.tiber_eu_framework_2025~b32eff9a10.en.pdf | Feb 2025 |
+| TIBER-EU service provider procurement guidance 2025 | ECB | https://www.ecb.europa.eu/pub/pdf/annex/ecb.tiber_eu_service_provider_procurement_2025.en.pdf | 2025 |
 | TIBER-LU Implementation Document | CSSF / BCL | https://www.cssf.lu/wp-content/uploads/TIBER-LU_Implementation_Guide.pdf | 20.06.2025 |
 | TIBER-LU implementation document — news | CSSF | https://www.cssf.lu/en/2025/06/tiber-lu-implementation-document/ | 20.06.2025 |
 | ICT and cyber risk – for DORA entities | CSSF | https://www.cssf.lu/en/ict-and-cyber-risk-for-dora-entities/ | — |
