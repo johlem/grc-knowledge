@@ -53,6 +53,9 @@ Store links here rather than copies of copyrighted documents (ISO standards are 
 | Implementing Regulation (EU) 2024/2979 (wallet integrity) | EUR-Lex | https://eur-lex.europa.eu/eli/reg_impl/2024/2979/oj | 28.11.2024 |
 | Implementing Regulation (EU) 2025/848 (relying-party registration) | EUR-Lex | https://eur-lex.europa.eu/eli/reg_impl/2025/848/oj/eng | 06.05.2025 |
 | Regulation (EU) 2023/2854 (Data Act) | EUR-Lex | https://eur-lex.europa.eu/eli/reg/2023/2854/oj/eng | 13.12.2023 |
+| PSD3/PSR plenary agenda item (15.12.2026) | European Parliament | https://www.europarl.europa.eu/news/en/agenda/plenary-news/2026-12-14/12/new-eu-payment-services-rules-to-protect-customers-from-fraud-and-hidden-fees | Dec 2026 |
+| Legislative train — Payment services regulation | European Parliament | https://www.europarl.europa.eu/legislative-train/theme-an-economy-that-works-for-people/file-revision-of-eu-rules-on-payment-services | — |
+| Procedure files 2023/0209(COD), 2023/0210(COD) | European Parliament (OEIL) | https://oeil.secure.europarl.europa.eu/oeil/en/procedure-file?reference=2023/0210(COD) | — |
 | Delegated Regulation (EU) 2018/389 (PSD2 SCA RTS) | EUR-Lex | https://eur-lex.europa.eu/eli/reg_del/2018/389/oj/eng | 27.11.2017 |
 
 ## Luxembourg

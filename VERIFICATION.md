@@ -168,7 +168,10 @@ This file replaces `OPEN-QUESTIONS.md`.
 | EU-06 | PSD2 SCA: two or more elements (knowledge/possession/inherence) → authentication code; dynamic linking to amount and payee for remote payments; independence of elements | ✅ | PSD2 Art. 97; RTS 2018/389 Art. 4, 5, 9 — `texts/eu/psd2/`, `texts/eu/psd2-rts-sca-2018-389/` | 2026-12-11 | Claude | psd2, eidas2 |
 | EU-08 | Using SCA exemptions requires at least quarterly fraud monitoring, remote / non-remote | ✅ | RTS 2018/389 Art. 21 | 2026-12-11 | Claude | psd2 |
 | EU-09 | PSD2 Art. 95: operational and security risk framework; annual risk assessment to the competent authority | ✅ | PSD2 Art. 95 (original OJ text; later amendments not checked) | 2026-12-11 | Claude | psd2 |
-| EU-07 | PSD3/PSR not adopted as of 11 Dec 2026 (Council position 29 Oct 2026) | 🟠 | Secondary tracker; volatile | 2026-12-11 | — | psd2 |
+| EU-07 | PSD3/PSR not adopted or published as of 11 Dec 2026; Parliament second-reading vote scheduled 15 Dec 2026 (Council position 29 Oct 2026; ECON 1 Dec 2026) | 🟡 | Parliament agenda and legislative train pages (not stored); **volatile — re-check after 15 Dec 2026** | 2026-12-11 | research (Johnny) | psd2 |
+| EU-10 | PSR applies 21 months after entry into force; VoP for all credit transfers + liability after 27 months; PSD3 transposition 21 months | 🟠 | Secondary (fintechweekly) on the Council text; confirm in OJ text | 2026-12-11 | research (Johnny) | psd2 |
+| EU-11 | Agreed PSR security changes: VoP, next-business-day refunds, bank-impersonation refunds, platform liability, SCA independence, AISP 180 days, SCA delegation = outsourcing | 🟠 | Parliament legislative train + law-firm summary; confirm in OJ text | 2026-12-11 | research (Johnny) | psd2 |
+| EU-12 | Euro verification of payee under Instant Payments Regulation (EU) 2024/886: euro-area PSPs since 9 Oct 2025; non-euro Member States by 9 July 2027 | 🟠 | Secondary; regulation not stored | 2026-12-11 | research (Johnny) | psd2 |
 
 ---
 
@@ -178,7 +181,7 @@ This file replaces `OPEN-QUESTIONS.md`.
 |---|---|---|
 | 3 | Check 2024/1774 business-continuity articles | DORA-15 |
 | 5 | Check Data Act Art. 30(5) export wording; check consolidated PSD2 for later amendments to Art. 95 | data-act, EU-09 |
-| 7 | Re-check PSD3/PSR status (monthly while pending) | EU-07 |
+| 7 | Re-check PSD3/PSR after the 15 Dec 2026 plenary vote, then on OJ publication: store the texts and verify EU-10, EU-11; add Instant Payments Regulation 2024/886 for EU-12 | EU-07, EU-10 … EU-12 |
 | 8 | Re-check bill 8476 status and amended text (committee report, adoption) | LU-09, LU-15 … LU-17 |
 | 10 | Confirm LU-19 (ECB TIBER-EU SSM guide for significant institutions) on ecb.europa.eu / bankingsupervision.europa.eu | LU-19 |
 | 9 | Replace the draft Art. 6 guidelines with the adopted version when published and re-check AI-14 … AI-18 | AI-13 … AI-18 |

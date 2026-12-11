@@ -23,11 +23,36 @@ Payment service providers: credit institutions, payment and e-money institutions
 - **Delegated Regulation (EU) 2018/389** (27 Nov 2017): two or more **independent** elements (knowledge, possession, inherence) producing an **authentication code**; for remote payments, **dynamic linking** to amount and payee. Each element's breach must not compromise the others (**independence**, Art. 9). Exemptions exist (Art. 10–18) — to use them, record and monitor fraud data **at least quarterly**, split remote / non-remote (Art. 21), and be able to show it to the CSSF and EBA. Third-party providers access accounts via a **dedicated interface** using the same authentication offered to the customer.
 - The remaining EBA ICT guideline (3.8, via Circular CSSF 25/880) covers payment-user relationship management — see `regulations/eu/eba-ict-guidelines/eba-ict-guidelines-after-dora.md`.
 
-## PSD3 / PSR status (11 Dec 2026)
-- Commission package of **28 June 2023**.
-- Council first-reading positions adopted **29 October 2026**.
-- Parliament plenary adoption **not** found in the sources read; an indicative plenary date of 14 Dec 2026 is not adoption, publication or application.
-- **Don't rebuild SCA, fraud liability or open banking on the compromise text.** When published, re-read: verification of payee, fraud-liability shift, any change to what counts as two factors. Until then, 2018/389 is the specification.
+## PSD3 / PSR status (as of 11 Dec 2026 — volatile, re-check after 15 Dec 2026)
+> ⚠️ **Not adopted, not published.** Agreed texts awaiting Parliament's second-reading vote. Application dates are **relative** until OJ publication. Sources: Parliament pages (official, not stored) and secondary trackers.
+
+| Step | Date | Status |
+|---|---|---|
+| Commission proposals — PSD3 COM(2023)366, PSR COM(2023)367 | 28 June 2023 | Done |
+| Parliament first reading | 23 April 2024 | Done |
+| Provisional political agreement | 27 Nov 2025 | Done |
+| ECON approval of agreed text | 5 May 2026 | Done |
+| Council first-reading position | 29 Oct 2026 | Done |
+| ECON second-reading recommendation | 1 Dec 2026 | Done |
+| **Parliament plenary, second reading** | **15 Dec 2026** | **Scheduled** (early second-reading agreement: Council text expected to pass unamended) |
+| Signature and OJ publication | — | Not done; market expects early 2027 |
+
+Procedures: [2023/0209(COD)](https://oeil.secure.europarl.europa.eu/oeil/en/procedure-file?reference=2023/0209(COD)) (PSD3), [2023/0210(COD)](https://oeil.secure.europarl.europa.eu/oeil/en/procedure-file?reference=2023/0210(COD)) (PSR); [Parliament agenda item](https://www.europarl.europa.eu/news/en/agenda/plenary-news/2026-12-14/12/new-eu-payment-services-rules-to-protect-customers-from-fraud-and-hidden-fees).
+
+**Application (per the Council text, secondary sources — confirm in the OJ text):**
+- Entry into force 20 days after OJ publication.
+- **PSR** generally applies **21 months** after entry into force; **verification of payee for all credit transfers and related liability (Art. 51, 58)** after **27 months**; SCA exemption for certain payee-initiated recurring credit transfers (Art. 92) and e-money-token transitional rules (Art. 118) from entry into force.
+- **PSD3**: transposition and application within **21 months**; existing e-money institutions may continue without a new licence until **27 months**.
+- If published Jan–Mar 2027: general application ≈ Nov 2028–Jan 2029; full name check ≈ May–Jul 2029.
+- Euro **verification of payee** already applies under the **Instant Payments Regulation (EU) 2024/886**: euro-area PSPs since 9 Oct 2025, non-euro Member States by 9 July 2027.
+
+**Security changes in the agreed text (to confirm in the OJ text):**
+- **Verification of payee** before credit transfers, free for consumers, warning before authorisation; payer's PSP refunds if it failed to warn.
+- **Unauthorised payments** refunded by end of next business day unless justified fraud / gross-negligence suspicion.
+- **Bank-impersonation fraud**: if a consumer is tricked by someone posing as their own PSP using channels attributed to it, the PSP refunds in full when the consumer promptly notifies it and reports to the police; the PSP must prove fraud or gross negligence to refuse (one reading: 15 business days).
+- **Online platforms** failing to remove notified fraudulent content may be liable to reimbursing PSPs.
+- **SCA**: still mandatory for payer-initiated electronic payments, online account access and risky remote actions; at least two **independent** elements; AISP access can continue **180 days** after initial SCA; SCA delegation = **outsourcing** (EBA outsourcing guidelines, DORA), PSP keeps audit rights and liability; scheme operators and technical providers failing to support SCA can be liable.
+- **Until publication, PSD2 and RTS 2018/389 remain the specification.** Don't rebuild SCA, fraud liability or open banking on the agreed text yet.
 
 ## Practice — one payment, four checks
 A customer pays from a phone using a wallet:
