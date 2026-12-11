@@ -112,7 +112,9 @@ This file replaces `OPEN-QUESTIONS.md`.
 | ID | Claim | Status | Evidence | Checked | By | Notes using it |
 |---|---|---|---|---|---|---|
 | GDPR-01 | Breach notification to the authority without undue delay, where feasible ≤ 72 h after awareness | ✅ | Art. 33(1) — `texts/eu/gdpr/` | 2026-12-11 | Claude | incident-reporting |
-| GDPR-02 | CNPD current notification form | 🟠 | Not opened | — | — | incident-reporting |
+| GDPR-02 | CNPD channel: email Word form V2 to databreach@cnpd.lu, no portal, optional GPG; preliminary/complete/complementary notifications; no financial-sector regime | 🟡 | CNPD pages and form (not stored) | 2026-12-11 | research (Johnny) | gdpr-breach-notification-cnpd, incident-reporting |
+| GDPR-03 | Art. 33(2)–(5): processor without undue delay; minimum content; phased information; document all breaches | ✅ | GDPR Art. 33 — `texts/eu/gdpr/` | 2026-12-11 | Claude | gdpr-breach-notification-cnpd |
+| GDPR-04 | Art. 34: high risk → inform data subjects; exceptions (encryption, later measures, disproportionate effort → public communication) | ✅ | GDPR Art. 34 | 2026-12-11 | Claude | gdpr-breach-notification-cnpd, incident-reporting |
 
 ### AI Act — Regulation (EU) 2024/1689 (consolidated 27.07.2026)
 
@@ -171,6 +173,7 @@ This file replaces `OPEN-QUESTIONS.md`.
 | EU-07 | PSD3/PSR not adopted or published as of 11 Dec 2026; Parliament second-reading vote scheduled 15 Dec 2026 (Council position 29 Oct 2026; ECON 1 Dec 2026) | 🟡 | Parliament agenda and legislative train pages (not stored); **volatile — re-check after 15 Dec 2026** | 2026-12-11 | research (Johnny) | psd2 |
 | EU-10 | PSR applies 21 months after entry into force; VoP for all credit transfers + liability after 27 months; PSD3 transposition 21 months | 🟠 | Secondary (fintechweekly) on the Council text; confirm in OJ text | 2026-12-11 | research (Johnny) | psd2 |
 | EU-11 | Agreed PSR security changes: VoP, next-business-day refunds, bank-impersonation refunds, platform liability, SCA independence, AISP 180 days, SCA delegation = outsourcing | 🟠 | Parliament legislative train + law-firm summary; confirm in OJ text | 2026-12-11 | research (Johnny) | psd2 |
+| EU-13 | PSR Art. 60 bank impersonation limited to the consumer's own PSP and its channels; 15 business days; unauthorised even with SCA; SCA logs not enough proof; failed-controls liability; platform recourse | 🟠 | Parliament press release 21.11.2025 (official, not stored) + secondary (lawyerd, feedzai); confirm in OJ text | 2026-12-11 | research (Johnny) | psd2 |
 | EU-12 | Euro verification of payee under Instant Payments Regulation (EU) 2024/886: euro-area PSPs since 9 Oct 2025; non-euro Member States by 9 July 2027 | 🟠 | Secondary; regulation not stored | 2026-12-11 | research (Johnny) | psd2 |
 
 ---

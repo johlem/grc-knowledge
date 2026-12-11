@@ -53,6 +53,7 @@ Store links here rather than copies of copyrighted documents (ISO standards are 
 | Implementing Regulation (EU) 2024/2979 (wallet integrity) | EUR-Lex | https://eur-lex.europa.eu/eli/reg_impl/2024/2979/oj | 28.11.2024 |
 | Implementing Regulation (EU) 2025/848 (relying-party registration) | EUR-Lex | https://eur-lex.europa.eu/eli/reg_impl/2025/848/oj/eng | 06.05.2025 |
 | Regulation (EU) 2023/2854 (Data Act) | EUR-Lex | https://eur-lex.europa.eu/eli/reg/2023/2854/oj/eng | 13.12.2023 |
+| Payment services deal — press release | European Parliament | https://www.europarl.europa.eu/news/en/press-room/20251121IPR31540/payment-services-deal-more-protection-from-online-fraud-and-hidden-fees | 27.11.2025 |
 | PSD3/PSR plenary agenda item (15.12.2026) | European Parliament | https://www.europarl.europa.eu/news/en/agenda/plenary-news/2026-12-14/12/new-eu-payment-services-rules-to-protect-customers-from-fraud-and-hidden-fees | Dec 2026 |
 | Legislative train — Payment services regulation | European Parliament | https://www.europarl.europa.eu/legislative-train/theme-an-economy-that-works-for-people/file-revision-of-eu-rules-on-payment-services | — |
 | Procedure files 2023/0209(COD), 2023/0210(COD) | European Parliament (OEIL) | https://oeil.secure.europarl.europa.eu/oeil/en/procedure-file?reference=2023/0210(COD) | — |
@@ -62,6 +63,8 @@ Store links here rather than copies of copyrighted documents (ISO standards are 
 | Text | Publisher | Link | Version / date used |
 |---|---|---|---|
 | Loi du 5 mai 2026 (NIS2), Mémorial A n° 225 | Legilux | https://legilux.public.lu/eli/etat/leg/loi/2026/05/05/a225/jo | published 06.05.2026 |
+| Violation de données (GDPR breach) | CNPD | https://cnpd.public.lu/fr/professionnels/obligations/obligations-rgpd/violation-de-donnees/violation-donnees-rgpd.html | — |
+| Data breach notification form V2 (EN) | CNPD | https://cnpd.public.lu/dam-assets/fr/formulaires/formulaire-cnpd-data-breach-notification-EN-V2.docx | V2 |
 | Loi du 5 mai 2026 — PDF (pdfa) | Legilux | https://legilux.public.lu/filestore/eli/etat/leg/loi/2026/05/05/a225/jo/fr/pdfa/eli-etat-leg-loi-2026-05-05-a225-jo-fr-pdfa.pdf | Mémorial A n° 225 |
 | Bill 8364 — commission report | Chambre des Députés | https://wdocs-pub.chd.lu/docs/Dossiers_parlementaires/8364/20260415_RapportCommission.pdf | 15.04.2026 |
 | Loi du 5 mai 2026 | CSSF | https://www.cssf.lu/fr/Document/loi-du-5-mai-2026/ | — |
