@@ -1,0 +1,10 @@
+section_id,title,order
+dora,DORA — Regulation (EU) 2022/2554 and level 2,1
+luxembourg-cssf,Luxembourg / CSSF,2
+nis2,NIS2 — Directive (EU) 2022/2555,3
+gdpr,GDPR — Regulation (EU) 2016/679,4
+ai-act,AI Act — Regulation (EU) 2024/1689 (consolidated 27.07.2026),5
+ecb-banking-supervision,ECB Banking Supervision (SSM),6
+tools,Tools (third-party),7
+standards-and-guidance,Standards and guidance,8
+other-eu-texts,Other EU texts (not yet stored),9

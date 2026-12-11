@@ -1,0 +1,9 @@
+catalogue,library,library_version,library_date,checked,exact,partial,missing,skipped,exact_pct,checked_on
+dora,data/imported/ciso-assistant/json/dora.json,7,2025-08-27,256,256,0,0,4,100.0,2026-12-11
+dora-rts-2024-1774,data/imported/ciso-assistant/json/rts-dora-ict-risk-management.json,2,2025-09-16,500,479,13,8,54,95.8,2026-12-11
+dora-rts-2024-1772,data/imported/ciso-assistant/json/rts-dora-ict-related-incidents.json,1,2024-06-13,79,74,4,1,2,93.7,2026-12-11
+dora-rts-2025-301,data/imported/ciso-assistant/json/rts-dora-incident-reporting_official.json,1,2025-09-19,58,58,0,0,1,100.0,2026-12-11
+nis2,data/imported/ciso-assistant/json/nis2-directive.json,3,2024-02-11,12,12,0,0,1,100.0,2026-12-11
+gdpr,data/imported/ciso-assistant/json/gdpr.json,2,2025-09-24,280,277,3,0,7,98.9,2026-12-11
+ai-act,data/imported/ciso-assistant/json/ai-act.json,2,2024-05-29,344,224,64,56,3,65.1,2026-12-11
+cra,data/imported/ciso-assistant/json/cra-regulation-annexes.json,4,2024-06-25,153,151,2,0,13,98.7,2026-12-11

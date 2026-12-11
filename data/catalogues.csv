@@ -1,0 +1,11 @@
+id,name,official_text,imported_library,scope_note
+dora,DORA — Regulation (EU) 2022/2554,texts/eu/dora,data/imported/ciso-assistant/json/dora.json,
+dora-rts-2024-1774,RTS ICT risk management — Delegated Regulation (EU) 2024/1774,texts/eu/dora-rts-ict-risk-2024-1774,data/imported/ciso-assistant/json/rts-dora-ict-risk-management.json,
+dora-rts-2024-1772,RTS incident classification — Delegated Regulation (EU) 2024/1772,texts/eu/dora-rts-incident-classification-2024-1772,data/imported/ciso-assistant/json/rts-dora-ict-related-incidents.json,
+dora-rts-2025-301,RTS incident reporting — Delegated Regulation (EU) 2025/301,texts/eu/dora-rts-incident-reporting-2025-301,data/imported/ciso-assistant/json/rts-dora-incident-reporting_official.json,
+dora-rts-2025-1190,RTS TLPT — Delegated Regulation (EU) 2025/1190,texts/eu/dora-rts-tlpt-2025-1190,,
+dora-its-2024-2956,ITS register of information — Implementing Regulation (EU) 2024/2956,texts/eu/dora-its-register-of-information-2024-2956,,
+nis2,NIS2 — Directive (EU) 2022/2555,texts/eu/nis2,data/imported/ciso-assistant/json/nis2-directive.json,Imported library covers Art. 21 only
+gdpr,GDPR — Regulation (EU) 2016/679,texts/eu/gdpr,data/imported/ciso-assistant/json/gdpr.json,
+ai-act,AI Act — Regulation (EU) 2024/1689 (consolidated 27.07.2026),texts/eu/ai-act-consolidated-2026-07-27,data/imported/ciso-assistant/json/ai-act.json,Imported library predates the OJ text and the Digital Omnibus: not a reference
+cra,Cyber Resilience Act — Regulation (EU) 2024/2847,texts/eu/cyber-resilience-act,data/imported/ciso-assistant/json/cra-regulation-annexes.json,Imported library covers the annexes only

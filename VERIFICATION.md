@@ -1,5 +1,7 @@
 # Verification
 
+<!-- Generated from data/ by scripts/grc.py build. Do not edit by hand: edit data/claims/*.csv. -->
+
 How far each important claim in this repo can be trusted, how it was checked, and what was corrected.
 This file replaces `OPEN-QUESTIONS.md`.
 
@@ -22,9 +24,9 @@ This file replaces `OPEN-QUESTIONS.md`.
 ## How to verify a claim
 1. Find the official text in `texts/` (or add it: see [`texts/README.md`](texts/README.md)).
 2. Locate the exact article / paragraph and compare the wording.
-3. Update the row below: status, evidence (article + file), date, who checked.
-4. If the note was wrong: fix it, log it in the corrections log, and update the note's `verification:` field and `last_reviewed:` date.
-5. Re-run `./scripts/verification-report.sh` to see the overall state.
+3. Update the claim in [`data/claims/claims.csv`](data/claims/claims.csv): status, evidence (article + file), date, who checked. This file is generated from that CSV: don't edit it by hand. Format: [`data/SCHEMA.md`](data/SCHEMA.md).
+4. If the note was wrong: fix it, set `corrected` to `yes`, add a row to [`data/claims/corrections.csv`](data/claims/corrections.csv), and update the note's `verification:` field and `last_reviewed:` date.
+5. Run `python3 scripts/grc.py build` (regenerates this file), then `python3 scripts/grc.py check` (validates the data) and `python3 scripts/grc.py report` (overall state).
 
 ---
 

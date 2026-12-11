@@ -17,9 +17,10 @@ Companion repos: `blueteam-knowledge` · `redteam-knowledge`.
 | [`tools/`](tools/) | Third-party GRC software (open-source and source-available) with licences and limits |
 | [`sources/`](sources/) | Index of official sources and reference documents |
 | [`texts/`](texts/) | Full official texts that may be redistributed (EU law from EUR-Lex, Luxembourg law from Legilux, ECB supervisory documents) |
-| [`scripts/`](scripts/) | Helper scripts (e.g. download EU texts) |
+| [`data/`](data/) | The data behind the notes, editable without any tool: claims register, corrections, cross-links, catalogues of official texts, checked framework libraries. Format: [`data/SCHEMA.md`](data/SCHEMA.md) |
+| [`scripts/`](scripts/) | `grc.py` (build, check, report — no dependencies) and helper scripts (e.g. download EU texts) |
 | [`GLOSSARY.md`](GLOSSARY.md) | GRC and legal vocabulary |
-| [`VERIFICATION.md`](VERIFICATION.md) | Claims register: what was checked against official texts, open items, corrections log |
+| [`VERIFICATION.md`](VERIFICATION.md) | Claims register: what was checked against official texts, open items, corrections log (generated from `data/`) |
 
 **Start here:** [How the instruments fit together for a Luxembourg bank](mappings/luxembourg-bank-regulatory-landscape.md) · [Incident reporting cheat sheet](mappings/incident-reporting-dora-nis2-gdpr-ai-act.md) · [Audit checklists](checklists/audit-checklists-luxembourg-bank.md)
 
@@ -43,7 +44,17 @@ Every note has a `verification:` field (`verified`, `partial`, `unverified`). Ke
 | 🟠 | Secondary source or not yet checked |
 | ❌ | Found wrong in the research and corrected (see the corrections log) |
 
-Run `./scripts/verification-report.sh` for the status of every note and stale reviews (> 180 days).
+The register is stored as data in [`data/claims/`](data/claims/) and `VERIFICATION.md` is generated from it. One tool, no dependencies (Python 3 standard library):
+
+```
+python3 scripts/grc.py build                # regenerate VERIFICATION.md and data/dist/grc-knowledge.json
+python3 scripts/grc.py check                # validate the data: ids, statuses, dates, evidence paths, cross-links
+python3 scripts/grc.py check --libraries    # also compare each imported framework library word for word with the official text
+python3 scripts/grc.py report               # status of every note and of the claims register, stale reviews
+python3 -m unittest discover -s scripts/tests   # tests of the tool
+```
+
+`data/dist/grc-knowledge.json` bundles the claims, corrections, cross-links, catalogues and library checks in one file for other tools, such as the CyberRamen GRC hub.
 
 ## Disclaimer
 

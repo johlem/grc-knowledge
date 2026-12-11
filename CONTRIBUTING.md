@@ -4,8 +4,9 @@ Thanks for helping improve grc-knowledge. Corrections are especially welcome: a 
 
 ## How
 1. Open an issue or a pull request.
-2. For any claim someone would act on (deadline, threshold, article, authority), give the **official source** and, if possible, the exact article or paragraph. See [VERIFICATION.md](VERIFICATION.md) for the status scale.
-3. Sign off each commit (`git commit -s`), which adds a `Signed-off-by:` line (Developer Certificate of Origin, https://developercertificate.org).
+2. For any claim someone would act on (deadline, threshold, article, authority), give the **official source** and, if possible, the exact article or paragraph. Claims, corrections and cross-links are edited in [`data/`](data/) (format: [`data/SCHEMA.md`](data/SCHEMA.md)), not in `VERIFICATION.md`, which is generated.
+3. Run `python3 scripts/grc.py build` and `python3 scripts/grc.py check` before opening the pull request.
+4. Sign off each commit (`git commit -s`), which adds a `Signed-off-by:` line (Developer Certificate of Origin, https://developercertificate.org).
 
 ## Licence of contributions (please read)
 

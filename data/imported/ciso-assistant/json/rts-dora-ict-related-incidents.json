@@ -1,0 +1,959 @@
+{
+"source_file": "rts-dora-ict-related-incidents.yaml",
+"source_repo": "https://github.com/intuitem/ciso-assistant-community",
+"library_urn": "urn:intuitem:risk:library:rts-dora-ict-related-incidents",
+"name": "RTS on criteria for the classification of ICT-related incidents",
+"version": 1,
+"publication_date": "2024-06-13",
+"copyright": "EUROPEAN COMMISSION",
+"packager": "intuitem",
+"framework_ref_id": "RTS-DORA-ICT-related-incidents",
+"description": "One of the objectives of Regulation (EU) 2022/2554 on digital operational resilience for the financial sector (DORA) is to harmonise and streamline the ICT-related incident reporting regime for financial entities (FEs) in the EU. To that end, DORA introduces consistent requirements for FEs on management, classification and reporting of ICT-related incidents.",
+"requirement_nodes": [
+{
+"urn": "urn:intuitem:risk:req_node:rts-dora-ict-related-incidents:chapter-i",
+"parent_urn": null,
+"ref_id": "Chapter I",
+"name": null,
+"description": "Classification criteria",
+"assessable": false,
+"depth": 1
+},
+{
+"urn": "urn:intuitem:risk:req_node:rts-dora-ict-related-incidents:article-1",
+"parent_urn": "urn:intuitem:risk:req_node:rts-dora-ict-related-incidents:chapter-i",
+"ref_id": "Article 1",
+"name": null,
+"description": "Clients, financial counterparts and transactions",
+"assessable": false,
+"depth": 2
+},
+{
+"urn": "urn:intuitem:risk:req_node:rts-dora-ict-related-incidents:1.1",
+"parent_urn": "urn:intuitem:risk:req_node:rts-dora-ict-related-incidents:article-1",
+"ref_id": "1.1",
+"name": null,
+"description": "The number of clients affected by the incident as referred to in Article 18(1), point (a), of Regulation (EU) 2022/2554, shall reflect the number of all affected clients, whether natural or legal persons, that are or were unable to make use of the service provided by the financial entity during the incident or that were adversely impacted by the incident. That number shall also include third parties explicitly covered by the contractual agreement between the financial entity and the client as beneficiaries of the affected service.",
+"assessable": true,
+"depth": 3
+},
+{
+"urn": "urn:intuitem:risk:req_node:rts-dora-ict-related-incidents:1.2",
+"parent_urn": "urn:intuitem:risk:req_node:rts-dora-ict-related-incidents:article-1",
+"ref_id": "1.2",
+"name": null,
+"description": "The number of financial counterparts affected by the incident as referred to in Article 18(1), point (a), of Regulation (EU) 2022/2554 shall reflect the number of all affected financial counterparts that have concluded a contractual arrangement with the financial entity.",
+"assessable": true,
+"depth": 3
+},
+{
+"urn": "urn:intuitem:risk:req_node:rts-dora-ict-related-incidents:1.3",
+"parent_urn": "urn:intuitem:risk:req_node:rts-dora-ict-related-incidents:article-1",
+"ref_id": "1.3",
+"name": null,
+"description": "In relation to the relevance of clients and financial counterparts affected by the incident as referred to in Article 18(1), point (a), of Regulation (EU) 2022/2554, the\nfinancial entity shall take into account the extent to which the impact on a client or a financial counterpart will affect the implementation of the business objectives of the financial entity, as well as the potential impact of the incident on market efficiency.",
+"assessable": true,
+"depth": 3
+},
+{
+"urn": "urn:intuitem:risk:req_node:rts-dora-ict-related-incidents:1.4",
+"parent_urn": "urn:intuitem:risk:req_node:rts-dora-ict-related-incidents:article-1",
+"ref_id": "1.4",
+"name": null,
+"description": "In relation to the amount or number of transactions affected by the incident as referred to in Article 18(1), point (a), of Regulation (EU) 2022/2554, the financial entity shall take into account all affected transactions involving a monetary amount where at least one part of the transaction is carried out in the Union.",
+"assessable": true,
+"depth": 3
+},
+{
+"urn": "urn:intuitem:risk:req_node:rts-dora-ict-related-incidents:1.5",
+"parent_urn": "urn:intuitem:risk:req_node:rts-dora-ict-related-incidents:article-1",
+"ref_id": "1.5",
+"name": null,
+"description": "Where the actual number of clients or financial counterparts affected or the actual number or amount of transactions affected cannot be determined, the financial entity shall estimate those numbers or amounts based on available data from comparable reference periods.",
+"assessable": true,
+"depth": 3
+},
+{
+"urn": "urn:intuitem:risk:req_node:rts-dora-ict-related-incidents:article-2",
+"parent_urn": "urn:intuitem:risk:req_node:rts-dora-ict-related-incidents:chapter-i",
+"ref_id": "Article 2",
+"name": null,
+"description": "Reputational impact",
+"assessable": false,
+"depth": 2
+},
+{
+"urn": "urn:intuitem:risk:req_node:rts-dora-ict-related-incidents:2.1",
+"parent_urn": "urn:intuitem:risk:req_node:rts-dora-ict-related-incidents:article-2",
+"ref_id": "2.1",
+"name": null,
+"description": "For the purposes of determining the reputational impact of the incident as referred to in Article 18(1), point (a), of Regulation (EU) 2022/2554, financial entities shall consider that a reputational impact has occurred where at least one of the following criteria is met:",
+"assessable": true,
+"depth": 3
+},
+{
+"urn": "urn:intuitem:risk:req_node:rts-dora-ict-related-incidents:2.1.a",
+"parent_urn": "urn:intuitem:risk:req_node:rts-dora-ict-related-incidents:2.1",
+"ref_id": "2.1.a",
+"name": null,
+"description": "the incident has been reflected in the media;",
+"assessable": true,
+"depth": 4
+},
+{
+"urn": "urn:intuitem:risk:req_node:rts-dora-ict-related-incidents:2.1.b",
+"parent_urn": "urn:intuitem:risk:req_node:rts-dora-ict-related-incidents:2.1",
+"ref_id": "2.1.b",
+"name": null,
+"description": "the incident has resulted in repetitive complaints from different clients or financial counterparts on client-facing services or critical business relationships;",
+"assessable": true,
+"depth": 4
+},
+{
+"urn": "urn:intuitem:risk:req_node:rts-dora-ict-related-incidents:2.1.c",
+"parent_urn": "urn:intuitem:risk:req_node:rts-dora-ict-related-incidents:2.1",
+"ref_id": "2.1.c",
+"name": null,
+"description": "the financial entity will not be able to or is likely not to be able to meet regulatory requirements as a result of the incident;",
+"assessable": true,
+"depth": 4
+},
+{
+"urn": "urn:intuitem:risk:req_node:rts-dora-ict-related-incidents:2.1.d",
+"parent_urn": "urn:intuitem:risk:req_node:rts-dora-ict-related-incidents:2.1",
+"ref_id": "2.1.d",
+"name": null,
+"description": "the financial entity will or is likely to lose clients or financial counterparts with a material impact on its business as a result of the incident.",
+"assessable": true,
+"depth": 4
+},
+{
+"urn": "urn:intuitem:risk:req_node:rts-dora-ict-related-incidents:2.2",
+"parent_urn": "urn:intuitem:risk:req_node:rts-dora-ict-related-incidents:article-2",
+"ref_id": "2.2",
+"name": null,
+"description": "When assessing the reputational impact of the incident, financial entities shall take into account the level of visibility that the incident has gained or is likely to gain in relation to each criterion listed in paragraph 1.",
+"assessable": true,
+"depth": 3
+},
+{
+"urn": "urn:intuitem:risk:req_node:rts-dora-ict-related-incidents:article-3",
+"parent_urn": "urn:intuitem:risk:req_node:rts-dora-ict-related-incidents:chapter-i",
+"ref_id": "Article 3",
+"name": null,
+"description": "Duration and service downtime",
+"assessable": false,
+"depth": 2
+},
+{
+"urn": "urn:intuitem:risk:req_node:rts-dora-ict-related-incidents:3.1",
+"parent_urn": "urn:intuitem:risk:req_node:rts-dora-ict-related-incidents:article-3",
+"ref_id": "3.1",
+"name": null,
+"description": "Financial entities shall measure the duration of an incident as referred to in Article 18(1), point (b), of Regulation (EU) 2022/2554, from the moment the incident occurs until the moment when it is resolved.",
+"assessable": true,
+"depth": 3
+},
+{
+"urn": "urn:intuitem:risk:req_node:rts-dora-ict-related-incidents:node18",
+"parent_urn": "urn:intuitem:risk:req_node:rts-dora-ict-related-incidents:article-3",
+"ref_id": null,
+"name": null,
+"description": "Where financial entities are unable to determine the moment when the incident occurred, they shall measure the duration of the incident from the moment it was detected. Where financial entities become aware that the incident occurred prior to its detection, they shall measure the duration from the moment the incident is recorded in network or system logs or other data sources.",
+"assessable": true,
+"depth": 3
+},
+{
+"urn": "urn:intuitem:risk:req_node:rts-dora-ict-related-incidents:node19",
+"parent_urn": "urn:intuitem:risk:req_node:rts-dora-ict-related-incidents:article-3",
+"ref_id": null,
+"name": null,
+"description": "Where financial entities do not yet know when the incident will be resolved or are unable to verify records in logs or other data sources, they shall apply estimates.",
+"assessable": true,
+"depth": 3
+},
+{
+"urn": "urn:intuitem:risk:req_node:rts-dora-ict-related-incidents:3.2",
+"parent_urn": "urn:intuitem:risk:req_node:rts-dora-ict-related-incidents:article-3",
+"ref_id": "3.2",
+"name": null,
+"description": "Financial entities shall measure the service downtime of an incident as referred to in Article 18(1), point (b), of Regulation (EU) 2022/2554, from the moment the service is fully or partially unavailable to clients, financial counterparts or other internal or external users to the moment when regular activities or operations have been restored to the level of service that was provided prior to the incident. Where the service downtime causes a delay in the provision of service after regular activities or\noperations have been restored, the downtime shall be measured from the start of the\nincident to the moment when that delayed service is fully provided.",
+"assessable": true,
+"depth": 3
+},
+{
+"urn": "urn:intuitem:risk:req_node:rts-dora-ict-related-incidents:node21",
+"parent_urn": "urn:intuitem:risk:req_node:rts-dora-ict-related-incidents:article-3",
+"ref_id": null,
+"name": null,
+"description": "Where financial entities are unable to determine the moment when the service downtime started, they shall measure the service downtime from the moment it was detected.",
+"assessable": true,
+"depth": 3
+},
+{
+"urn": "urn:intuitem:risk:req_node:rts-dora-ict-related-incidents:article-4",
+"parent_urn": "urn:intuitem:risk:req_node:rts-dora-ict-related-incidents:chapter-i",
+"ref_id": "Article 4",
+"name": null,
+"description": "Geographical spread",
+"assessable": false,
+"depth": 2
+},
+{
+"urn": "urn:intuitem:risk:req_node:rts-dora-ict-related-incidents:node23",
+"parent_urn": "urn:intuitem:risk:req_node:rts-dora-ict-related-incidents:article-4",
+"ref_id": null,
+"name": null,
+"description": "For the purpose of determining the geographical spread with regard to the areas affected by the incident as referred to in Article 18(1), point (c), of Regulation (EU) 2022/2554, financial entities shall assess whether the incident has or had an impact in other Member States, and in particular the significance of the impact in relation to any of the following:",
+"assessable": true,
+"depth": 3
+},
+{
+"urn": "urn:intuitem:risk:req_node:rts-dora-ict-related-incidents:4.a",
+"parent_urn": "urn:intuitem:risk:req_node:rts-dora-ict-related-incidents:node23",
+"ref_id": "4.a",
+"name": null,
+"description": "clients and financial counterparts in other Member States;",
+"assessable": true,
+"depth": 4
+},
+{
+"urn": "urn:intuitem:risk:req_node:rts-dora-ict-related-incidents:4.b",
+"parent_urn": "urn:intuitem:risk:req_node:rts-dora-ict-related-incidents:node23",
+"ref_id": "4.b",
+"name": null,
+"description": "branches or other financial entities within the group carrying out activities in other Member States;",
+"assessable": true,
+"depth": 4
+},
+{
+"urn": "urn:intuitem:risk:req_node:rts-dora-ict-related-incidents:4.c",
+"parent_urn": "urn:intuitem:risk:req_node:rts-dora-ict-related-incidents:node23",
+"ref_id": "4.c",
+"name": null,
+"description": "financial market infrastructures or third-party providers, which may affect financial entities in other Member States to which they provide services, to the extent such information is available.",
+"assessable": true,
+"depth": 4
+},
+{
+"urn": "urn:intuitem:risk:req_node:rts-dora-ict-related-incidents:article-5",
+"parent_urn": "urn:intuitem:risk:req_node:rts-dora-ict-related-incidents:chapter-i",
+"ref_id": "Article 5",
+"name": null,
+"description": "Data losses",
+"assessable": false,
+"depth": 2
+},
+{
+"urn": "urn:intuitem:risk:req_node:rts-dora-ict-related-incidents:node28",
+"parent_urn": "urn:intuitem:risk:req_node:rts-dora-ict-related-incidents:article-5",
+"ref_id": null,
+"name": null,
+"description": "For the purpose of determining the data losses that the incident entails as referred to in Article 18(1), point (d), of Regulation (EU) 2022/2554, financial entities shall take into account the following:",
+"assessable": true,
+"depth": 3
+},
+{
+"urn": "urn:intuitem:risk:req_node:rts-dora-ict-related-incidents:5.a",
+"parent_urn": "urn:intuitem:risk:req_node:rts-dora-ict-related-incidents:node28",
+"ref_id": "5.a",
+"name": null,
+"description": "in relation to the availability of data, whether the incident has rendered the data on demand by the financial entity, its clients or its counterparts temporarily or permanently inaccessible or unusable;",
+"assessable": true,
+"depth": 4
+},
+{
+"urn": "urn:intuitem:risk:req_node:rts-dora-ict-related-incidents:5.b",
+"parent_urn": "urn:intuitem:risk:req_node:rts-dora-ict-related-incidents:node28",
+"ref_id": "5.b",
+"name": null,
+"description": "in relation to the authenticity of data, whether the incident has compromised the trustworthiness of the source of data;",
+"assessable": true,
+"depth": 4
+},
+{
+"urn": "urn:intuitem:risk:req_node:rts-dora-ict-related-incidents:5.c",
+"parent_urn": "urn:intuitem:risk:req_node:rts-dora-ict-related-incidents:node28",
+"ref_id": "5.c",
+"name": null,
+"description": "in relation to the integrity of data, whether the incident has resulted in non-authorised modification of data that has rendered it inaccurate or incomplete;",
+"assessable": true,
+"depth": 4
+},
+{
+"urn": "urn:intuitem:risk:req_node:rts-dora-ict-related-incidents:5.d",
+"parent_urn": "urn:intuitem:risk:req_node:rts-dora-ict-related-incidents:node28",
+"ref_id": "5.d",
+"name": null,
+"description": "in relation to the confidentiality of data, whether the incident has resulted in data having been accessed by or disclosed to an unauthorised party or system.",
+"assessable": true,
+"depth": 4
+},
+{
+"urn": "urn:intuitem:risk:req_node:rts-dora-ict-related-incidents:article-6",
+"parent_urn": "urn:intuitem:risk:req_node:rts-dora-ict-related-incidents:chapter-i",
+"ref_id": "Article 6",
+"name": null,
+"description": "Criticality of services affected",
+"assessable": false,
+"depth": 2
+},
+{
+"urn": "urn:intuitem:risk:req_node:rts-dora-ict-related-incidents:node34",
+"parent_urn": "urn:intuitem:risk:req_node:rts-dora-ict-related-incidents:article-6",
+"ref_id": null,
+"name": null,
+"description": "For the purpose of determining the criticality of the services affected as referred to in Article 18(1), point (e), of Regulation (EU) 2022/2554, financial entities shall assess whether the incident:",
+"assessable": true,
+"depth": 3
+},
+{
+"urn": "urn:intuitem:risk:req_node:rts-dora-ict-related-incidents:6.a",
+"parent_urn": "urn:intuitem:risk:req_node:rts-dora-ict-related-incidents:node34",
+"ref_id": "6.a",
+"name": null,
+"description": "affects or has affected ICT services or network and information systems that support critical or important functions of the financial entity;",
+"assessable": true,
+"depth": 4
+},
+{
+"urn": "urn:intuitem:risk:req_node:rts-dora-ict-related-incidents:6.b",
+"parent_urn": "urn:intuitem:risk:req_node:rts-dora-ict-related-incidents:node34",
+"ref_id": "6.b",
+"name": null,
+"description": " affects or has affected financial services provided by the financial entity that require authorisation, registration or that are supervised by competent authorities;",
+"assessable": true,
+"depth": 4
+},
+{
+"urn": "urn:intuitem:risk:req_node:rts-dora-ict-related-incidents:6.c",
+"parent_urn": "urn:intuitem:risk:req_node:rts-dora-ict-related-incidents:node34",
+"ref_id": "6.c",
+"name": null,
+"description": "constitutes or has constituted a successful, malicious and unauthorised access to the network and information systems of the financial entity.",
+"assessable": true,
+"depth": 4
+},
+{
+"urn": "urn:intuitem:risk:req_node:rts-dora-ict-related-incidents:article-7",
+"parent_urn": "urn:intuitem:risk:req_node:rts-dora-ict-related-incidents:chapter-i",
+"ref_id": "Article 7",
+"name": null,
+"description": "Economic impact",
+"assessable": false,
+"depth": 2
+},
+{
+"urn": "urn:intuitem:risk:req_node:rts-dora-ict-related-incidents:7.1",
+"parent_urn": "urn:intuitem:risk:req_node:rts-dora-ict-related-incidents:article-7",
+"ref_id": "7.1",
+"name": null,
+"description": "For the purpose of determining the economic impact of the incident as referred to in Article 18(1), point (f), of Regulation (EU) 2022/2554, financial entities shall, without accounting for financial recoveries, take into account the following types of direct and indirect costs and losses which they have incurred as a result of the incident:",
+"assessable": true,
+"depth": 3
+},
+{
+"urn": "urn:intuitem:risk:req_node:rts-dora-ict-related-incidents:7.1.a",
+"parent_urn": "urn:intuitem:risk:req_node:rts-dora-ict-related-incidents:7.1",
+"ref_id": "7.1.a",
+"name": null,
+"description": "expropriated funds or financial assets for which they are liable, including assets lost to theft;",
+"assessable": true,
+"depth": 4
+},
+{
+"urn": "urn:intuitem:risk:req_node:rts-dora-ict-related-incidents:7.1.b",
+"parent_urn": "urn:intuitem:risk:req_node:rts-dora-ict-related-incidents:7.1",
+"ref_id": "7.1.b",
+"name": null,
+"description": "costs for replacement or relocation of software, hardware or infrastructure;",
+"assessable": true,
+"depth": 4
+},
+{
+"urn": "urn:intuitem:risk:req_node:rts-dora-ict-related-incidents:7.1.c",
+"parent_urn": "urn:intuitem:risk:req_node:rts-dora-ict-related-incidents:7.1",
+"ref_id": "7.1.c",
+"name": null,
+"description": "staff costs, including costs associated with replacement or relocation of staff, recruitment of extra staff, remuneration of overtime and recovery of lost or impaired skills;",
+"assessable": true,
+"depth": 4
+},
+{
+"urn": "urn:intuitem:risk:req_node:rts-dora-ict-related-incidents:7.1.d",
+"parent_urn": "urn:intuitem:risk:req_node:rts-dora-ict-related-incidents:7.1",
+"ref_id": "7.1.d",
+"name": null,
+"description": "fees due to non-compliance with contractual obligations;",
+"assessable": true,
+"depth": 4
+},
+{
+"urn": "urn:intuitem:risk:req_node:rts-dora-ict-related-incidents:7.1.e",
+"parent_urn": "urn:intuitem:risk:req_node:rts-dora-ict-related-incidents:7.1",
+"ref_id": "7.1.e",
+"name": null,
+"description": "costs for redress and compensation to customers;",
+"assessable": true,
+"depth": 4
+},
+{
+"urn": "urn:intuitem:risk:req_node:rts-dora-ict-related-incidents:7.1.f",
+"parent_urn": "urn:intuitem:risk:req_node:rts-dora-ict-related-incidents:7.1",
+"ref_id": "7.1.f",
+"name": null,
+"description": "losses due to forgone revenues;",
+"assessable": true,
+"depth": 4
+},
+{
+"urn": "urn:intuitem:risk:req_node:rts-dora-ict-related-incidents:7.1.g",
+"parent_urn": "urn:intuitem:risk:req_node:rts-dora-ict-related-incidents:7.1",
+"ref_id": "7.1.g",
+"name": null,
+"description": "costs associated with internal and external communication;",
+"assessable": true,
+"depth": 4
+},
+{
+"urn": "urn:intuitem:risk:req_node:rts-dora-ict-related-incidents:7.1.h",
+"parent_urn": "urn:intuitem:risk:req_node:rts-dora-ict-related-incidents:7.1",
+"ref_id": "7.1.h",
+"name": null,
+"description": "advisory costs, including costs associated with legal counselling, forensic services and remediation services.",
+"assessable": true,
+"depth": 4
+},
+{
+"urn": "urn:intuitem:risk:req_node:rts-dora-ict-related-incidents:7.2",
+"parent_urn": "urn:intuitem:risk:req_node:rts-dora-ict-related-incidents:article-7",
+"ref_id": "7.2",
+"name": null,
+"description": "Costs and losses referred to in paragraph 1 shall not include costs that are necessary for the day-to-day operation of the business, in particular the following:",
+"assessable": true,
+"depth": 3
+},
+{
+"urn": "urn:intuitem:risk:req_node:rts-dora-ict-related-incidents:7.2.a",
+"parent_urn": "urn:intuitem:risk:req_node:rts-dora-ict-related-incidents:7.2",
+"ref_id": "7.2.a",
+"name": null,
+"description": "costs for general maintenance of infrastructure, equipment, hardware and software, and costs for keeping skills of staff up to date;",
+"assessable": true,
+"depth": 4
+},
+{
+"urn": "urn:intuitem:risk:req_node:rts-dora-ict-related-incidents:7.2.b",
+"parent_urn": "urn:intuitem:risk:req_node:rts-dora-ict-related-incidents:7.2",
+"ref_id": "7.2.b",
+"name": null,
+"description": "internal or external costs to enhance the business after the incident, including upgrades, improvements and risk assessment initiatives;",
+"assessable": true,
+"depth": 4
+},
+{
+"urn": "urn:intuitem:risk:req_node:rts-dora-ict-related-incidents:7.2.c",
+"parent_urn": "urn:intuitem:risk:req_node:rts-dora-ict-related-incidents:7.2",
+"ref_id": "7.2.c",
+"name": null,
+"description": "insurance premiums.",
+"assessable": true,
+"depth": 4
+},
+{
+"urn": "urn:intuitem:risk:req_node:rts-dora-ict-related-incidents:7.3",
+"parent_urn": "urn:intuitem:risk:req_node:rts-dora-ict-related-incidents:article-7",
+"ref_id": "7.3",
+"name": null,
+"description": "Financial entities shall calculate the amounts of costs and losses based on data available at the time of reporting. Where the actual amounts of costs and losses cannot be determined, financial entities shall estimate those amounts.",
+"assessable": true,
+"depth": 3
+},
+{
+"urn": "urn:intuitem:risk:req_node:rts-dora-ict-related-incidents:7.4",
+"parent_urn": "urn:intuitem:risk:req_node:rts-dora-ict-related-incidents:article-7",
+"ref_id": "7.4",
+"name": null,
+"description": "When assessing the economic impact of the incident, financial entities shall sum up the costs and losses referred to in paragraph 1.",
+"assessable": true,
+"depth": 3
+},
+{
+"urn": "urn:intuitem:risk:req_node:rts-dora-ict-related-incidents:chapter-ii",
+"parent_urn": null,
+"ref_id": "Chapter II",
+"name": null,
+"description": "Major incidents and materiality thresholds",
+"assessable": false,
+"depth": 1
+},
+{
+"urn": "urn:intuitem:risk:req_node:rts-dora-ict-related-incidents:article-8",
+"parent_urn": "urn:intuitem:risk:req_node:rts-dora-ict-related-incidents:chapter-ii",
+"ref_id": "Article 8",
+"name": null,
+"description": "Major incidents",
+"assessable": false,
+"depth": 2
+},
+{
+"urn": "urn:intuitem:risk:req_node:rts-dora-ict-related-incidents:8.1",
+"parent_urn": "urn:intuitem:risk:req_node:rts-dora-ict-related-incidents:article-8",
+"ref_id": "8.1",
+"name": null,
+"description": "An incident shall be considered a major incident for the purposes of Article 19(1) of Regulation (EU) 2022/2554 where it has affected critical services as referred to in Article 6 and where either of the following conditions is fulfilled:",
+"assessable": true,
+"depth": 3
+},
+{
+"urn": "urn:intuitem:risk:req_node:rts-dora-ict-related-incidents:8.1.a",
+"parent_urn": "urn:intuitem:risk:req_node:rts-dora-ict-related-incidents:8.1",
+"ref_id": "8.1.a",
+"name": null,
+"description": "the materiality threshold referred to in Article 9(5), point (b), is met;",
+"assessable": true,
+"depth": 4
+},
+{
+"urn": "urn:intuitem:risk:req_node:rts-dora-ict-related-incidents:8.1.b",
+"parent_urn": "urn:intuitem:risk:req_node:rts-dora-ict-related-incidents:8.1",
+"ref_id": "8.1.b",
+"name": null,
+"description": "two or more of the other materiality thresholds referred to in Articles 9(1) to (6) are met.",
+"assessable": true,
+"depth": 4
+},
+{
+"urn": "urn:intuitem:risk:req_node:rts-dora-ict-related-incidents:8.2",
+"parent_urn": "urn:intuitem:risk:req_node:rts-dora-ict-related-incidents:article-8",
+"ref_id": "8.2",
+"name": null,
+"description": "Recurring incidents that individually are not considered a major incident in accordance with paragraph 1 shall be considered as one major incident where they meet all of the following conditions:",
+"assessable": true,
+"depth": 3
+},
+{
+"urn": "urn:intuitem:risk:req_node:rts-dora-ict-related-incidents:8.2.a",
+"parent_urn": "urn:intuitem:risk:req_node:rts-dora-ict-related-incidents:8.2",
+"ref_id": "8.2.a",
+"name": null,
+"description": "they have occurred at least twice within 6 months;",
+"assessable": true,
+"depth": 4
+},
+{
+"urn": "urn:intuitem:risk:req_node:rts-dora-ict-related-incidents:8.2.b",
+"parent_urn": "urn:intuitem:risk:req_node:rts-dora-ict-related-incidents:8.2",
+"ref_id": "8.2.b",
+"name": null,
+"description": "they have the same apparent root cause as referred to in Article 20(b) of Regulation (EU) 2022/2554;",
+"assessable": true,
+"depth": 4
+},
+{
+"urn": "urn:intuitem:risk:req_node:rts-dora-ict-related-incidents:8.2.c",
+"parent_urn": "urn:intuitem:risk:req_node:rts-dora-ict-related-incidents:8.2",
+"ref_id": "8.2.c",
+"name": null,
+"description": "they collectively fulfil the criteria for being considered a major incident set out in paragraph 1.",
+"assessable": true,
+"depth": 4
+},
+{
+"urn": "urn:intuitem:risk:req_node:rts-dora-ict-related-incidents:node63",
+"parent_urn": "urn:intuitem:risk:req_node:rts-dora-ict-related-incidents:article-8",
+"ref_id": null,
+"name": null,
+"description": "Financial entities shall assess the existence of recurring incidents on a monthly basis.",
+"assessable": true,
+"depth": 3
+},
+{
+"urn": "urn:intuitem:risk:req_node:rts-dora-ict-related-incidents:node64",
+"parent_urn": "urn:intuitem:risk:req_node:rts-dora-ict-related-incidents:article-8",
+"ref_id": null,
+"name": null,
+"description": "This paragraph does not apply to microenterprises and to financial entities listed in Article 16(1) of Regulation (EU) 2022/2554.",
+"assessable": true,
+"depth": 3
+},
+{
+"urn": "urn:intuitem:risk:req_node:rts-dora-ict-related-incidents:article-9",
+"parent_urn": "urn:intuitem:risk:req_node:rts-dora-ict-related-incidents:chapter-ii",
+"ref_id": "Article 9",
+"name": null,
+"description": "Materiality thresholds for determining major incidents",
+"assessable": false,
+"depth": 2
+},
+{
+"urn": "urn:intuitem:risk:req_node:rts-dora-ict-related-incidents:9.1",
+"parent_urn": "urn:intuitem:risk:req_node:rts-dora-ict-related-incidents:article-9",
+"ref_id": "9.1",
+"name": null,
+"description": "The materiality threshold for the criterion ‘clients, financial counterparts and transactions’ is met where any of the following conditions are fulfilled:",
+"assessable": true,
+"depth": 3
+},
+{
+"urn": "urn:intuitem:risk:req_node:rts-dora-ict-related-incidents:9.1.a",
+"parent_urn": "urn:intuitem:risk:req_node:rts-dora-ict-related-incidents:9.1",
+"ref_id": "9.1.a",
+"name": null,
+"description": "the number of affected clients is higher than 10 % of all clients using the affected service;",
+"assessable": true,
+"depth": 4
+},
+{
+"urn": "urn:intuitem:risk:req_node:rts-dora-ict-related-incidents:9.1.b",
+"parent_urn": "urn:intuitem:risk:req_node:rts-dora-ict-related-incidents:9.1",
+"ref_id": "9.1.b",
+"name": null,
+"description": "the number of affected clients using the affected service is higher than 100 000;",
+"assessable": true,
+"depth": 4
+},
+{
+"urn": "urn:intuitem:risk:req_node:rts-dora-ict-related-incidents:9.1.c",
+"parent_urn": "urn:intuitem:risk:req_node:rts-dora-ict-related-incidents:9.1",
+"ref_id": "9.1.c",
+"name": null,
+"description": "the number of affected financial counterparts is higher than 30 % of all financial counterparts carrying out activities related to the provision of the affected service;",
+"assessable": true,
+"depth": 4
+},
+{
+"urn": "urn:intuitem:risk:req_node:rts-dora-ict-related-incidents:9.1.d",
+"parent_urn": "urn:intuitem:risk:req_node:rts-dora-ict-related-incidents:9.1",
+"ref_id": "9.1.d",
+"name": null,
+"description": "the number of affected transactions is higher than 10 % of the daily average number of transactions carried out by the financial entity related to the affected service;",
+"assessable": true,
+"depth": 4
+},
+{
+"urn": "urn:intuitem:risk:req_node:rts-dora-ict-related-incidents:9.1.e",
+"parent_urn": "urn:intuitem:risk:req_node:rts-dora-ict-related-incidents:9.1",
+"ref_id": "9.1.e",
+"name": null,
+"description": "the amount of affected transactions is higher than 10 % of the daily average value of transactions carried out by the financial entity related to the affected service;",
+"assessable": true,
+"depth": 4
+},
+{
+"urn": "urn:intuitem:risk:req_node:rts-dora-ict-related-incidents:9.1.f",
+"parent_urn": "urn:intuitem:risk:req_node:rts-dora-ict-related-incidents:9.1",
+"ref_id": "9.1.f",
+"name": null,
+"description": "clients or financial counterparts which have been identified as relevant in accordance with Article 1(3) have been affected.",
+"assessable": true,
+"depth": 4
+},
+{
+"urn": "urn:intuitem:risk:req_node:rts-dora-ict-related-incidents:node73",
+"parent_urn": "urn:intuitem:risk:req_node:rts-dora-ict-related-incidents:article-9",
+"ref_id": null,
+"name": null,
+"description": "Where the actual number of clients or financial counterparts affected or the actual number or amount of transactions affected cannot be determined, the financial entity shall estimate those numbers or amounts based on available data from comparable reference periods.",
+"assessable": true,
+"depth": 3
+},
+{
+"urn": "urn:intuitem:risk:req_node:rts-dora-ict-related-incidents:9.2",
+"parent_urn": "urn:intuitem:risk:req_node:rts-dora-ict-related-incidents:article-9",
+"ref_id": "9.2",
+"name": null,
+"description": "The materiality threshold for the criterion ‘reputational impact’ is met where any of the conditions set out in Article 2, points (a) to (d), are fulfilled.",
+"assessable": true,
+"depth": 3
+},
+{
+"urn": "urn:intuitem:risk:req_node:rts-dora-ict-related-incidents:9.3",
+"parent_urn": "urn:intuitem:risk:req_node:rts-dora-ict-related-incidents:article-9",
+"ref_id": "9.3",
+"name": null,
+"description": "The materiality threshold for the criterion ‘duration and service downtime’ is met where any of the following conditions are fulfilled:",
+"assessable": true,
+"depth": 3
+},
+{
+"urn": "urn:intuitem:risk:req_node:rts-dora-ict-related-incidents:9.3.a",
+"parent_urn": "urn:intuitem:risk:req_node:rts-dora-ict-related-incidents:9.3",
+"ref_id": "9.3.a",
+"name": null,
+"description": "the duration of the incident is longer than 24 hours;",
+"assessable": true,
+"depth": 4
+},
+{
+"urn": "urn:intuitem:risk:req_node:rts-dora-ict-related-incidents:9.3.b",
+"parent_urn": "urn:intuitem:risk:req_node:rts-dora-ict-related-incidents:9.3",
+"ref_id": "9.3.b",
+"name": null,
+"description": "the service downtime is longer than 2 hours for ICT services that support critical or important functions.",
+"assessable": true,
+"depth": 4
+},
+{
+"urn": "urn:intuitem:risk:req_node:rts-dora-ict-related-incidents:9.4",
+"parent_urn": "urn:intuitem:risk:req_node:rts-dora-ict-related-incidents:article-9",
+"ref_id": "9.4",
+"name": null,
+"description": "The materiality threshold for the criterion ‘geographical spread’ is met where the incident has an impact in two or more Member States in accordance with Article 4.",
+"assessable": true,
+"depth": 3
+},
+{
+"urn": "urn:intuitem:risk:req_node:rts-dora-ict-related-incidents:9.5",
+"parent_urn": "urn:intuitem:risk:req_node:rts-dora-ict-related-incidents:article-9",
+"ref_id": "9.5",
+"name": null,
+"description": "The materiality threshold for the criterion ‘data losses’ is met where any of the following conditions are fulfilled:",
+"assessable": true,
+"depth": 3
+},
+{
+"urn": "urn:intuitem:risk:req_node:rts-dora-ict-related-incidents:9.5.a",
+"parent_urn": "urn:intuitem:risk:req_node:rts-dora-ict-related-incidents:9.5",
+"ref_id": "9.5.a",
+"name": null,
+"description": "any impact as referred to in Article 5 on the availability, authenticity, integrity or confidentiality of data has or will have an adverse impact on the implementation of the business objectives of the financial entity or on its ability to meet regulatory requirements;",
+"assessable": true,
+"depth": 4
+},
+{
+"urn": "urn:intuitem:risk:req_node:rts-dora-ict-related-incidents:9.5.b",
+"parent_urn": "urn:intuitem:risk:req_node:rts-dora-ict-related-incidents:9.5",
+"ref_id": "9.5.b",
+"name": null,
+"description": "any successful, malicious and unauthorised access not covered by point (a) occurs to network and information systems, where such access may result in data losses.",
+"assessable": true,
+"depth": 4
+},
+{
+"urn": "urn:intuitem:risk:req_node:rts-dora-ict-related-incidents:9.6",
+"parent_urn": "urn:intuitem:risk:req_node:rts-dora-ict-related-incidents:article-9",
+"ref_id": "9.6",
+"name": null,
+"description": "The materiality threshold for the criterion ‘economic impact’ is met where the costs and losses incurred by the financial entity due to the incident have exceeded or are likely to exceed 100 000 euro.",
+"assessable": true,
+"depth": 3
+},
+{
+"urn": "urn:intuitem:risk:req_node:rts-dora-ict-related-incidents:chapter-iii",
+"parent_urn": null,
+"ref_id": "Chapter III",
+"name": null,
+"description": "Significant Cyber threats",
+"assessable": false,
+"depth": 1
+},
+{
+"urn": "urn:intuitem:risk:req_node:rts-dora-ict-related-incidents:article-10",
+"parent_urn": "urn:intuitem:risk:req_node:rts-dora-ict-related-incidents:chapter-iii",
+"ref_id": "Article 10",
+"name": null,
+"description": "High materiality thresholds for determining significant cyber threats",
+"assessable": false,
+"depth": 2
+},
+{
+"urn": "urn:intuitem:risk:req_node:rts-dora-ict-related-incidents:node85",
+"parent_urn": "urn:intuitem:risk:req_node:rts-dora-ict-related-incidents:article-10",
+"ref_id": null,
+"name": null,
+"description": "For the purposes of Article 18(2) of Regulation (EU) 2022/2554, a cyber threat shall be considered significant where all of the following conditions are fulfilled:",
+"assessable": true,
+"depth": 3
+},
+{
+"urn": "urn:intuitem:risk:req_node:rts-dora-ict-related-incidents:10.a",
+"parent_urn": "urn:intuitem:risk:req_node:rts-dora-ict-related-incidents:node85",
+"ref_id": "10.a",
+"name": null,
+"description": "the cyber threat, if materialised, could affect or could have affected critical or important functions of the financial entity, or could affect other financial entities, third party providers, clients or financial counterparts, based on information available to the financial entity;",
+"assessable": true,
+"depth": 4
+},
+{
+"urn": "urn:intuitem:risk:req_node:rts-dora-ict-related-incidents:10.b",
+"parent_urn": "urn:intuitem:risk:req_node:rts-dora-ict-related-incidents:node85",
+"ref_id": "10.b",
+"name": null,
+"description": "the cyber threat has a high probability of materialisation at the financial entity or at other financial entities, taking into account at least the following elements:",
+"assessable": true,
+"depth": 4
+},
+{
+"urn": "urn:intuitem:risk:req_node:rts-dora-ict-related-incidents:10.b.i",
+"parent_urn": "urn:intuitem:risk:req_node:rts-dora-ict-related-incidents:10.b",
+"ref_id": "10.b.i",
+"name": null,
+"description": "applicable risks related to the cyber threat referred to in point (a), including potential vulnerabilities of the systems of the financial entity that can be exploited;",
+"assessable": true,
+"depth": 5
+},
+{
+"urn": "urn:intuitem:risk:req_node:rts-dora-ict-related-incidents:10.b.ii",
+"parent_urn": "urn:intuitem:risk:req_node:rts-dora-ict-related-incidents:10.b",
+"ref_id": "10.b.ii",
+"name": null,
+"description": "the capabilities and intent of threat actors to the extent known by the financial entity;",
+"assessable": true,
+"depth": 5
+},
+{
+"urn": "urn:intuitem:risk:req_node:rts-dora-ict-related-incidents:10.b.iii",
+"parent_urn": "urn:intuitem:risk:req_node:rts-dora-ict-related-incidents:10.b",
+"ref_id": "10.b.iii",
+"name": null,
+"description": "the persistence of the threat and any accrued knowledge about incidents that have impacted the financial entity or its third-party provider, clients or financial counterparts;",
+"assessable": true,
+"depth": 5
+},
+{
+"urn": "urn:intuitem:risk:req_node:rts-dora-ict-related-incidents:10.c",
+"parent_urn": "urn:intuitem:risk:req_node:rts-dora-ict-related-incidents:node85",
+"ref_id": "10.c",
+"name": null,
+"description": "the cyber threat could, if materialised, meet any of the following:",
+"assessable": true,
+"depth": 4
+},
+{
+"urn": "urn:intuitem:risk:req_node:rts-dora-ict-related-incidents:10.c.i",
+"parent_urn": "urn:intuitem:risk:req_node:rts-dora-ict-related-incidents:10.c",
+"ref_id": "10.c.i",
+"name": null,
+"description": "the criterion regarding criticality of services set out in Article 18(1), point (e), of Regulation (EU) 2022/2554, as specified in Article 6 of this Regulation;",
+"assessable": true,
+"depth": 5
+},
+{
+"urn": "urn:intuitem:risk:req_node:rts-dora-ict-related-incidents:10.c.ii",
+"parent_urn": "urn:intuitem:risk:req_node:rts-dora-ict-related-incidents:10.c",
+"ref_id": "10.c.ii",
+"name": null,
+"description": "the materiality threshold set out in Article 9(1);",
+"assessable": true,
+"depth": 5
+},
+{
+"urn": "urn:intuitem:risk:req_node:rts-dora-ict-related-incidents:10.c.iii",
+"parent_urn": "urn:intuitem:risk:req_node:rts-dora-ict-related-incidents:10.c",
+"ref_id": "10.c.iii",
+"name": null,
+"description": "the materiality threshold set out in Article 9(4).",
+"assessable": true,
+"depth": 5
+},
+{
+"urn": "urn:intuitem:risk:req_node:rts-dora-ict-related-incidents:node95",
+"parent_urn": "urn:intuitem:risk:req_node:rts-dora-ict-related-incidents:article-10",
+"ref_id": null,
+"name": null,
+"description": "Where, depending on the type of cyber threat and available information, the financial entity concludes that the materiality thresholds set out in Article 9(2), (3), (5) and (6) could be met, those thresholds may also be considered.",
+"assessable": true,
+"depth": 3
+},
+{
+"urn": "urn:intuitem:risk:req_node:rts-dora-ict-related-incidents:chapter-iv",
+"parent_urn": null,
+"ref_id": "Chapter IV",
+"name": null,
+"description": "Relevance of major incidents to competent authorities in other Member States and details of reports to be shared with other competent authorities",
+"assessable": false,
+"depth": 1
+},
+{
+"urn": "urn:intuitem:risk:req_node:rts-dora-ict-related-incidents:article-11",
+"parent_urn": "urn:intuitem:risk:req_node:rts-dora-ict-related-incidents:chapter-iv",
+"ref_id": "Article 11",
+"name": null,
+"description": "Relevance of major incidents to competent authorities in other Member States",
+"assessable": false,
+"depth": 2
+},
+{
+"urn": "urn:intuitem:risk:req_node:rts-dora-ict-related-incidents:node98",
+"parent_urn": "urn:intuitem:risk:req_node:rts-dora-ict-related-incidents:article-11",
+"ref_id": null,
+"name": null,
+"description": "The assessment of whether the major incident is relevant for competent authorities in other Member States as referred to in Article 19(7) of Regulation (EU) 2022/2554 shall be based on whether the incident has a root cause originating from another Member State or whether the incident has or has had a significant impact in another Member State in relation to any of the following:",
+"assessable": false,
+"depth": 3
+},
+{
+"urn": "urn:intuitem:risk:req_node:rts-dora-ict-related-incidents:11.a",
+"parent_urn": "urn:intuitem:risk:req_node:rts-dora-ict-related-incidents:node98",
+"ref_id": "11.a",
+"name": null,
+"description": "clients or financial counterparts;",
+"assessable": false,
+"depth": 4
+},
+{
+"urn": "urn:intuitem:risk:req_node:rts-dora-ict-related-incidents:11.b",
+"parent_urn": "urn:intuitem:risk:req_node:rts-dora-ict-related-incidents:node98",
+"ref_id": "11.b",
+"name": null,
+"description": "a branch of the financial entity or another financial entity within the group;",
+"assessable": false,
+"depth": 4
+},
+{
+"urn": "urn:intuitem:risk:req_node:rts-dora-ict-related-incidents:11.c",
+"parent_urn": "urn:intuitem:risk:req_node:rts-dora-ict-related-incidents:node98",
+"ref_id": "11.c",
+"name": null,
+"description": "a financial market infrastructure or a third-party provider which may affect financial entities to which they provide services.",
+"assessable": false,
+"depth": 4
+},
+{
+"urn": "urn:intuitem:risk:req_node:rts-dora-ict-related-incidents:article-12",
+"parent_urn": "urn:intuitem:risk:req_node:rts-dora-ict-related-incidents:chapter-iv",
+"ref_id": "Article 12",
+"name": null,
+"description": "Details of major incidents to be shared with other competent authorities",
+"assessable": false,
+"depth": 2
+},
+{
+"urn": "urn:intuitem:risk:req_node:rts-dora-ict-related-incidents:node103",
+"parent_urn": "urn:intuitem:risk:req_node:rts-dora-ict-related-incidents:article-12",
+"ref_id": null,
+"name": null,
+"description": "The details of major incidents to be submitted by competent authorities to other competent authorities in accordance with Article 19(6) of Regulation (EU) 2022/2554 and the notifications to be submitted by EBA, ESMA or EIOPA and the ECB to the relevant competent authorities in other Member States in accordance with Article 19(7) of that Regulation shall contain the same level of information, without any anonymisation, as the notifications and reports of major incidents received from financial entities in accordance with Article 19(4) of Regulation (EU) 2022/2554.",
+"assessable": false,
+"depth": 3
+},
+{
+"urn": "urn:intuitem:risk:req_node:rts-dora-ict-related-incidents:chapter-v",
+"parent_urn": null,
+"ref_id": "Chapter V",
+"name": null,
+"description": "final provisions",
+"assessable": false,
+"depth": 1
+},
+{
+"urn": "urn:intuitem:risk:req_node:rts-dora-ict-related-incidents:article-13",
+"parent_urn": "urn:intuitem:risk:req_node:rts-dora-ict-related-incidents:chapter-v",
+"ref_id": "Article 13",
+"name": null,
+"description": "Entry into force",
+"assessable": false,
+"depth": 2
+},
+{
+"urn": "urn:intuitem:risk:req_node:rts-dora-ict-related-incidents:node106",
+"parent_urn": "urn:intuitem:risk:req_node:rts-dora-ict-related-incidents:article-13",
+"ref_id": null,
+"name": null,
+"description": "This Regulation shall enter into force on the twentieth day following that of its publication in the Official Journal of the European Union",
+"assessable": false,
+"depth": 3
+}
+]
+}

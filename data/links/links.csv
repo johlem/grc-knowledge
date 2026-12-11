@@ -1,0 +1,10 @@
+id,from,to,relation,claims,note
+L-001,dora-rts-2025-301:5.1,dora:19.4,implements,DORA-02;DORA-04;DORA-05,RTS 2025/301 Art. 5(1) sets the time limits for the reports of DORA Art. 19(4)(a)–(c)
+L-002,dora-rts-2025-301:5.1.a,nis2:23.4.a,parallel,DORA-02;NIS2-02,DORA initial notification (4 h from classification / 24 h from awareness) vs NIS2 early warning (24 h from awareness)
+L-003,dora-rts-2025-301:5.1.b,nis2:23.4.b,parallel,DORA-04;NIS2-02,DORA intermediate report (72 h from the initial submission) vs NIS2 incident notification (72 h from awareness): different starting points
+L-004,dora-rts-2025-301:5.1.c,nis2:23.4.d,parallel,DORA-05;NIS2-03,Final reports: one month after the latest intermediate report (DORA) vs one month after the incident notification (NIS2)
+L-005,dora-rts-2025-301:5.1.a,gdpr:33.1,parallel,DORA-02;GDPR-01,An ICT incident that is also a personal-data breach starts the GDPR 72 h clock to the CNPD
+L-006,dora-rts-2025-301:5.1.a,ai-act:73.2,parallel,DORA-02;AI-07,An incident caused by a high-risk AI system can also be an AI Act serious incident (15 days; shorter in some cases)
+L-007,dora-rts-2025-301:5.5,dora-rts-2025-301:5.4,limits,DORA-06,Weekend and bank-holiday relief does not apply to credit institutions' initial notification and intermediate report
+L-008,dora-rts-2025-301:3,dora-rts-2024-1772:8,depends-on,DORA-34,The intermediate report must show how the classification criteria of RTS 2024/1772 Art. 1–8 were met
+L-009,dora-rts-2025-301:4.e,dora-rts-2024-1772:7,depends-on,DORA-37;DORA-38,Final report costs and losses follow the economic-impact definition of RTS 2024/1772 Art. 7

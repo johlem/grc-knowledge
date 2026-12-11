@@ -1,0 +1,167 @@
+{
+"source_file": "nis2-directive.yaml",
+"source_repo": "https://github.com/intuitem/ciso-assistant-community",
+"library_urn": "urn:intuitem:risk:library:nis2-directive",
+"name": "NIS 2 directive requirements",
+"version": 3,
+"publication_date": "2024-02-11",
+"copyright": "European law",
+"packager": "intuitem",
+"framework_ref_id": "NIS2-directive",
+"description": "Requirements from article 21 of directive 2022/2555 of the european parliament and of the council of 14 December 2022 on measures for a high common level of cybersecurity across the Union.",
+"requirement_nodes": [
+{
+"urn": "urn:intuitem:risk:req_node:nis2-directive:node2",
+"parent_urn": null,
+"ref_id": null,
+"name": "Article 21",
+"description": "Cybersecurity risk-management measures",
+"assessable": false,
+"depth": 1
+},
+{
+"urn": "urn:intuitem:risk:req_node:nis2-directive:21.1",
+"parent_urn": "urn:intuitem:risk:req_node:nis2-directive:node2",
+"ref_id": "21.1",
+"name": null,
+"description": "Member States shall ensure that essential and important entities take appropriate and proportionate technical, operational and organisational measures to manage the risks posed to the security of network and information systems which those entities use for their operations or for the provision of their services, and to prevent or minimise the impact of incidents on recipients of their services and on other services.",
+"assessable": true,
+"depth": 2
+},
+{
+"urn": "urn:intuitem:risk:req_node:nis2-directive:21.1.sp2",
+"parent_urn": "urn:intuitem:risk:req_node:nis2-directive:21.1",
+"ref_id": "21.1.sp2",
+"name": null,
+"description": "Taking into account the state-of-the-art and, where applicable, relevant European and international standards, as well as the cost of implementation, the measures referred to in the first subparagraph shall ensure a level of security of network and information systems appropriate to the risks posed.",
+"assessable": true,
+"depth": 3
+},
+{
+"urn": "urn:intuitem:risk:req_node:nis2-directive:21.2",
+"parent_urn": "urn:intuitem:risk:req_node:nis2-directive:node2",
+"ref_id": "21.2",
+"name": null,
+"description": "The measures referred to in paragraph 1 shall be based on an all-hazards approach that aims to protect network and information systems and the physical environment of those systems from incidents, and shall include at least the following:",
+"assessable": true,
+"depth": 2
+},
+{
+"urn": "urn:intuitem:risk:req_node:nis2-directive:21.2.a",
+"parent_urn": "urn:intuitem:risk:req_node:nis2-directive:21.2",
+"ref_id": "21.2.a",
+"name": null,
+"description": "policies on risk analysis and information system security;",
+"assessable": true,
+"depth": 3
+},
+{
+"urn": "urn:intuitem:risk:req_node:nis2-directive:21.2.b",
+"parent_urn": "urn:intuitem:risk:req_node:nis2-directive:21.2",
+"ref_id": "21.2.b",
+"name": null,
+"description": "incident handling;",
+"assessable": true,
+"depth": 3
+},
+{
+"urn": "urn:intuitem:risk:req_node:nis2-directive:21.2.c",
+"parent_urn": "urn:intuitem:risk:req_node:nis2-directive:21.2",
+"ref_id": "21.2.c",
+"name": null,
+"description": "business continuity, such as backup management and disaster recovery, and crisis management;",
+"assessable": true,
+"depth": 3
+},
+{
+"urn": "urn:intuitem:risk:req_node:nis2-directive:21.2.d",
+"parent_urn": "urn:intuitem:risk:req_node:nis2-directive:21.2",
+"ref_id": "21.2.d",
+"name": null,
+"description": "supply chain security, including security-related aspects concerning the relationships between each entity and its direct suppliers or service providers;",
+"assessable": true,
+"depth": 3
+},
+{
+"urn": "urn:intuitem:risk:req_node:nis2-directive:21.2.e",
+"parent_urn": "urn:intuitem:risk:req_node:nis2-directive:21.2",
+"ref_id": "21.2.e",
+"name": null,
+"description": "security in network and information systems acquisition, development and maintenance, including vulnerability handling and disclosure;",
+"assessable": true,
+"depth": 3
+},
+{
+"urn": "urn:intuitem:risk:req_node:nis2-directive:21.2.f",
+"parent_urn": "urn:intuitem:risk:req_node:nis2-directive:21.2",
+"ref_id": "21.2.f",
+"name": null,
+"description": "policies and procedures to assess the effectiveness of cybersecurity risk-management measures;",
+"assessable": true,
+"depth": 3
+},
+{
+"urn": "urn:intuitem:risk:req_node:nis2-directive:21.2.g",
+"parent_urn": "urn:intuitem:risk:req_node:nis2-directive:21.2",
+"ref_id": "21.2.g",
+"name": null,
+"description": "basic cyber hygiene practices and cybersecurity training;",
+"assessable": true,
+"depth": 3
+},
+{
+"urn": "urn:intuitem:risk:req_node:nis2-directive:21.2.h",
+"parent_urn": "urn:intuitem:risk:req_node:nis2-directive:21.2",
+"ref_id": "21.2.h",
+"name": null,
+"description": "policies and procedures regarding the use of cryptography and, where appropriate, encryption;",
+"assessable": true,
+"depth": 3
+},
+{
+"urn": "urn:intuitem:risk:req_node:nis2-directive:21.2.i",
+"parent_urn": "urn:intuitem:risk:req_node:nis2-directive:21.2",
+"ref_id": "21.2.i",
+"name": null,
+"description": "human resources security, access control policies and asset management;",
+"assessable": true,
+"depth": 3
+},
+{
+"urn": "urn:intuitem:risk:req_node:nis2-directive:21.2.j",
+"parent_urn": "urn:intuitem:risk:req_node:nis2-directive:21.2",
+"ref_id": "21.2.j",
+"name": null,
+"description": "the use of multi-factor authentication or continuous authentication solutions, secured voice, video and text communications and secured emergency communication systems within the entity, where appropriate.",
+"assessable": true,
+"depth": 3
+},
+{
+"urn": "urn:intuitem:risk:req_node:nis2-directive:21.3",
+"parent_urn": "urn:intuitem:risk:req_node:nis2-directive:node2",
+"ref_id": "21.3",
+"name": null,
+"description": "Member States shall ensure that, when considering which measures referred to in paragraph 2, point (d), of this Article are appropriate, entities take into account the vulnerabilities specific to each direct supplier and service provider and the overall quality of products and cybersecurity practices of their suppliers and service providers, including their secure development procedures. Member States shall also ensure that, when considering which measures referred to in that point are appropriate, entities are required to take into account the results of the coordinated security risk assessments of critical supply chains carried out in accordance with Article 22(1).",
+"assessable": false,
+"depth": 2
+},
+{
+"urn": "urn:intuitem:risk:req_node:nis2-directive:21.4",
+"parent_urn": "urn:intuitem:risk:req_node:nis2-directive:node2",
+"ref_id": "21.4",
+"name": null,
+"description": "Member States shall ensure that an entity that finds that it does not comply with the measures provided for in paragraph 2 takes, without undue delay, all necessary, appropriate and proportionate corrective measures.",
+"assessable": false,
+"depth": 2
+},
+{
+"urn": "urn:intuitem:risk:req_node:nis2-directive:21.5",
+"parent_urn": "urn:intuitem:risk:req_node:nis2-directive:node2",
+"ref_id": "21.5",
+"name": null,
+"description": "By 17 October 2024, the Commission shall adopt implementing acts laying down the technical and the methodological requirements of the measures referred to in paragraph 2 with regard to DNS service providers, TLD name registries, cloud computing service providers, data centre service providers, content delivery network providers, managed service providers, managed security service providers, providers of online market places, of online search engines and of social networking services platforms, and trust service providers.\n\nThe Commission may adopt implementing acts laying down the technical and the methodological requirements, as well as sectoral requirements, as necessary, of the measures referred to in paragraph 2 with regard to essential and important entities other than those referred to in the first subparagraph of this paragraph.\n\nWhen preparing the implementing acts referred to in the first and second subparagraphs of this paragraph, the Commission shall, to the extent possible, follow European and international standards, as well as relevant technical specifications. The Commission shall exchange advice and cooperate with the Cooperation Group and ENISA on the draft implementing acts in accordance with Article 14(4), point (e).\n\nThose implementing acts shall be adopted in accordance with the examination procedure referred to in Article 39(2).",
+"assessable": false,
+"depth": 2
+}
+]
+}

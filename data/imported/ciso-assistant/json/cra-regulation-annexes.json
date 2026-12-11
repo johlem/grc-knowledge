@@ -1,0 +1,1796 @@
+{
+"source_file": "cra-regulation-annexes.yaml",
+"source_repo": "https://github.com/intuitem/ciso-assistant-community",
+"library_urn": "urn:intuitem:risk:library:cra-resolution-annexes",
+"name": "Cyber Resilience Act - Annexes (CRA)",
+"version": 4,
+"publication_date": "2024-06-25",
+"copyright": "European Union law",
+"packager": "intuitem",
+"framework_ref_id": "CRA-resolution-annexes",
+"description": "Annexes to the REGULATION (EU) 2024/2847 OF THE EUROPEAN PARLIAMENT AND OF THE COUNCIL of 23 October 2024 on horizontal cybersecurity requirements for products with digital elements and amending Regulations (EU) No 168/2013 and (EU) No 2019/1020 and Directive (EU) 2020/1828 (Cyber Resilience Act)",
+"requirement_nodes": [
+{
+"urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:1",
+"parent_urn": null,
+"ref_id": "1",
+"name": "ANNEX I",
+"description": "ESSENTIAL CYBERSECURITY REQUIREMENTS",
+"assessable": false,
+"depth": 1
+},
+{
+"urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:1.1",
+"parent_urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:1",
+"ref_id": "1.1",
+"name": "Part I",
+"description": "Cybersecurity requirements relating to the properties of products with digital elements",
+"assessable": false,
+"depth": 2
+},
+{
+"urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:1.1.1",
+"parent_urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:1.1",
+"ref_id": "1.1.1",
+"name": null,
+"description": "Products with digital elements shall be designed, developed and produced in such a way that they ensure an appropriate level of cybersecurity based on the risks.",
+"assessable": true,
+"depth": 3
+},
+{
+"urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:1.1.2",
+"parent_urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:1.1",
+"ref_id": "1.1.2",
+"name": null,
+"description": "On the basis of the cybersecurity risk assessment referred to in Article 13(2) and where applicable, products with digital elements shall:",
+"assessable": false,
+"depth": 3
+},
+{
+"urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:1.1.2.a",
+"parent_urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:1.1.2",
+"ref_id": "1.1.2.a",
+"name": null,
+"description": "be made available on the market without known exploitable vulnerabilities;",
+"assessable": true,
+"depth": 4
+},
+{
+"urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:1.1.2.b",
+"parent_urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:1.1.2",
+"ref_id": "1.1.2.b",
+"name": null,
+"description": "be made available on the market with a secure by default configuration, unless otherwise agreed between manufacturer and business user in relation to a tailor-made product with digital elements, including the possibility to reset the product to its original state;",
+"assessable": true,
+"depth": 4
+},
+{
+"urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:1.1.2.c",
+"parent_urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:1.1.2",
+"ref_id": "1.1.2.c",
+"name": null,
+"description": "ensure that vulnerabilities can be addressed through security updates, including, where applicable, through automatic security updates that are installed within an appropriate timeframe enabled as a default setting, with a clear and easy-to-use opt-out mechanism, through the notification of available updates to users, and the option to temporarily postpone them;",
+"assessable": true,
+"depth": 4
+},
+{
+"urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:1.1.2.d",
+"parent_urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:1.1.2",
+"ref_id": "1.1.2.d",
+"name": null,
+"description": "ensure protection from unauthorised access by appropriate control mechanisms, including but not limited to authentication, identity or access management systems, and report on possible unauthorised access;",
+"assessable": true,
+"depth": 4
+},
+{
+"urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:1.1.2.e",
+"parent_urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:1.1.2",
+"ref_id": "1.1.2.e",
+"name": null,
+"description": "protect the confidentiality of stored, transmitted or otherwise processed data, personal or other, such as by encrypting relevant data at rest or in transit by state of the art mechanisms, and by using other technical means;",
+"assessable": true,
+"depth": 4
+},
+{
+"urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:1.1.2.f",
+"parent_urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:1.1.2",
+"ref_id": "1.1.2.f",
+"name": null,
+"description": "protect the integrity of stored, transmitted or otherwise processed data, personal or other, commands, programs and configuration against any manipulation or modification not authorised by the user, and report on corruptions;",
+"assessable": true,
+"depth": 4
+},
+{
+"urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:1.1.2.g",
+"parent_urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:1.1.2",
+"ref_id": "1.1.2.g",
+"name": null,
+"description": "process only data, personal or other, that are adequate, relevant and limited to what is necessary in relation to the intended purpose of the product with digital elements (data minimisation);",
+"assessable": true,
+"depth": 4
+},
+{
+"urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:1.1.2.h",
+"parent_urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:1.1.2",
+"ref_id": "1.1.2.h",
+"name": null,
+"description": "protect the availability of essential and basic functions, also after an incident, including through resilience and mitigation measures against denial-of-service attacks;",
+"assessable": true,
+"depth": 4
+},
+{
+"urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:1.1.2.i",
+"parent_urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:1.1.2",
+"ref_id": "1.1.2.i",
+"name": null,
+"description": "minimise the negative impact by the products themselves or connected devices on the availability of services provided by other devices or networks;",
+"assessable": true,
+"depth": 4
+},
+{
+"urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:1.1.2.j",
+"parent_urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:1.1.2",
+"ref_id": "1.1.2.j",
+"name": null,
+"description": "be designed, developed and produced to limit attack surfaces, including external interfaces;",
+"assessable": true,
+"depth": 4
+},
+{
+"urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:1.1.2.k",
+"parent_urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:1.1.2",
+"ref_id": "1.1.2.k",
+"name": null,
+"description": "be designed, developed and produced to reduce the impact of an incident using appropriate exploitation mitigation mechanisms and techniques;",
+"assessable": true,
+"depth": 4
+},
+{
+"urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:1.1.2.l",
+"parent_urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:1.1.2",
+"ref_id": "1.1.2.l",
+"name": null,
+"description": "provide security related information by recording and monitoring relevant internal activity, including the access to or modification of data, services or functions, with an opt-out mechanism for the user;",
+"assessable": true,
+"depth": 4
+},
+{
+"urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:1.1.2.m",
+"parent_urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:1.1.2",
+"ref_id": "1.1.2.m",
+"name": null,
+"description": "provide the possibility for users to securely and easily remove on a permanent basis all data and settings and, where such data can be transferred to other products or systems, ensure that this is done in a secure manner.",
+"assessable": true,
+"depth": 4
+},
+{
+"urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:1.2",
+"parent_urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:1",
+"ref_id": "1.2",
+"name": "Part II",
+"description": "Vulnerability handling requirements",
+"assessable": false,
+"depth": 2
+},
+{
+"urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:node20",
+"parent_urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:1.2",
+"ref_id": null,
+"name": null,
+"description": "Manufacturers of products with digital elements shall:",
+"assessable": false,
+"depth": 3
+},
+{
+"urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:1.2.1",
+"parent_urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:node20",
+"ref_id": "1.2.1",
+"name": null,
+"description": "identify and document vulnerabilities and components contained in products with digital elements, including by drawing up a software bill of materials in a commonly used and machine-readable format covering at the very least the top-level dependencies of the products;",
+"assessable": true,
+"depth": 4
+},
+{
+"urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:1.2.2",
+"parent_urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:node20",
+"ref_id": "1.2.2",
+"name": null,
+"description": "in relation to the risks posed to products with digital elements, address and remediate vulnerabilities without delay, including by providing security updates; where technically feasible, new security updates shall be provided separately from functionality updates;",
+"assessable": true,
+"depth": 4
+},
+{
+"urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:1.2.3",
+"parent_urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:node20",
+"ref_id": "1.2.3",
+"name": null,
+"description": "apply effective and regular tests and reviews of the security of the product with digital elements;",
+"assessable": true,
+"depth": 4
+},
+{
+"urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:1.2.4",
+"parent_urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:node20",
+"ref_id": "1.2.4",
+"name": null,
+"description": "once a security update has been made available, share and publicly disclose information about fixed vulnerabilities, including a description of the vulnerabilities, information allowing users to identify the product with digital elements affected, the impacts of the vulnerabilities, their severity and clear and accessible information helping users to remediate the vulnerabilities; in duly justified cases, where manufacturers consider the security risks of publication to outweigh the security benefits, they may delay making public information regarding a fixed vulnerability until after users have been given the possibility to apply the relevant patch;",
+"assessable": true,
+"depth": 4
+},
+{
+"urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:1.2.5",
+"parent_urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:node20",
+"ref_id": "1.2.5",
+"name": null,
+"description": "put in place and enforce a policy on coordinated vulnerability disclosure;",
+"assessable": true,
+"depth": 4
+},
+{
+"urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:1.2.6",
+"parent_urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:node20",
+"ref_id": "1.2.6",
+"name": null,
+"description": "take measures to facilitate the sharing of information about potential vulnerabilities in their product with digital elements as well as in third-party components contained in that product, including by providing a contact address for the reporting of the vulnerabilities discovered in the product with digital elements;",
+"assessable": true,
+"depth": 4
+},
+{
+"urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:1.2.7",
+"parent_urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:node20",
+"ref_id": "1.2.7",
+"name": null,
+"description": "provide for mechanisms to securely distribute updates for products with digital elements to ensure that vulnerabilities are fixed or mitigated in a timely manner and, where applicable for security updates, in an automatic manner;",
+"assessable": true,
+"depth": 4
+},
+{
+"urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:1.2.8",
+"parent_urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:node20",
+"ref_id": "1.2.8",
+"name": null,
+"description": "ensure that, where security updates are available to address identified security issues, they are disseminated without delay and, unless otherwise agreed between a manufacturer and a business user in relation to a tailor-made product with digital elements, free of charge, accompanied by advisory messages providing users with the relevant information, including on potential action to be taken.",
+"assessable": true,
+"depth": 4
+},
+{
+"urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:2",
+"parent_urn": null,
+"ref_id": "2",
+"name": "ANNEX II",
+"description": "INFORMATION AND INSTRUCTIONS TO THE USER",
+"assessable": false,
+"depth": 1
+},
+{
+"urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:node30",
+"parent_urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:2",
+"ref_id": null,
+"name": null,
+"description": "At minimum, the product with digital elements shall be accompanied by:",
+"assessable": false,
+"depth": 2
+},
+{
+"urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:2.1",
+"parent_urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:node30",
+"ref_id": "2.1",
+"name": null,
+"description": "the name, registered trade name or registered trademark of the manufacturer, and the postal address, the email address or other digital contact as well as, where available, the website at which the manufacturer can be contacted;",
+"assessable": true,
+"depth": 3
+},
+{
+"urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:2.2",
+"parent_urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:node30",
+"ref_id": "2.2",
+"name": null,
+"description": "the single point of contact where information about vulnerabilities of the product with digital elements can be reported and received, and where the manufacturer’s policy on coordinated vulnerability disclosure can be found;",
+"assessable": true,
+"depth": 3
+},
+{
+"urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:2.3",
+"parent_urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:node30",
+"ref_id": "2.3",
+"name": null,
+"description": "name and type and any additional information enabling the unique identification of the product with digital elements;",
+"assessable": true,
+"depth": 3
+},
+{
+"urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:2.4",
+"parent_urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:node30",
+"ref_id": "2.4",
+"name": null,
+"description": "the intended purpose of the product with digital elements, including the security environment provided by the manufacturer, as well as the product’s essential functionalities and information about the security properties;",
+"assessable": true,
+"depth": 3
+},
+{
+"urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:2.5",
+"parent_urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:node30",
+"ref_id": "2.5",
+"name": null,
+"description": "any known or foreseeable circumstance, related to the use of the product with digital elements in accordance with its intended purpose or under conditions of reasonably foreseeable misuse, which may lead to significant cybersecurity risks;",
+"assessable": true,
+"depth": 3
+},
+{
+"urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:2.6",
+"parent_urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:node30",
+"ref_id": "2.6",
+"name": null,
+"description": "where applicable, the internet address at which the EU declaration of conformity can be accessed;",
+"assessable": true,
+"depth": 3
+},
+{
+"urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:2.7",
+"parent_urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:node30",
+"ref_id": "2.7",
+"name": null,
+"description": "the type of technical security support offered by the manufacturer and the end-date of the support period during which users can expect vulnerabilities to be handled and to receive security updates;",
+"assessable": true,
+"depth": 3
+},
+{
+"urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:2.8",
+"parent_urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:node30",
+"ref_id": "2.8",
+"name": null,
+"description": "detailed instructions or an internet address referring to such detailed instructions and information on:",
+"assessable": true,
+"depth": 3
+},
+{
+"urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:2.8.a",
+"parent_urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:2.8",
+"ref_id": "2.8.a",
+"name": null,
+"description": "the necessary measures during initial commissioning and throughout the lifetime of the product with digital elements to ensure its secure use;",
+"assessable": true,
+"depth": 4
+},
+{
+"urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:2.8.b",
+"parent_urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:2.8",
+"ref_id": "2.8.b",
+"name": null,
+"description": "how changes to the product with digital elements can affect the security of data;",
+"assessable": true,
+"depth": 4
+},
+{
+"urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:2.8.c",
+"parent_urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:2.8",
+"ref_id": "2.8.c",
+"name": null,
+"description": "how security-relevant updates can be installed;",
+"assessable": true,
+"depth": 4
+},
+{
+"urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:2.8.d",
+"parent_urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:2.8",
+"ref_id": "2.8.d",
+"name": null,
+"description": "the secure decommissioning of the product with digital elements, including information on how user data can be securely removed;",
+"assessable": true,
+"depth": 4
+},
+{
+"urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:2.8.e",
+"parent_urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:2.8",
+"ref_id": "2.8.e",
+"name": null,
+"description": "how the default setting enabling the automatic installation of security updates, as required by Part I, point (2)(c), of Annex I, can be turned off;",
+"assessable": true,
+"depth": 4
+},
+{
+"urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:2.8.f",
+"parent_urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:2.8",
+"ref_id": "2.8.f",
+"name": null,
+"description": "where the product with digital elements is intended for integration into other products with digital elements, the information necessary for the integrator to comply with the essential cybersecurity requirements set out in Annex I and the documentation requirements set out in Annex VII.",
+"assessable": true,
+"depth": 4
+},
+{
+"urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:2.9",
+"parent_urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:node30",
+"ref_id": "2.9",
+"name": null,
+"description": "If the manufacturer decides to make available the software bill of materials to the user, information on where the software bill of materials can be accessed.",
+"assessable": true,
+"depth": 3
+},
+{
+"urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:3",
+"parent_urn": null,
+"ref_id": "3",
+"name": "ANNEX III",
+"description": "IMPORTANT PRODUCTS WITH DIGITAL ELEMENTS",
+"assessable": false,
+"depth": 1
+},
+{
+"urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:3.1",
+"parent_urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:3",
+"ref_id": "3.1",
+"name": "Class I",
+"description": null,
+"assessable": false,
+"depth": 2
+},
+{
+"urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:3.1.1",
+"parent_urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:3.1",
+"ref_id": "3.1.1",
+"name": null,
+"description": "Identity management systems and privileged access management software and hardware, including authentication and access control readers, including biometric readers",
+"assessable": true,
+"depth": 3
+},
+{
+"urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:3.1.2",
+"parent_urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:3.1",
+"ref_id": "3.1.2",
+"name": null,
+"description": "Standalone and embedded browsers",
+"assessable": true,
+"depth": 3
+},
+{
+"urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:3.1.3",
+"parent_urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:3.1",
+"ref_id": "3.1.3",
+"name": null,
+"description": "Password managers",
+"assessable": true,
+"depth": 3
+},
+{
+"urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:3.1.4",
+"parent_urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:3.1",
+"ref_id": "3.1.4",
+"name": null,
+"description": "Software that searches for, removes, or quarantines malicious software",
+"assessable": true,
+"depth": 3
+},
+{
+"urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:3.1.5",
+"parent_urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:3.1",
+"ref_id": "3.1.5",
+"name": null,
+"description": "Products with digital elements with the function of virtual private network (VPN)",
+"assessable": true,
+"depth": 3
+},
+{
+"urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:3.1.6",
+"parent_urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:3.1",
+"ref_id": "3.1.6",
+"name": null,
+"description": "Network management systems",
+"assessable": true,
+"depth": 3
+},
+{
+"urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:3.1.7",
+"parent_urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:3.1",
+"ref_id": "3.1.7",
+"name": null,
+"description": "Security information and event management (SIEM) systems",
+"assessable": true,
+"depth": 3
+},
+{
+"urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:3.1.8",
+"parent_urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:3.1",
+"ref_id": "3.1.8",
+"name": null,
+"description": "Boot managers",
+"assessable": true,
+"depth": 3
+},
+{
+"urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:3.1.9",
+"parent_urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:3.1",
+"ref_id": "3.1.9",
+"name": null,
+"description": "Public key infrastructure and digital certificate issuance software",
+"assessable": true,
+"depth": 3
+},
+{
+"urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:3.1.9'",
+"parent_urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:3.1",
+"ref_id": "3.1.10",
+"name": null,
+"description": "Physical and virtual network interfaces",
+"assessable": true,
+"depth": 3
+},
+{
+"urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:3.1.10",
+"parent_urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:3.1",
+"ref_id": "3.1.11",
+"name": null,
+"description": "Operating systems",
+"assessable": true,
+"depth": 3
+},
+{
+"urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:3.1.11",
+"parent_urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:3.1",
+"ref_id": "3.1.12",
+"name": null,
+"description": "Routers, modems intended for the connection to the internet, and switches",
+"assessable": true,
+"depth": 3
+},
+{
+"urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:3.1.12",
+"parent_urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:3.1",
+"ref_id": "3.1.13",
+"name": null,
+"description": "Microprocessors with security-related functionalities",
+"assessable": true,
+"depth": 3
+},
+{
+"urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:3.1.13",
+"parent_urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:3.1",
+"ref_id": "3.1.14",
+"name": null,
+"description": "Microcontrollers with security-related functionalities",
+"assessable": true,
+"depth": 3
+},
+{
+"urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:3.1.14",
+"parent_urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:3.1",
+"ref_id": "3.1.15",
+"name": null,
+"description": "Application specific integrated circuits (ASIC) and field-programmable gate arrays (FPGA) with security-related functionalities",
+"assessable": true,
+"depth": 3
+},
+{
+"urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:3.1.15",
+"parent_urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:3.1",
+"ref_id": "3.1.16",
+"name": null,
+"description": "Smart home general purpose virtual assistants",
+"assessable": true,
+"depth": 3
+},
+{
+"urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:3.1.16",
+"parent_urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:3.1",
+"ref_id": "3.1.17",
+"name": null,
+"description": "Smart home products with security functionalities, including smart door locks, security cameras, baby monitoring systems and alarm systems",
+"assessable": true,
+"depth": 3
+},
+{
+"urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:3.1.17",
+"parent_urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:3.1",
+"ref_id": "3.1.18",
+"name": null,
+"description": "Internet connected toys covered by Directive 2009/48/EC of the European Parliament and of the Council that have social interactive features (e.g. speaking or filming) or that have location tracking features\n\n(4) Directive 2009/48/EC of the European Parliament and of the Council of 18 June 2009 on the safety of toys (OJ L 170, 30.6.2009, p. 1).",
+"assessable": true,
+"depth": 3
+},
+{
+"urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:3.1.18",
+"parent_urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:3.1",
+"ref_id": "3.1.19",
+"name": null,
+"description": "Personal wearable products to be worn or placed on a human body that have a health monitoring (such as tracking) purpose and to which Regulation (EU) 2017/745 or (EU) No 2017/746 do not apply, or personal wearable products that are intended for the use by and for children",
+"assessable": true,
+"depth": 3
+},
+{
+"urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:3.2",
+"parent_urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:3",
+"ref_id": "3.2",
+"name": "Class II",
+"description": null,
+"assessable": false,
+"depth": 2
+},
+{
+"urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:3.2.1",
+"parent_urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:3.2",
+"ref_id": "3.2.1",
+"name": null,
+"description": "Hypervisors and container runtime systems that support virtualised execution of operating systems and similar environments",
+"assessable": true,
+"depth": 3
+},
+{
+"urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:3.2.2",
+"parent_urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:3.2",
+"ref_id": "3.2.2",
+"name": null,
+"description": "Firewalls, intrusion detection and prevention systems",
+"assessable": true,
+"depth": 3
+},
+{
+"urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:3.2.3",
+"parent_urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:3.2",
+"ref_id": "3.2.3",
+"name": null,
+"description": "Tamper-resistant microprocessors",
+"assessable": true,
+"depth": 3
+},
+{
+"urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:3.2.4",
+"parent_urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:3.2",
+"ref_id": "3.2.4",
+"name": null,
+"description": "Tamper-resistant microcontrollers",
+"assessable": true,
+"depth": 3
+},
+{
+"urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:4",
+"parent_urn": null,
+"ref_id": "4",
+"name": "ANNEX IV",
+"description": "CRITICAL PRODUCTS WITH DIGITAL ELEMENTS",
+"assessable": false,
+"depth": 1
+},
+{
+"urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:4.1",
+"parent_urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:4",
+"ref_id": "4.1",
+"name": null,
+"description": "Hardware Devices with Security Boxes",
+"assessable": true,
+"depth": 2
+},
+{
+"urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:4.2",
+"parent_urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:4",
+"ref_id": "4.2",
+"name": null,
+"description": "Smart meter gateways within smart metering systems as defined in Article 2, point (23) of Directive (EU) 2019/944 of the European Parliament and of the Council and other devices for advanced security purposes, including for secure cryptoprocessing\n\n(5) Directive (EU) 2019/944 of the European Parliament and of the Council of 5 June 2019 on common rules for the internal market for electricity and amending Directive 2012/27/EU (OJ L 158, 14.6.2019, p. 125).",
+"assessable": true,
+"depth": 2
+},
+{
+"urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:4.3",
+"parent_urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:4",
+"ref_id": "4.3",
+"name": null,
+"description": "Smartcards or similar devices, including secure elements",
+"assessable": true,
+"depth": 2
+},
+{
+"urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:5",
+"parent_urn": null,
+"ref_id": "5",
+"name": "ANNEX V",
+"description": "EU DECLARATION OF CONFORMITY",
+"assessable": false,
+"depth": 1
+},
+{
+"urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:node77",
+"parent_urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:5",
+"ref_id": null,
+"name": null,
+"description": "The EU declaration of conformity referred to in Article 28, shall contain all of the following information:",
+"assessable": false,
+"depth": 2
+},
+{
+"urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:5.1",
+"parent_urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:node77",
+"ref_id": "5.1",
+"name": null,
+"description": "Name and type and any additional information enabling the unique identification of the product with digital elements",
+"assessable": true,
+"depth": 3
+},
+{
+"urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:5.2",
+"parent_urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:node77",
+"ref_id": "5.2",
+"name": null,
+"description": "Name and address of the manufacturer or its authorised representative",
+"assessable": true,
+"depth": 3
+},
+{
+"urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:5.3",
+"parent_urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:node77",
+"ref_id": "5.3",
+"name": null,
+"description": "A statement that the EU declaration of conformity is issued under the sole responsibility of the provider",
+"assessable": true,
+"depth": 3
+},
+{
+"urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:5.4",
+"parent_urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:node77",
+"ref_id": "5.4",
+"name": null,
+"description": "Object of the declaration (identification of the product with digital elements allowing traceability, which may include a photograph, where appropriate)",
+"assessable": true,
+"depth": 3
+},
+{
+"urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:5.5",
+"parent_urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:node77",
+"ref_id": "5.5",
+"name": null,
+"description": "A statement that the object of the declaration described above is in conformity with the relevant Union harmonisation legislation",
+"assessable": true,
+"depth": 3
+},
+{
+"urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:5.6",
+"parent_urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:node77",
+"ref_id": "5.6",
+"name": null,
+"description": "References to any relevant harmonised standards used or any other common specification or cybersecurity certification in relation to which conformity is declared",
+"assessable": true,
+"depth": 3
+},
+{
+"urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:5.7",
+"parent_urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:node77",
+"ref_id": "5.7",
+"name": null,
+"description": "Where applicable, the name and number of the notified body, a description of the conformity assessment procedure performed and identification of the certificate issued",
+"assessable": true,
+"depth": 3
+},
+{
+"urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:5.8",
+"parent_urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:node77",
+"ref_id": "5.8",
+"name": null,
+"description": "Additional information:\nSigned for and on behalf of:\n(place and date of issue):\n(name, function) (signature):",
+"assessable": true,
+"depth": 3
+},
+{
+"urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:6",
+"parent_urn": null,
+"ref_id": "6",
+"name": "ANNEX VI",
+"description": "SIMPLIFIED EU DECLARATION OF CONFORMITY",
+"assessable": false,
+"depth": 1
+},
+{
+"urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:node87",
+"parent_urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:6",
+"ref_id": null,
+"name": null,
+"description": "The simplified EU declaration of conformity referred to in Article 13(20) shall be provided as follows:",
+"assessable": false,
+"depth": 2
+},
+{
+"urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:node88",
+"parent_urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:6",
+"ref_id": null,
+"name": null,
+"description": "Hereby, … [name of manufacturer] declares that the product with digital elements type … [designation of type of product with digital element] is in compliance with Regulation (EU) 2024/2847.",
+"assessable": true,
+"depth": 2
+},
+{
+"urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:node89",
+"parent_urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:6",
+"ref_id": null,
+"name": null,
+"description": "The full text of the EU declaration of conformity is available at the following internet address: …",
+"assessable": true,
+"depth": 2
+},
+{
+"urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:7",
+"parent_urn": null,
+"ref_id": "7",
+"name": "ANNEX VII",
+"description": "CONTENT OF THE TECHNICAL DOCUMENTATION",
+"assessable": false,
+"depth": 1
+},
+{
+"urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:node91",
+"parent_urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:7",
+"ref_id": null,
+"name": null,
+"description": "The technical documentation referred to in Article 31 shall contain at least the following information, as applicable to the relevant product with digital elements:",
+"assessable": true,
+"depth": 2
+},
+{
+"urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:7.1",
+"parent_urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:node91",
+"ref_id": "7.1",
+"name": null,
+"description": "a general description of the product with digital elements, including:",
+"assessable": true,
+"depth": 3
+},
+{
+"urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:7.1.a",
+"parent_urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:7.1",
+"ref_id": "7.1.a",
+"name": null,
+"description": "its intended purpose;",
+"assessable": true,
+"depth": 4
+},
+{
+"urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:7.1.b",
+"parent_urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:7.1",
+"ref_id": "7.1.b",
+"name": null,
+"description": "versions of software affecting compliance with essential cybersecurity requirements;",
+"assessable": true,
+"depth": 4
+},
+{
+"urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:7.1.c",
+"parent_urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:7.1",
+"ref_id": "7.1.c",
+"name": null,
+"description": "where the product with digital elements is a hardware product, photographs or illustrations showing external features, marking and internal layout;",
+"assessable": true,
+"depth": 4
+},
+{
+"urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:7.1.d",
+"parent_urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:7.1",
+"ref_id": "7.1.d",
+"name": null,
+"description": "user information and instructions as set out in Annex II;",
+"assessable": true,
+"depth": 4
+},
+{
+"urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:7.2",
+"parent_urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:node91",
+"ref_id": "7.2",
+"name": null,
+"description": "a description of the design, development and production of the product with digital elements and vulnerability handling processes, including:",
+"assessable": true,
+"depth": 3
+},
+{
+"urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:7.2.a",
+"parent_urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:7.2",
+"ref_id": "7.2.a",
+"name": null,
+"description": "necessary information on the design and development of the product with digital elements, including, where applicable, drawings and schemes and a description of the system architecture explaining how software components build on or feed into each other and integrate into the overall processing;",
+"assessable": true,
+"depth": 4
+},
+{
+"urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:7.2.b",
+"parent_urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:7.2",
+"ref_id": "7.2.b",
+"name": null,
+"description": "necessary information and specifications of the vulnerability handling processes put in place by the manufacturer, including the software bill of materials, the coordinated vulnerability disclosure policy, evidence of the provision of a contact address for the reporting of the vulnerabilities and a description of the technical solutions chosen for the secure distribution of updates;",
+"assessable": true,
+"depth": 4
+},
+{
+"urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:7.2.c",
+"parent_urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:7.2",
+"ref_id": "7.2.c",
+"name": null,
+"description": "necessary information and specifications of the production and monitoring processes of the product with digital elements and the validation of those processes;",
+"assessable": true,
+"depth": 4
+},
+{
+"urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:7.3",
+"parent_urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:node91",
+"ref_id": "7.3",
+"name": null,
+"description": "an assessment of the cybersecurity risks against which the product with digital elements is designed, developed, produced, delivered and maintained pursuant to Article 13, including how the essential cybersecurity requirements set out in Part I of Annex I are applicable;",
+"assessable": true,
+"depth": 3
+},
+{
+"urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:7.4",
+"parent_urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:node91",
+"ref_id": "7.4",
+"name": null,
+"description": "relevant information that was taken into account to determine the support period pursuant to Article 13(8) of the product with digital elements;",
+"assessable": true,
+"depth": 3
+},
+{
+"urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:7.5",
+"parent_urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:node91",
+"ref_id": "7.5",
+"name": null,
+"description": "a list of the harmonised standards applied in full or in part the references of which have been published in the Official Journal of the European Union, common specifications as set out in Article 27 of this Regulation or European cybersecurity certification schemes adopted pursuant to Regulation (EU) 2019/881 pursuant to Article 27(8) of this Regulation, and, where those harmonised standards, common specifications or European cybersecurity certification schemes have not been applied, descriptions of the solutions adopted to meet the essential cybersecurity requirements set out in Parts I and II of Annex I, including a list of other relevant technical specifications applied. In the event of partly applied harmonised standards, common specifications or European cybersecurity certification schemes, the technical documentation shall specify the parts which have been applied;",
+"assessable": true,
+"depth": 3
+},
+{
+"urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:7.6",
+"parent_urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:node91",
+"ref_id": "7.6",
+"name": null,
+"description": "reports of the tests carried out to verify the conformity of the product with digital elements and of the vulnerability handling processes with the applicable essential cybersecurity requirements as set out in Parts I and II of Annex I;",
+"assessable": true,
+"depth": 3
+},
+{
+"urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:7.7",
+"parent_urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:node91",
+"ref_id": "7.7",
+"name": null,
+"description": "a copy of the EU declaration of conformity;",
+"assessable": true,
+"depth": 3
+},
+{
+"urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:7.8",
+"parent_urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:node91",
+"ref_id": "7.8",
+"name": null,
+"description": "where applicable, the software bill of materials, further to a reasoned request from a market surveillance authority provided that it is necessary in order for that authority to be able to check compliance with the essential cybersecurity requirements set out in Annex I.",
+"assessable": true,
+"depth": 3
+},
+{
+"urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:8",
+"parent_urn": null,
+"ref_id": "8",
+"name": "ANNEX VIII",
+"description": "CONFORMITY ASSESSMENT PROCEDURES",
+"assessable": false,
+"depth": 1
+},
+{
+"urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:8.1",
+"parent_urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:8",
+"ref_id": "8.1",
+"name": "Part I",
+"description": "Conformity assessment procedure based on internal control (based on module A)",
+"assessable": false,
+"depth": 2
+},
+{
+"urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:8.1.1",
+"parent_urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:8.1",
+"ref_id": "8.1.1",
+"name": null,
+"description": "Internal control is the conformity assessment procedure whereby the manufacturer fulfils the obligations set out in points 2, 3 and 4 of this Part, and ensures and declares on its sole responsibility that the products with digital elements satisfy all the essential cybersecurity requirements set out in Part I of Annex I and the manufacturer meets the essential cybersecurity requirements set out in Part II of Annex I.",
+"assessable": true,
+"depth": 3
+},
+{
+"urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:8.1.2",
+"parent_urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:8.1",
+"ref_id": "8.1.2",
+"name": null,
+"description": "The manufacturer shall draw up the technical documentation described in Annex VII.",
+"assessable": true,
+"depth": 3
+},
+{
+"urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:8.1.3",
+"parent_urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:8.1",
+"ref_id": "8.1.3",
+"name": null,
+"description": "Design, development, production and vulnerability handling of products with digital elements\nThe manufacturer shall take all measures necessary so that the design, development, production and vulnerability handling processes and their monitoring ensure compliance of the manufactured or developed products with digital elements and of the processes put in place by the manufacturer with the essential cybersecurity requirements set out in Parts I and II of Annex I.",
+"assessable": true,
+"depth": 3
+},
+{
+"urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:8.1.4",
+"parent_urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:8.1",
+"ref_id": "8.1.4",
+"name": "Conformity marking and declaration of conformity",
+"description": null,
+"assessable": false,
+"depth": 3
+},
+{
+"urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:8.1.4.1",
+"parent_urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:8.1.4",
+"ref_id": "8.1.4.1",
+"name": null,
+"description": "The manufacturer shall affix the CE marking to each individual product with digital elements that satisfies the applicable requirements set out in this Regulation.",
+"assessable": true,
+"depth": 4
+},
+{
+"urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:8.1.4.2",
+"parent_urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:8.1.4",
+"ref_id": "8.1.4.2",
+"name": null,
+"description": "The manufacturer shall draw up a written EU declaration of conformity for each product with digital elements in accordance with Article 28 and keep it together with the technical documentation at the disposal of the national authorities for 10 years after the product with digital elements has been placed on the market or for the support period, whichever is longer. The EU declaration of conformity shall identify the product with digital elements for which it has been drawn up. A copy of the EU declaration of conformity shall be made available to the relevant authorities upon request.",
+"assessable": true,
+"depth": 4
+},
+{
+"urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:8.1.5",
+"parent_urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:8.1",
+"ref_id": "8.1.5",
+"name": null,
+"description": "Authorised representatives",
+"assessable": false,
+"depth": 3
+},
+{
+"urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:node116",
+"parent_urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:8.1",
+"ref_id": null,
+"name": null,
+"description": "The manufacturer’s obligations set out in point 4 may be fulfilled by its authorised representative, on its behalf and under its responsibility, provided that the relevant obligations are specified in the mandate.",
+"assessable": true,
+"depth": 3
+},
+{
+"urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:8.2",
+"parent_urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:8",
+"ref_id": "8.2",
+"name": "Part II",
+"description": "EU-type examination (based on module B)",
+"assessable": false,
+"depth": 2
+},
+{
+"urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:8.2.1",
+"parent_urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:8.2",
+"ref_id": "8.2.1",
+"name": null,
+"description": "EU-type examination is the part of a conformity assessment procedure in which a notified body examines the technical design and development of a product with digital elements and the vulnerability handling processes put in place by the manufacturer, and attests that a product with digital elements meets the essential cybersecurity requirements set out in Part I of Annex I and that the manufacturer meets the essential cybersecurity requirements set out in Part II of Annex I.",
+"assessable": true,
+"depth": 3
+},
+{
+"urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:8.2.2",
+"parent_urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:8.2",
+"ref_id": "8.2.2",
+"name": null,
+"description": "EU-type examination shall be carried out by assessing the adequacy of the technical design and development of the product with digital elements through the examination of the technical documentation and supporting evidence referred to in point 3, and the examination of specimens of one or more critical parts of the product (combination of production type and design type).",
+"assessable": true,
+"depth": 3
+},
+{
+"urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:8.2.3",
+"parent_urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:8.2",
+"ref_id": "8.2.3",
+"name": null,
+"description": "The manufacturer shall lodge an application for EU-type examination with a single notified body of its choice.",
+"assessable": true,
+"depth": 3
+},
+{
+"urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:node121",
+"parent_urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:8.2",
+"ref_id": null,
+"name": null,
+"description": "The application shall include:",
+"assessable": false,
+"depth": 3
+},
+{
+"urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:8.2.3.1",
+"parent_urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:node121",
+"ref_id": "8.2.3.1",
+"name": null,
+"description": "the name and address of the manufacturer and, if the application is lodged by the authorised representative, the name and address of that authorised representative;",
+"assessable": false,
+"depth": 4
+},
+{
+"urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:8.2.3.2",
+"parent_urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:node121",
+"ref_id": "8.2.3.2",
+"name": null,
+"description": "a written declaration that the same application has not been lodged with any other notified body;",
+"assessable": true,
+"depth": 4
+},
+{
+"urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:8.2.3.3",
+"parent_urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:node121",
+"ref_id": "8.2.3.3",
+"name": null,
+"description": "the technical documentation, which shall make it possible to assess the conformity of the product with digital elements with the applicable essential cybersecurity requirements as set out in Part I of Annex I and the manufacturer’s vulnerability handling processes set out in Part II of Annex I and shall include an adequate analysis and assessment of the risks. The technical documentation shall specify the applicable requirements and cover, as far as relevant for the assessment, the design, manufacture and operation of the product with digital elements. The technical documentation shall contain, wherever applicable, at least the elements set out in Annex VII;",
+"assessable": true,
+"depth": 4
+},
+{
+"urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:8.2.3.4",
+"parent_urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:node121",
+"ref_id": "8.2.3.4",
+"name": null,
+"description": "the supporting evidence for the adequacy of the technical design and development solutions and vulnerability handling processes. This supporting evidence shall mention any documents that have been used, in particular where the relevant harmonised standards or technical specifications have not been applied in full. The supporting evidence shall include, where necessary, the results of tests carried out by the appropriate laboratory of the manufacturer, or by another testing laboratory on its behalf and under its responsibility.",
+"assessable": true,
+"depth": 4
+},
+{
+"urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:8.2.4",
+"parent_urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:8.2",
+"ref_id": "8.2.4",
+"name": null,
+"description": "The notified body shall:",
+"assessable": false,
+"depth": 3
+},
+{
+"urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:8.2.4.1",
+"parent_urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:8.2.4",
+"ref_id": "8.2.4.1",
+"name": null,
+"description": "examine the technical documentation and supporting evidence to assess the adequacy of the technical design and development of the product with digital elements with the essential cybersecurity requirements set out in Part I of Annex I and of the vulnerability handling processes put in place by the manufacturer with the essential cybersecurity requirements set out in Part II of Annex I;",
+"assessable": true,
+"depth": 4
+},
+{
+"urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:8.2.4.2",
+"parent_urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:8.2.4",
+"ref_id": "8.2.4.2",
+"name": null,
+"description": "verify that specimens have been developed or manufactured in conformity with the technical documentation, and identify the elements which have been designed and developed in accordance with the applicable provisions of the relevant harmonised standards or technical specifications, as well as the elements which have been designed and developed without applying the relevant provisions of those standards;",
+"assessable": true,
+"depth": 4
+},
+{
+"urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:8.2.4.3",
+"parent_urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:8.2.4",
+"ref_id": "8.2.4.3",
+"name": null,
+"description": "carry out appropriate examinations and tests, or have them carried out, to check that, where the manufacturer has chosen to apply the solutions in the relevant harmonised standards or technical specifications for the requirements set out in Annex I, they have been applied correctly;",
+"assessable": true,
+"depth": 4
+},
+{
+"urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:8.2.4.4",
+"parent_urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:8.2.4",
+"ref_id": "8.2.4.4",
+"name": null,
+"description": "carry out appropriate examinations and tests, or have them carried out, to check that, where the solutions in the relevant harmonised standards or technical specifications for the requirements set out in Annex I have not been applied, the solutions adopted by the manufacturer meet the corresponding essential cybersecurity requirements;",
+"assessable": true,
+"depth": 4
+},
+{
+"urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:8.2.4.5",
+"parent_urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:8.2.4",
+"ref_id": "8.2.4.5",
+"name": null,
+"description": "agree with the manufacturer on a location where the examinations and tests will be carried out.",
+"assessable": true,
+"depth": 4
+},
+{
+"urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:8.2.5",
+"parent_urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:8.2",
+"ref_id": "8.2.5",
+"name": null,
+"description": "The notified body shall draw up an evaluation report that records the activities undertaken in accordance with point 4 and their outcomes. Without prejudice to its obligations vis-à-vis the notifying authorities, the notified body shall release the content of that report, in full or in part, only with the agreement of the manufacturer.",
+"assessable": true,
+"depth": 3
+},
+{
+"urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:8.2.6",
+"parent_urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:8.2",
+"ref_id": "8.2.6",
+"name": null,
+"description": "Where the type and the vulnerability handling processes meet the essential cybersecurity requirements set out in Annex I, the notified body shall issue an EU-type examination certificate to the manufacturer. The certificate shall contain the name and address of the manufacturer, the conclusions of the examination, the conditions (if any) for its validity and the necessary data for identification of the approved type and vulnerability handling processes. The certificate may have one or more annexes attached.",
+"assessable": true,
+"depth": 3
+},
+{
+"urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:node134",
+"parent_urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:8.2",
+"ref_id": null,
+"name": null,
+"description": "The certificate and its annexes shall contain all relevant information to allow the conformity of manufactured or developed products with digital elements with the examined type and vulnerability handling processes to be evaluated and to allow for in-service control.",
+"assessable": true,
+"depth": 3
+},
+{
+"urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:node135",
+"parent_urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:8.2",
+"ref_id": null,
+"name": null,
+"description": "Where the type and the vulnerability handling processes do not satisfy the applicable essential cybersecurity requirements set out in Annex I, the notified body shall refuse to issue an EU-type examination certificate and shall inform the applicant accordingly, giving detailed reasons for its refusal.",
+"assessable": true,
+"depth": 3
+},
+{
+"urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:8.2.7",
+"parent_urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:8.2",
+"ref_id": "8.2.7",
+"name": null,
+"description": "The notified body shall keep itself apprised of any changes in the generally acknowledged state of the art which indicate that the approved type and the vulnerability handling processes may no longer comply with the applicable essential cybersecurity requirements set out in Annex I, and shall determine whether such changes require further investigation. If so, the notified body shall inform the manufacturer accordingly.",
+"assessable": true,
+"depth": 3
+},
+{
+"urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:node137",
+"parent_urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:8.2",
+"ref_id": null,
+"name": null,
+"description": "The manufacturer shall inform the notified body that holds the technical documentation relating to the EU-type examination certificate of all modifications to the approved type and the vulnerability handling processes that may affect the conformity with the essential cybersecurity requirements set out in Annex I, or the conditions for validity of the certificate. Such modifications shall require additional approval in the form of an addition to the original EU-type examination certificate.",
+"assessable": true,
+"depth": 3
+},
+{
+"urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:8.2.8",
+"parent_urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:8.2",
+"ref_id": "8.2.8",
+"name": null,
+"description": "The notified body shall carry out periodic audits to ensure that the vulnerability handling processes as set out in Part II of Annex I are implemented adequately.",
+"assessable": true,
+"depth": 3
+},
+{
+"urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:8.2.9",
+"parent_urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:8.2",
+"ref_id": "8.2.9",
+"name": null,
+"description": "Each notified body shall inform its notifying authorities concerning the EU-type examination certificates and any additions thereto which it has issued or withdrawn, and shall, periodically or upon request, make available to its notifying authorities the list of certificates and any additions thereto refused, suspended or otherwise restricted.",
+"assessable": true,
+"depth": 3
+},
+{
+"urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:node140",
+"parent_urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:8.2",
+"ref_id": null,
+"name": null,
+"description": "Each notified body shall inform the other notified bodies concerning the EU-type examination certificates and any additions thereto which it has refused, withdrawn, suspended or otherwise restricted, and, upon request, concerning the certificates and additions thereto which it has issued.",
+"assessable": true,
+"depth": 3
+},
+{
+"urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:node141",
+"parent_urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:8.2",
+"ref_id": null,
+"name": null,
+"description": "The Commission, the Member States and the other notified bodies may, on request, obtain a copy of the EU-type examination certificates and any additions thereto. On request, the Commission and the Member States may obtain a copy of the technical documentation and the results of the examinations carried out by the notified body. The notified body shall keep a copy of the EU-type examination certificate, its annexes and additions, as well as the technical file including the documentation submitted by the manufacturer, until the expiry of the validity of the certificate.",
+"assessable": true,
+"depth": 3
+},
+{
+"urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:8.2.10",
+"parent_urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:8.2",
+"ref_id": "8.2.10",
+"name": null,
+"description": "The manufacturer shall keep a copy of the EU-type examination certificate, its annexes and additions together with the technical documentation at the disposal of the national authorities for 10 years after the product with digital elements has been placed on the market or for the support period, whichever is longer.",
+"assessable": true,
+"depth": 3
+},
+{
+"urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:8.2.11",
+"parent_urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:8.2",
+"ref_id": "8.2.11",
+"name": null,
+"description": "The manufacturer’s authorised representative may lodge the application referred to in point 3 and fulfil the obligations set out in points 7 and 10, provided that the relevant obligations are specified in the mandate.",
+"assessable": true,
+"depth": 3
+},
+{
+"urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:8.3",
+"parent_urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:8",
+"ref_id": "8.3",
+"name": "Part III",
+"description": "Conformity to type based on internal production control (based on module C)",
+"assessable": false,
+"depth": 2
+},
+{
+"urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:8.3.1",
+"parent_urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:8.3",
+"ref_id": "8.3.1",
+"name": null,
+"description": "Conformity to type based on internal production control is the part of a conformity assessment procedure whereby the manufacturer fulfils the obligations set out in points 2 and 3 of this Part, and ensures and declares that the products with digital elements concerned are in conformity with the type described in the EU-type examination certificate and satisfy the essential cybersecurity requirements set out in Part I of Annex I and that the manufacturer meets the essential cybersecurity requirements set out in Part II of Annex I.",
+"assessable": true,
+"depth": 3
+},
+{
+"urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:8.3.2",
+"parent_urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:8.3",
+"ref_id": "8.3.2",
+"name": "Production",
+"description": "The manufacturer shall take all measures necessary so that the production and its monitoring ensure conformity of the manufactured products with digital elements with the approved type described in the EU-type examination certificate and with the essential cybersecurity requirements as set out in Part I of Annex I and ensures that the manufacturer meets the essential cybersecurity requirements set out in Part II of Annex I.",
+"assessable": true,
+"depth": 3
+},
+{
+"urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:8.3.3",
+"parent_urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:8.3",
+"ref_id": "8.3.3",
+"name": "Conformity marking and declaration of conformity",
+"description": null,
+"assessable": false,
+"depth": 3
+},
+{
+"urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:8.3.3.1",
+"parent_urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:8.3.3",
+"ref_id": "8.3.3.1",
+"name": null,
+"description": "The manufacturer shall affix the CE marking to each individual product with digital elements that is in conformity with the type described in the EU-type examination certificate and satisfies the applicable requirements set out in this Regulation.",
+"assessable": true,
+"depth": 4
+},
+{
+"urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:8.3.3.2",
+"parent_urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:8.3.3",
+"ref_id": "8.3.3.2",
+"name": null,
+"description": "The manufacturer shall draw up a written declaration of conformity for a product model and keep it at the disposal of the national authorities for 10 years after the product with digital elements has been placed on the market or for the support period, whichever is longer. The declaration of conformity shall identify the product model for which it has been drawn up. A copy of the declaration of conformity shall be made available to the relevant authorities upon request.",
+"assessable": true,
+"depth": 4
+},
+{
+"urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:8.3.4",
+"parent_urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:8.3",
+"ref_id": "8.3.4",
+"name": "Authorised representative",
+"description": "The manufacturer’s obligations set out in point 3 may be fulfilled by its authorised representative, on its behalf and under its responsibility, provided that the relevant obligations are specified in the mandate.",
+"assessable": true,
+"depth": 3
+},
+{
+"urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:8.4",
+"parent_urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:8",
+"ref_id": "8.4",
+"name": "Part IV",
+"description": "Conformity based on full quality assurance (based on module H)",
+"assessable": false,
+"depth": 2
+},
+{
+"urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:8.4.1",
+"parent_urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:8.4",
+"ref_id": "8.4.1",
+"name": null,
+"description": "Conformity based on full quality assurance is the conformity assessment procedure whereby the manufacturer fulfils the obligations set out in points 2 and 5 of this Part, and ensures and declares on its sole responsibility that the products with digital elements or product categories concerned satisfy the essential cybersecurity requirements set out in Part I of Annex I and that the vulnerability handling processes put in place by the manufacturer meet the requirements set out in Part II of Annex I.",
+"assessable": true,
+"depth": 3
+},
+{
+"urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:8.4.2",
+"parent_urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:8.4",
+"ref_id": "8.4.2",
+"name": null,
+"description": "Design, development, production and vulnerability handling of products with digital elements\nThe manufacturer shall operate an approved quality system as specified in point 3 for the design, development and final product inspection and testing of the products with digital elements concerned and for handling vulnerabilities, maintain its effectiveness throughout the support period, and shall be subject to surveillance as specified in point 4.",
+"assessable": true,
+"depth": 3
+},
+{
+"urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:8.4.3",
+"parent_urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:8.4",
+"ref_id": "8.4.3",
+"name": "Quality system",
+"description": null,
+"assessable": false,
+"depth": 3
+},
+{
+"urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:8.4.3.1",
+"parent_urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:8.4.3",
+"ref_id": "8.4.3.1",
+"name": null,
+"description": "The manufacturer shall lodge an application for assessment of its quality system with the notified body of its choice, for the products with digital elements concerned.",
+"assessable": true,
+"depth": 4
+},
+{
+"urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:node156",
+"parent_urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:8.4.3",
+"ref_id": null,
+"name": null,
+"description": "The application shall include:",
+"assessable": false,
+"depth": 4
+},
+{
+"urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:8.4.3.1.1",
+"parent_urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:node156",
+"ref_id": "8.4.3.1.1",
+"name": null,
+"description": "the name and address of the manufacturer and, if the application is lodged by the authorised representative, the name and address of that authorised representative;",
+"assessable": true,
+"depth": 5
+},
+{
+"urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:8.4.3.1.2",
+"parent_urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:node156",
+"ref_id": "8.4.3.1.2",
+"name": null,
+"description": "the technical documentation for one model of each category of products with digital elements intended to be manufactured or developed. The technical documentation shall, wherever applicable, contain at least the elements as set out in Annex VII;",
+"assessable": true,
+"depth": 5
+},
+{
+"urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:8.4.3.1.3",
+"parent_urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:node156",
+"ref_id": "8.4.3.1.3",
+"name": null,
+"description": "the documentation concerning the quality system; and",
+"assessable": true,
+"depth": 5
+},
+{
+"urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:8.4.3.1.4",
+"parent_urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:node156",
+"ref_id": "8.4.3.1.4",
+"name": null,
+"description": "a written declaration that the same application has not been lodged with any other notified body.",
+"assessable": true,
+"depth": 5
+},
+{
+"urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:8.4.3.2",
+"parent_urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:8.4.3",
+"ref_id": "8.4.3.2",
+"name": null,
+"description": "The quality system shall ensure compliance of the products with digital elements with the essential cybersecurity requirements set out in Part I of Annex I and compliance of the vulnerability handling processes put in place by the manufacturer with the requirements set out in Part II of Annex I.",
+"assessable": true,
+"depth": 4
+},
+{
+"urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:node162",
+"parent_urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:8.4.3",
+"ref_id": null,
+"name": null,
+"description": "All the elements, requirements and provisions adopted by the manufacturer shall be documented in a systematic and orderly manner in the form of written policies, procedures and instructions. That quality system documentation shall permit a consistent interpretation of the quality programmes, plans, manuals and records.",
+"assessable": true,
+"depth": 4
+},
+{
+"urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:node163",
+"parent_urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:8.4.3",
+"ref_id": null,
+"name": null,
+"description": "It shall, in particular, contain an adequate description of:",
+"assessable": false,
+"depth": 4
+},
+{
+"urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:8.4.3.2.1",
+"parent_urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:node163",
+"ref_id": "8.4.3.2.1",
+"name": null,
+"description": "the quality objectives and the organisational structure, responsibilities and powers of the management with regard to design, development, product quality and vulnerability handling;",
+"assessable": true,
+"depth": 5
+},
+{
+"urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:8.4.3.2.2",
+"parent_urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:node163",
+"ref_id": "8.4.3.2.2",
+"name": null,
+"description": "the technical design and development specifications, including standards, that will be applied and, where the relevant harmonised standards or technical specifications will not be applied in full, the means that will be used to ensure that the essential cybersecurity requirements set out in Part I of Annex I that apply to the products with digital elements will be met;",
+"assessable": true,
+"depth": 5
+},
+{
+"urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:8.4.3.2.3",
+"parent_urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:node163",
+"ref_id": "8.4.3.2.3",
+"name": null,
+"description": "the procedural specifications, including standards, that will be applied and, where the relevant harmonised standards or technical specifications will not be applied in full, the means that will be used to ensure that the essential cybersecurity requirements set out in Part II of Annex I that apply to the manufacturer will be met;",
+"assessable": true,
+"depth": 5
+},
+{
+"urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:8.4.3.2.4",
+"parent_urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:node163",
+"ref_id": "8.4.3.2.4",
+"name": null,
+"description": "the design and development control, as well as design and development verification techniques, processes and systematic actions that will be used when designing and developing the products with digital elements pertaining to the product category covered;",
+"assessable": true,
+"depth": 5
+},
+{
+"urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:8.4.3.2.5",
+"parent_urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:node163",
+"ref_id": "8.4.3.2.5",
+"name": null,
+"description": "the corresponding production, quality control and quality assurance techniques, processes and systematic actions that will be used;",
+"assessable": true,
+"depth": 5
+},
+{
+"urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:8.4.3.2.6",
+"parent_urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:node163",
+"ref_id": "8.4.3.2.6",
+"name": null,
+"description": "the examinations and tests that will be carried out before, during and after production, and the frequency with which they will be carried out;",
+"assessable": true,
+"depth": 5
+},
+{
+"urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:8.4.3.2.7",
+"parent_urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:node163",
+"ref_id": "8.4.3.2.7",
+"name": null,
+"description": "the quality records, such as inspection reports and test data, calibration data and qualification reports on the personnel concerned;",
+"assessable": true,
+"depth": 5
+},
+{
+"urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:8.4.3.2.8",
+"parent_urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:node163",
+"ref_id": "8.4.3.2.8",
+"name": null,
+"description": "the means of monitoring the achievement of the required design and product quality and the effective operation of the quality system.",
+"assessable": true,
+"depth": 5
+},
+{
+"urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:8.4.3.3",
+"parent_urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:8.4.3",
+"ref_id": "8.4.3.3",
+"name": null,
+"description": "The notified body shall assess the quality system to determine whether it satisfies the requirements referred to in point 3.2.",
+"assessable": true,
+"depth": 4
+},
+{
+"urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:node173",
+"parent_urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:8.4.3",
+"ref_id": null,
+"name": null,
+"description": "It shall presume conformity with those requirements in respect of the elements of the quality system that comply with the corresponding specifications of the national standard that implements the relevant harmonised standard or technical specification.",
+"assessable": true,
+"depth": 4
+},
+{
+"urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:node174",
+"parent_urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:8.4.3",
+"ref_id": null,
+"name": null,
+"description": "In addition to experience in quality management systems, the auditing team shall have at least one member experienced as an assessor in the relevant product field and product technology concerned, and shall have knowledge of the applicable requirements set out in this Regulation. The audit shall include an assessment visit to the manufacturer’s premises, where such premises exist. The auditing team shall review the technical documentation referred to in point 3.1 (b), to verify the manufacturer’s ability to identify the applicable requirements set out in this Regulation and to carry out the necessary examinations with a view to ensuring compliance of the product with digital elements with those requirements.",
+"assessable": true,
+"depth": 4
+},
+{
+"urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:node175",
+"parent_urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:8.4.3",
+"ref_id": null,
+"name": null,
+"description": "The manufacturer or its authorised representative shall be notified of the decision.",
+"assessable": true,
+"depth": 4
+},
+{
+"urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:node176",
+"parent_urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:8.4.3",
+"ref_id": null,
+"name": null,
+"description": "The notification shall contain the conclusions of the audit and the reasoned assessment decision.",
+"assessable": true,
+"depth": 4
+},
+{
+"urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:8.4.3.4",
+"parent_urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:8.4.3",
+"ref_id": "8.4.3.4",
+"name": null,
+"description": "The manufacturer shall undertake to fulfil the obligations arising out of the quality system as approved and to maintain it so that it remains adequate and efficient.",
+"assessable": true,
+"depth": 4
+},
+{
+"urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:8.4.3.5",
+"parent_urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:8.4.3",
+"ref_id": "8.4.3.5",
+"name": null,
+"description": "The manufacturer shall keep the notified body that has approved the quality system informed of any intended change to the quality system.",
+"assessable": true,
+"depth": 4
+},
+{
+"urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:node179",
+"parent_urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:8.4.3",
+"ref_id": null,
+"name": null,
+"description": "The notified body shall evaluate any proposed changes and decide whether the modified quality system will continue to satisfy the requirements referred to in point 3.2 or whether a reassessment is necessary.",
+"assessable": true,
+"depth": 4
+},
+{
+"urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:node180",
+"parent_urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:8.4.3",
+"ref_id": null,
+"name": null,
+"description": "It shall notify the manufacturer of its decision. The notification shall contain the conclusions of the examination and the reasoned assessment decision.",
+"assessable": true,
+"depth": 4
+},
+{
+"urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:8.4.4",
+"parent_urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:8.4",
+"ref_id": "8.4.4",
+"name": "Surveillance under the responsibility of the notified body",
+"description": null,
+"assessable": false,
+"depth": 3
+},
+{
+"urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:8.4.4.1",
+"parent_urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:8.4.4",
+"ref_id": "8.4.4.1",
+"name": null,
+"description": "The purpose of surveillance is to make sure that the manufacturer duly fulfils the obligations arising out of the approved quality system.",
+"assessable": true,
+"depth": 4
+},
+{
+"urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:8.4.4.2",
+"parent_urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:8.4.4",
+"ref_id": "8.4.4.2",
+"name": null,
+"description": "The manufacturer shall, for assessment purposes, allow the notified body access to the design, development, production, inspection, testing and storage sites, and shall provide it with all necessary information, in particular:",
+"assessable": true,
+"depth": 4
+},
+{
+"urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:8.4.4.2.1",
+"parent_urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:8.4.4.2",
+"ref_id": "8.4.4.2.1",
+"name": null,
+"description": "the quality system documentation;",
+"assessable": true,
+"depth": 5
+},
+{
+"urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:8.4.4.2.2",
+"parent_urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:8.4.4.2",
+"ref_id": "8.4.4.2.2",
+"name": null,
+"description": "the quality records as provided for by the design part of the quality system, such as results of analyses, calculations and tests;",
+"assessable": true,
+"depth": 5
+},
+{
+"urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:8.4.4.2.3",
+"parent_urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:8.4.4.2",
+"ref_id": "8.4.4.2.3",
+"name": null,
+"description": "the quality records as provided for by the manufacturing part of the quality system, such as inspection reports and test data, calibration data and qualification reports on the personnel concerned.",
+"assessable": true,
+"depth": 5
+},
+{
+"urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:8.4.4.3",
+"parent_urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:8.4.4",
+"ref_id": "8.4.4.3",
+"name": null,
+"description": "The notified body shall carry out periodic audits to make sure that the manufacturer maintains and applies the quality system and shall provide the manufacturer with an audit report.",
+"assessable": true,
+"depth": 4
+},
+{
+"urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:8.4.5",
+"parent_urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:8.4",
+"ref_id": "8.4.5",
+"name": "Conformity marking and declaration of conformity",
+"description": null,
+"assessable": false,
+"depth": 3
+},
+{
+"urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:8.4.5.1",
+"parent_urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:8.4.5",
+"ref_id": "8.4.5.1",
+"name": null,
+"description": "The manufacturer shall affix the CE marking, and, under the responsibility of the notified body referred to in point 3.1, the latter’s identification number to each individual product with digital elements that satisfies the requirements set out in Part I of Annex I.",
+"assessable": true,
+"depth": 4
+},
+{
+"urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:8.4.5.2",
+"parent_urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:8.4.5",
+"ref_id": "8.4.5.2",
+"name": null,
+"description": "The manufacturer shall draw up a written declaration of conformity for each product model and keep it at the disposal of the national authorities for 10 years after the product with digital elements has been placed on the market or for the support period, whichever is longer. The declaration of conformity shall identify the product model for which it has been drawn up.",
+"assessable": true,
+"depth": 4
+},
+{
+"urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:node191",
+"parent_urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:8.4.5",
+"ref_id": null,
+"name": null,
+"description": "A copy of the declaration of conformity shall be made available to the relevant authorities upon request.",
+"assessable": true,
+"depth": 4
+},
+{
+"urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:8.4.6",
+"parent_urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:8.4",
+"ref_id": "8.4.6",
+"name": null,
+"description": "The manufacturer shall, for a period ending at least 10 years after the product with digital elements has been placed on the market or for the support period, whichever is longer, keep at the disposal of the national authorities:",
+"assessable": true,
+"depth": 3
+},
+{
+"urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:8.4.6.1",
+"parent_urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:8.4.6",
+"ref_id": "8.4.6.1",
+"name": null,
+"description": "the technical documentation referred to in point 3.1;",
+"assessable": true,
+"depth": 4
+},
+{
+"urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:8.4.6.2",
+"parent_urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:8.4.6",
+"ref_id": "8.4.6.2",
+"name": null,
+"description": "the documentation concerning the quality system referred to in point 3.1;",
+"assessable": true,
+"depth": 4
+},
+{
+"urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:8.4.6.3",
+"parent_urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:8.4.6",
+"ref_id": "8.4.6.3",
+"name": null,
+"description": "the change referred to in point 3.5, as approved;",
+"assessable": true,
+"depth": 4
+},
+{
+"urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:8.4.6.4",
+"parent_urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:8.4.6",
+"ref_id": "8.4.6.4",
+"name": null,
+"description": "the decisions and reports of the notified body referred to in points 3.5 and 4.3.",
+"assessable": true,
+"depth": 4
+},
+{
+"urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:8.4.7",
+"parent_urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:8.4",
+"ref_id": "8.4.7",
+"name": null,
+"description": "Each notified body shall inform its notifying authorities of quality system approvals issued or withdrawn, and shall, periodically or upon request, make available to its notifying authorities the list of quality system approvals refused, suspended or otherwise restricted.",
+"assessable": true,
+"depth": 3
+},
+{
+"urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:node198",
+"parent_urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:8.4",
+"ref_id": null,
+"name": null,
+"description": "Each notified body shall inform the other notified bodies of quality system approvals which it has refused, suspended or withdrawn, and, upon request, of quality system approvals which it has issued.",
+"assessable": true,
+"depth": 3
+},
+{
+"urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:8.4.8",
+"parent_urn": "urn:intuitem:risk:req_node:cra-resolution-annexes:8.4",
+"ref_id": "8.4.8",
+"name": "Authorised representative",
+"description": "The manufacturer’s obligations set out in points 3.1, 3.5, 5 and 6 may be fulfilled by its authorised representative, on its behalf and under its responsibility, provided that the relevant obligations are specified in the mandate.",
+"assessable": true,
+"depth": 3
+}
+]
+}
