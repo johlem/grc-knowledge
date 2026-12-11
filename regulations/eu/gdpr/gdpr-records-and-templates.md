@@ -36,13 +36,13 @@ Every controller and processor. Art. 30 records are not required below **250 sta
 
 | What | Authority | Status | Note |
 |---|---|---|---|
-| Record, controller | German DSK, "Muster Verantwortlicher" | 🟡 | German; complete Art. 30 structure |
-| Record, processor | German DSK, via BfDI | 🟡 | |
-| Simplified record (EN and FR, ODS) | CNIL | 🟡 | SME model |
-| Luxembourg illustration (PDF) | CNPD | 🟡 | CNPD presents it as an **example**, written for associations, not a full bank register |
-| DPIA (Art. 35), DOCX | EDPB | 🟠 | Research: adopted 10.3.2026, published 14.4.2026 after public consultation; the only EU-level DPIA form |
-| Transfer contracts (Chapter V) | European Commission, SCCs, Implementing Decision (EU) 2021/914 | 🟡 | Modular clauses for transfers outside the EEA |
-| Controller–processor contract (Art. 28) | European Commission, SCCs, **Implementing Decision (EU) 2021/915** | 🟡 | Adopted under Art. 28(7) ✅. Optional: a bespoke contract that covers Art. 28(3) is also valid |
+| Record, controller | German DSK, "Muster Verantwortlicher" (February 2018) | 🟡 | German; complete Art. 30 structure; no 2026 revision |
+| Record, processor | German DSK (February 2018), linked from the BfDI page | 🟡 | |
+| Simplified record (EN and FR, ODS) | CNIL, page of 20.8.2019 | 🟡 | Model for small organisations; not bank-grade |
+| Luxembourg illustration (PDF) | CNPD | 🟡 | Written for **associations**. The CNPD professional page (updated 26.3.2026) publishes **no** template of its own: it says the GDPR sets no single format, points to the French, Belgian and Bavarian models, and recommends adapting one or building your own |
+| DPIA (Art. 35), DOCX | EDPB, **version 1.0** | 🟡 | Adopted **for public consultation** (v1.0 dated 10.3.2026; EDPB news 14.4.2026). **Not mandatory.** Consultation ran to 9.6.2026; afterwards each authority is to adopt it as its sole standard or as a meta-template. No post-consultation final version found: don't cite it as final |
+| Transfer contracts (Chapter V) | European Commission, SCCs, Implementing Decision (EU) 2021/914 of 4.6.2021 (OJ 7.6.2021), Art. 46(2)(c) | 🟡 | Modular clauses for transfers outside the EEA |
+| Controller–processor contract (Art. 28) | European Commission, SCCs, **Implementing Decision (EU) 2021/915** of 4.6.2021 (OJ 7.6.2021) | 🟡 | Based on Art. 28(7) GDPR and Art. 29(7) of Regulation 2018/1725. **Optional**: Art. 28(6) says a contract "may be based, in whole or in part" on SCCs, without prejudice to an individual contract ✅ |
 
 **Correction:** the research said there is no official EU template for an Art. 28 processor agreement. Art. 28(7) allows the Commission to lay down standard clauses, and it did so in Implementing Decision (EU) 2021/915. Supervisory authorities may also adopt their own clauses (Art. 28(8)) ✅.
 
@@ -58,8 +58,8 @@ Every controller and processor. Art. 30 records are not required below **250 sta
 - Assuming a processor contract must follow the Commission SCCs. They are optional.
 
 ## Open points
-- EDPB DPIA template: confirm adoption and publication dates on edpb.europa.eu (🟠).
-- Store Decisions 2021/914 and 2021/915 from EUR-Lex to verify the SCC claims.
+- EDPB DPIA template: check for a final version adopted after the consultation closed on 9.6.2026.
+- Store Decisions 2021/914 and 2021/915 from EUR-Lex to verify the clause texts.
 
 ## Related
 - [GDPR breach notification and the CNPD](gdpr-breach-notification-cnpd.md)
