@@ -9,7 +9,7 @@ Store links here rather than copies of copyrighted documents (ISO standards are 
 | Regulation (EU) 2022/2554 (DORA) | EUR-Lex | https://eur-lex.europa.eu/eli/reg/2022/2554/oj/eng | OJ L 333, 27.12.2022; read 2026-12-11 |
 | Delegated Regulation (EU) 2024/1774 (ICT risk RTS) | EUR-Lex | https://eur-lex.europa.eu/eli/reg_del/2024/1774/oj/eng | OJ 25.06.2024 |
 | RTS on ICT risk management framework | EBA | https://www.eba.europa.eu/activities/single-rulebook/regulatory-activities/operational-resilience/regulatory-technical-standards-ict-risk-management-framework-and-simplified-ict-risk-management | — |
-| Delegated Regulation (EU) 2025/1190 (TLPT RTS) | EUR-Lex | https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng | OJ 18.06.2025 |
+| Delegated Regulation (EU) 2025/1190 (TLPT RTS) | EUR-Lex | https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng | OJ 18.06.2025; in `texts/eu/` |
 | DORA level 2 acts | EIOPA | https://www.eiopa.europa.eu/digital-operational-resilience-act-dora_en | — |
 | DORA oversight | EIOPA | https://www.eiopa.europa.eu/digital-operational-resilience-act-dora/dora-oversight_en | — |
 | Implementing Regulation (EU) 2024/2956 (register of information ITS) | EUR-Lex | https://eur-lex.europa.eu/eli/reg_impl/2024/2956/oj/eng | OJ 2.12.2024; in `texts/eu/` |

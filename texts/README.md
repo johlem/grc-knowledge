@@ -18,6 +18,7 @@ Full official texts that may legally be redistributed, kept next to the notes fo
 | DORA RTS on ICT risk — Delegated Reg. (EU) 2024/1774 | [`eu/dora-rts-ict-risk-2024-1774/`](eu/dora-rts-ict-risk-2024-1774/) |
 | DORA RTS on incident reports — Delegated Reg. (EU) 2025/301 | [`eu/dora-rts-incident-reporting-2025-301/`](eu/dora-rts-incident-reporting-2025-301/) |
 | DORA RTS on incident classification — Delegated Reg. (EU) 2024/1772 | [`eu/dora-rts-incident-classification-2024-1772/`](eu/dora-rts-incident-classification-2024-1772/) |
+| DORA RTS on TLPT — Delegated Reg. (EU) 2025/1190 | [`eu/dora-rts-tlpt-2025-1190/`](eu/dora-rts-tlpt-2025-1190/) |
 | DORA ITS on register of information — Implementing Reg. (EU) 2024/2956 | [`eu/dora-its-register-of-information-2024-2956/`](eu/dora-its-register-of-information-2024-2956/) |
 | NIS2 — Directive (EU) 2022/2555 | [`eu/nis2/`](eu/nis2/) |
 | NIS2 Implementing Reg. (EU) 2024/2690 | [`eu/nis2-implementing-regulation-2024-2690/`](eu/nis2-implementing-regulation-2024-2690/) |
