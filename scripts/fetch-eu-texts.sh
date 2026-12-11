@@ -15,6 +15,7 @@ TEXTS=(
   "dora-rts-incident-reporting-2025-301|32025R0301"
   "dora-rts-incident-classification-2024-1772|32024R1772"
   "dora-its-register-of-information-2024-2956|32024R2956"
+  "dora-rts-tlpt-2025-1190|32025R1190"
   "nis2|32022L2555"
   "nis2-implementing-regulation-2024-2690|32024R2690"
   "gdpr|32016R0679"

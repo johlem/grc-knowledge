@@ -56,6 +56,10 @@ This file replaces `OPEN-QUESTIONS.md`.
 | DORA-22 | B_06.01 requires RTO and RPO per function in hours; B_07.01 only for services supporting critical functions | ✅ | ITS 2024/2956 Annex I B_06.01, B_07.01 | 2026-12-11 | Claude | register, pra-pca |
 | DORA-23 | Amounts in units; ISO 8601 dates; ISO 3166 countries; ICT service types S01–S19 | ✅ | ITS 2024/2956 Annex I, Annex III | 2026-12-11 | Claude | register |
 | DORA-24 | CSV convention: quote strings containing commas | 🟡 | ESA reporting package (not in the ITS, not stored) | — | — | register |
+| DORA-25 | Internal testers → external testers every three tests; significant credit institutions external testers only | ✅ | DORA Art. 26(8) | 2026-12-11 | Claude | tlpt-tiber-lu, dora-overview |
+| DORA-26 | After TLPT: summary of findings, remediation plans and documentation to the TLPT authority | ✅ | DORA Art. 26(6) | 2026-12-11 | Claude | tlpt-tiber-lu |
+| DORA-27 | RTS 2025/1190 timelines: preparation pack 3 months, scope 6 months, active red team ≥ 12 weeks, remediation plan 8 weeks after closure; internal-tester conditions | 🟡 | Research citing EUR-Lex; RTS not stored | 2026-12-11 | research (Johnny) | tlpt-tiber-lu, checklists |
+| DORA-28 | RTS 2025/1190 Art. 2(2) presumptive TLPT categories (G-SII/O-SII, PI/EMI thresholds, CSD, CCP, trading venues, insurers) | 🟡 | Research citing EUR-Lex; RTS not stored | 2026-12-11 | research (Johnny) | tlpt-tiber-lu |
 | DORA-15 | Del. Reg. 2024/1774 business-continuity components (activation, BIA-based plans, alternative recovery path) | 🟡 | Text in `texts/` but not checked paragraph by paragraph | — | — | pra-pca |
 | DORA-16 | Corrigenda to the 27.12.2022 OJ text | 🟠 | Not checked | — | — | dora-overview |
 
@@ -78,6 +82,8 @@ This file replaces `OPEN-QUESTIONS.md`.
 | LU-07 | Circulars 25/880, 25/881, 25/883 (9 April 2025) split PSP / non-DORA / non-ICT outsourcing | 🟡 | CSSF update 09.04.2025 | — | — | cssf-circulars, eba |
 | LU-08 | 2026 RoI filing window 11 Feb – 31 Mar 2026 via eDesk; zip naming convention | 🟡 | CSSF news and guide | — | — | register |
 | LU-09 | AI Act authorities (bill 8476 as deposited): CNPD default market-surveillance authority and single point of contact; CSSF for AI placed on the market, put into service or used by supervised entities; CAA, ILNAS, ILR, ALMPS, ALIA, judicial authority by derogation | ✅ (bill) | Bill 8476 Art. 7, 13 — `texts/lu/projet-de-loi-8476-ia/` | 2026-12-11 | Claude (found by Johnny) | ai-act-bill-8476, ai-act-overview, incident-reporting, landscape |
+| LU-18 | Luxembourg TLPT: CSSF is TLPT authority for its supervised entities; joint BCL–CSSF TIBER Cyber Team; TIBER-LU Implementation Document of 20.06.2025 | 🟡 | CSSF pages and TIBER-LU document (not stored) | 2026-12-11 | research (Johnny) | tlpt-tiber-lu |
+| LU-19 | ECB TIBER-EU SSM guide applies to mandatory TLPT of ECB-supervised significant institutions | 🟠 | Research statement; to confirm against CSSF/ECB documents | — | — | tlpt-tiber-lu |
 | LU-15 | Bill 8476 still in committee after the Conseil d'État opinion of 10 July 2026; not adopted | 🟡 | Parliamentary dossier chd.lu (not stored); re-check | 2026-12-11 | research (Johnny) | ai-act-bill-8476 |
 | LU-16 | Notifying authorities: ILNAS/OLAS and CGPD; ALMPS for Annex I 11–12; CNPD notified body for law-enforcement/immigration/asylum systems | ✅ (bill) | Bill 8476 Art. 2, 6 | 2026-12-11 | Claude | ai-act-bill-8476 |
 | LU-17 | Bill fines: €35m/7 % (Art. 5), €15m/3 % (incl. deployers, Art. 50), €7.5m/1 % (misleading info); SMEs lower amount; CSSF/CAA collect their own | ✅ (bill) | Bill 8476 Art. 16 | 2026-12-11 | Claude | ai-act-bill-8476 |
@@ -166,6 +172,7 @@ This file replaces `OPEN-QUESTIONS.md`.
 | 5 | Check Data Act Art. 30(5) export wording; check consolidated PSD2 for later amendments to Art. 95 | data-act, EU-09 |
 | 7 | Re-check PSD3/PSR status (monthly while pending) | EU-07 |
 | 8 | Re-check bill 8476 status and amended text (committee report, adoption) | LU-09, LU-15 … LU-17 |
+| 10 | Add RTS 2025/1190 (https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX:32025R1190) and the TIBER-LU Implementation Document; check DORA-27/28, LU-18/19 | DORA-27, DORA-28, LU-18, LU-19 |
 | 9 | Replace the draft Art. 6 guidelines with the adopted version when published and re-check AI-14 … AI-18 | AI-13 … AI-18 |
 
 ## Recheck schedule

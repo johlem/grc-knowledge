@@ -65,6 +65,7 @@ Five pillars (Art. 1):
 - `mappings/dora-iso-27001-crosswalk.md`
 - `regulations/eu/dora/dora-register-of-information.md`
 - `regulations/eu/dora/dora-major-incident-classification.md`
+- `regulations/luxembourg/cssf/tlpt-tiber-lu.md` — TLPT and TIBER-LU
 
 ## Vocabulary
 - **Financial entity**: an entity listed in DORA Art. 2(1).

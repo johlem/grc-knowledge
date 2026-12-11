@@ -37,6 +37,7 @@ For each regime: the evidence to show and the questions an inspector or auditor 
 - Show a non-critical contract that is still in the register.
 - Walk the last major incident from detection to the three CSSF reports. Where is the 4 h and 24 h evidence?
 - Not designated for TLPT? Show the ordinary testing programme.
+- Designated? Show the CSSF notification, preparation pack (3 months), scope (6 months), approved TI report and red-team plan, closure and purple-team record, remediation plan within 8 weeks of closure (RTS 2025/1190), and external testers every three tests if internal testers are used (DORA Art. 26(8)).
 - Cloud core-banking provider: LEI, data locations, subcontractors, exit plan, who at the bank is responsible.
 - Where is the end-of-day accounting backup if the ledger is outside Luxembourg, and who is the cloud officer if a third party operates the cloud?
 

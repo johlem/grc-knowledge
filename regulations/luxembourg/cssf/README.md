@@ -6,3 +6,4 @@ Notes on CSSF circulars relevant to ICT, security, outsourcing and cloud, and on
 
 ## Notes
 - [CSSF circulars implementing DORA](cssf-dora-circulars.md)
+- [TLPT in Luxembourg — DORA and TIBER-LU](tlpt-tiber-lu.md)

@@ -9,6 +9,7 @@ Store links here rather than copies of copyrighted documents (ISO standards are 
 | Regulation (EU) 2022/2554 (DORA) | EUR-Lex | https://eur-lex.europa.eu/eli/reg/2022/2554/oj/eng | OJ L 333, 27.12.2022; read 2026-12-11 |
 | Delegated Regulation (EU) 2024/1774 (ICT risk RTS) | EUR-Lex | https://eur-lex.europa.eu/eli/reg_del/2024/1774/oj/eng | OJ 25.06.2024 |
 | RTS on ICT risk management framework | EBA | https://www.eba.europa.eu/activities/single-rulebook/regulatory-activities/operational-resilience/regulatory-technical-standards-ict-risk-management-framework-and-simplified-ict-risk-management | — |
+| Delegated Regulation (EU) 2025/1190 (TLPT RTS) | EUR-Lex | https://eur-lex.europa.eu/eli/reg_del/2025/1190/oj/eng | OJ 18.06.2025 |
 | DORA level 2 acts | EIOPA | https://www.eiopa.europa.eu/digital-operational-resilience-act-dora_en | — |
 | DORA oversight | EIOPA | https://www.eiopa.europa.eu/digital-operational-resilience-act-dora/dora-oversight_en | — |
 | Implementing Regulation (EU) 2024/2956 (register of information ITS) | EUR-Lex | https://eur-lex.europa.eu/eli/reg_impl/2024/2956/oj/eng | OJ 2.12.2024; in `texts/eu/` |
@@ -69,6 +70,9 @@ Store links here rather than copies of copyrighted documents (ISO standards are 
 | SCA RTS page | CSSF | https://www.cssf.lu/en/Document/regulatory-technical-standards-for-strong-customer-authentication-and-common-and-secure-open-standards-of-communication/ | — |
 | Bill 8476 (AI Act implementation) — parliamentary dossier | Chambre des Députés | https://www.chd.lu/fr/dossier/8476 | deposited 23.12.2024 |
 | Bill 8476 — text | Legilux | https://legilux.public.lu/filestore/eli/dl/pl/2024/274/doc/dpl/1/fr/pdf/eli-dl-pl-2024-274-doc-dpl-1-fr-pdf.pdf | as deposited |
+| TIBER-LU Implementation Document | CSSF / BCL | https://www.cssf.lu/wp-content/uploads/TIBER-LU_Implementation_Guide.pdf | 20.06.2025 |
+| TIBER-LU implementation document — news | CSSF | https://www.cssf.lu/en/2025/06/tiber-lu-implementation-document/ | 20.06.2025 |
+| ICT and cyber risk – for DORA entities | CSSF | https://www.cssf.lu/en/ict-and-cyber-risk-for-dora-entities/ | — |
 | The NIS 2 Act | ILR | https://www.ilr.lu/en/sectors/niss/nis-2/ | — |
 | Règlement ILR/N26/10 | ILR | https://www.ilr.lu/cadre-legal/reglement-ilr-n26-10-du-26-octobre-2026/ | 26.10.2026 |
 | ILR présente la loi NIS 2 | gouvernement.lu | https://gouvernement.lu/fr/actualites/toutes_actualites/communiques/2026/07-juillet/06-cybersecurite-nis-2.html | 06.07.2026 |
