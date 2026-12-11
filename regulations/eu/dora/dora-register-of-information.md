@@ -15,7 +15,7 @@ tags: [dora, register-of-information, roi, its-2024-2956, critical-or-important-
 The full inventory of **all** ICT contractual arrangements (DORA Art. 28(3)), kept at entity, sub-consolidated and consolidated level and filed in the **15 templates** of Implementing Regulation (EU) 2024/2956 — not a list of cloud vendors, and not a list of critical contracts only.
 
 ## Who it applies to
-Every DORA financial entity. In Luxembourg the **CSSF** collects the register and forwards it to the ESAs.
+Every DORA financial entity. In Luxembourg the **CSSF** collects the register for the entities it receives, and the **ECB** collects consolidated registers of ECB-supervised groups (see "Who you file with" below). Both forward to the ESAs.
 
 ## Required content (ITS 2024/2956, Art. 5)
 Column codes and closed lists are in Annex I of the ITS (checked); the EBA data model gives the technical format — don't invent values.
@@ -58,8 +58,28 @@ Column codes and closed lists are in Annex I of the ITS (checked); the EBA data 
 ## Official templates and filing format
 - **Legal templates:** Annex I of Implementing Regulation (EU) 2024/2956 of **29 November 2024** (OJ **2.12.2024**): **15** linked templates: B_01.01–B_01.03, B_02.01–B_02.03, B_03.01–B_03.03, B_04.01, B_05.01–B_05.02, B_06.01, B_07.01, B_99.01 ✅. The ITS keeps them technology-neutral: open tables with fixed columns, unlimited rows, linked by keys ✅.
 - **Filing format:** in practice an **xBRL-CSV package** under the ESA taxonomy, not a free-form spreadsheet. The working material (data model, DPM annotated table layout, validation rules, taxonomy, sample package, filing rules) is on the EBA DORA preparation page 🟡. The illustrative Excel from the EBA and the 2024 dry-run Excel are **not** the filing format 🟡.
-- **Who you file with:** the national competent authority. In Luxembourg, the CSSF. Its guide to submission error messages (11.2.2026, English only) is the reference for rejected files 🟡.
-- **Open conflict:** this note says the 2026 eDesk cycle was for entities **not** supervised by the ECB (LU-08). Later research says significant institutions **also** file through the CSSF, not directly to the ECB (LU-27, 🟠). Check the CSSF page before relying on either.
+- **Who you file with (Luxembourg):** decided by the CSSF *Register of information: guidance tables on submission to the CSSF* (7.4.2025, updated 24.4.2025) 🟡. The CSSF guide to submission error messages (11.2.2026, English only) is the reference for rejected files 🟡.
+
+| Situation of the Luxembourg financial entity | Register | Recipient |
+|---|---|---|
+| Not part of a group | Individual | CSSF |
+| EU parent of a group, supervised by the CSSF | Consolidated | CSSF |
+| EU parent of a group, supervised by the **ECB** | Consolidated | **ECB*** |
+| Subsidiary, parent outside the EU/EEA | Individual | CSSF |
+| Subsidiary, EU parent in Luxembourg supervised by the CSSF | Parent's consolidated | CSSF |
+| Subsidiary, EU parent in Luxembourg supervised by the **ECB** | Parent's consolidated | **ECB*** |
+| Subsidiary, EU parent in Luxembourg supervised by neither | Individual | CSSF |
+| Subsidiary, EU parent in another euro-area country supervised by the **ECB** | Parent's consolidated | **ECB*** |
+| Subsidiary, EU parent in another euro-area country, same-sector NCA | Parent's consolidated | That NCA |
+| Subsidiary, EU parent in another euro-area country, other-sector NCA | Individual | CSSF |
+| Subsidiary, EU parent outside the euro area, same-sector NCA | Parent's consolidated | That NCA |
+| Subsidiary, EU parent outside the euro area, other-sector NCA | Individual | CSSF |
+
+\* The ECB wants the register at the **highest level of consolidation within the SSM**, on the prudential scope of consolidation. If that scope includes DORA entities from another (non-banking) sector, their information goes into the group register reported to the ECB (ESAs DORA FAQ No 5).
+
+So a **significant institution's** register goes to the **ECB**, not through CSSF eDesk. The CSSF communiqué of 11.2.2026 limits the eDesk filing to the CSSF to entities **excluding those under direct ECB supervision**.
+
+For a CSSF-supervised Luxembourg parent filing a consolidated register (Table 2): include same-sector subsidiaries in Luxembourg (CSSF-supervised) and in the EU/EEA; exclude same-sector subsidiaries outside the EU/EEA; include other-sector subsidiaries only if they are in Luxembourg and CSSF-supervised.
 - Germany, for comparison: BaFin collects through its own macro-enabled Excel template and converts it 🟡.
 
 ## How a function is classified
@@ -70,7 +90,7 @@ Column codes and closed lists are in Annex I of the ITS (checked); the EBA data 
 
 ## Practice (Luxembourg bank)
 - Usual critical candidates: payments, licence-relevant customer onboarding, regulatory reporting, the core ledger. Usually not: email, marketing site hosting, tools that can be dropped without impairing authorisation. The test is **impact of disruption**, not contract value or vendor size.
-- **2026 CSSF cycle:** entities not supervised by the ECB filed via **eDesk between 11 February and 31 March 2026**, as plain CSV files in a zip using ESA folder and file names. The submitting LEI must be known to the CSSF, and someone must hold the eDesk role "DORA Reporting". Third-country branches of credit institutions: best-effort deadline 30 June 2026.
+- **2026 CSSF cycle:** entities that file with the CSSF (not those under direct ECB supervision) filed via **eDesk between 11 February and 31 March 2026**, as plain CSV files in a zip using ESA folder and file names. The submitting LEI must be known to the CSSF, and someone must hold the eDesk role "DORA Reporting". **Third-country branches** of DORA entity types supervised by the CSSF must now file too (ESA Q&A 102), within the **same window**. An earlier "best-effort 30 June 2026" date for branches is not in the communiqué and has no source yet 🟠.
 - Zip naming: `LEI.IND_Country_Version_ReferenceDate_Timestamp.zip` (or `CON` for consolidated) — otherwise rejected.
 
 ## Common mistakes
@@ -91,7 +111,7 @@ Art. 30 contract clauses, exit plans, or the yearly cost-and-loss report. The re
 
 ## Open points
 - CSSF filing details (window, eDesk role, zip naming, error guide) come from CSSF pages not stored in the repo.
-- Whether significant institutions file through the CSSF eDesk channel (LU-08 vs LU-27).
+- Source for the "30 June 2026 best effort" date for third-country branches (not in the 11.2.2026 communiqué).
 - "No official list of critical functions" relies on an EIOPA/Commission Q&A not stored in the repo.
 
 ## Vocabulary

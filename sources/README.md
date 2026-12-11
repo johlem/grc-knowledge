@@ -19,6 +19,12 @@ Store links here rather than copies of copyrighted documents (ISO standards are 
 | DORA RoI dry-run workshop presentation | EBA | https://www.eba.europa.eu/sites/default/files/2024-06/ad13f433-ebe4-46db-9258-d7a144578592/Presentation%20-%20DORA%20RoI%20reporting%20Dry%20Run%20exercise%20workshop%20on%20the%20tools.pdf | June 2024 |
 | DORA incident reporting — operational instructions (RTS 2025/301) | EIOPA | https://www.eiopa.europa.eu/document/download/c008472b-9d24-4629-81e9-aedffc62a2c9_en?filename=DORA%20Incident%20Reporting%20-%20Operational%20Instructions.pdf | 16.09.2026 |
 
+## Luxembourg — CSSF register of information
+- Register of information: guidance tables on submission to the CSSF (7.4.2025, upd. 24.4.2025; not stored) — https://www.cssf.lu/en/Document/register-of-information-guidance-tables-on-submission-to-the-cssf/ — PDF https://www.cssf.lu/wp-content/uploads/CSSF-RoI-Submission-Summary-Table.pdf
+- Communiqué 11.2.2026, RoI submission window (not stored) — https://www.cssf.lu/en/2026/02/dora-submission-timeframe-for-register-of-information-edesk-portal-open-as-of-11-february-2026/
+- Guide to RoI error messages, 11.2.2026 (not stored) — https://www.cssf.lu/fr/Document/guide-dinterpretation-et-de-resolution-des-messages-derreur-cssf-lies-a-la-soumission-du-registre-dora-uniquement-en-anglais/
+- Hub: ICT and cyber risk for DORA entities — https://www.cssf.lu/en/ict-and-cyber-risk-for-dora-entities/
+
 ## EU — ECB Banking Supervision (SSM)
 - SSM supervisory priorities 2026-28 — `texts/ecb/ssm-supervisory-priorities-2026-28/` — https://www.bankingsupervision.europa.eu/framework/priorities/pdf/ssm.supervisory_priorities202511.en.pdf
 - SSM supervisory priorities 2027-29 — `texts/ecb/ssm-supervisory-priorities-2027-29/` — https://www.bankingsupervision.europa.eu/ecb/pub/pdf/ssm.supervisory_priorities202611.en.pdf
