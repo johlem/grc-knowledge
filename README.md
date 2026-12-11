@@ -33,3 +33,13 @@ Companion repos: `blueteam-knowledge` · `redteam-knowledge`.
 ## Disclaimer
 
 Personal study notes. Not legal advice. Always check the official, current text.
+
+## License
+
+| Content | License |
+|---|---|
+| Notes, mappings, checklists, templates (everything not listed below) | [CC BY 4.0](LICENSE) — reuse freely, with credit to Johnny Lemarquis / JOHLEM |
+| [`scripts/`](scripts/) | [MIT](scripts/LICENSE) |
+| [`texts/eu/`](texts/eu/) | © European Union, EUR-Lex reuse terms — see [`texts/eu/LICENSE.md`](texts/eu/LICENSE.md) |
+
+ISO/IEC standards are not included: they are copyrighted and must be bought from ISO.
