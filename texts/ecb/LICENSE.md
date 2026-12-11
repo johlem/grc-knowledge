@@ -1,6 +1,6 @@
 # Licence of the texts in this folder
 
-These documents are **not** covered by the repository's CC BY-NC 4.0 licence or its additional permission (see ../../LICENSE-PERMISSIONS.md).
+These documents are **not** covered by the repository's Apache 2.0 or CC BY-SA 4.0 licences (see ../../LICENSES.md).
 
 - © European Central Bank. Each document states: "All rights reserved. Reproduction for educational and non-commercial purposes is permitted provided that the source is acknowledged."
 - They are stored here for educational, non-commercial reference only. Do not reuse them commercially.

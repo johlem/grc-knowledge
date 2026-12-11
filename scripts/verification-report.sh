@@ -1,4 +1,6 @@
 #!/usr/bin/env bash
+# SPDX-License-Identifier: Apache-2.0
+# Copyright 2026 Johnny Lemarquis (JOHLEM) — see NOTICE
 # Report the verification status of every note and flag stale reviews.
 # Usage: ./scripts/verification-report.sh [max_age_days]   (default 180, run from the repo root)
 set -euo pipefail

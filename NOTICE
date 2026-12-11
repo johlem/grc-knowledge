@@ -1,0 +1,18 @@
+grc-knowledge
+Copyright 2026 Johnny Lemarquis (JOHLEM) — https://johlem.net
+https://github.com/johlem/grc-knowledge
+
+This product includes software and content developed by Johnny Lemarquis (JOHLEM).
+
+Code (program files: *.py, *.sh, *.html, *.js, *.css) is licensed under the Apache License, Version 2.0 (LICENSE).
+Notes and data (Markdown, CSV, JSON and other content files) are licensed under Creative Commons Attribution-ShareAlike 4.0
+International (LICENSE-CC-BY-SA-4.0). See LICENSES.md for the full map, including
+third-party folders that keep their own terms.
+
+Required attribution for redistributions and derived works:
+  - Unmodified: "grc-knowledge by Johnny Lemarquis (JOHLEM) — https://github.com/johlem/grc-knowledge"
+  - Modified:   "Based on grc-knowledge by Johnny Lemarquis (JOHLEM) — https://github.com/johlem/grc-knowledge.
+                 This version has been modified by <name> and is not endorsed by the original author."
+
+The names "grc-knowledge", "JOHLEM" and "johlem.net" are not licensed for use
+as the name of a derived product. See TRADEMARKS.md.

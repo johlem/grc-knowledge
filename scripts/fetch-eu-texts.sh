@@ -1,4 +1,6 @@
 #!/usr/bin/env bash
+# SPDX-License-Identifier: Apache-2.0
+# Copyright 2026 Johnny Lemarquis (JOHLEM) — see NOTICE
 # Download official EU legal texts (English) from EUR-Lex into texts/eu/<name>/.
 # Usage: ./scripts/fetch-eu-texts.sh            (from the repo root)
 # Reuse of EUR-Lex content is authorised with acknowledgement of the source
