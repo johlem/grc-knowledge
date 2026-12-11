@@ -116,7 +116,9 @@ This file replaces `OPEN-QUESTIONS.md`.
 | AI-10 | Art. 17 provider QMS is in Chapter III Section 3 | ✅ | Consolidated text structure | 2026-12-11 | Claude | iso-42001 |
 | AI-11 | Implementing Decision (EU) 2026/2274 (12 Oct 2026, OJ 14 Oct 2026) publishes EN 18286:2026 (AI Act QMS, incl. post-market monitoring) | ✅ | `texts/eu/ai-act-harmonised-standards-decision-2026-2274/` | 2026-12-11 | Claude | iso-42001, ai-act-42001 crosswalk |
 | AI-12 | GPAI transition for models placed before 2 Aug 2025 (Art. 111(3)) | 🟠 | Not re-checked in consolidated text | — | — | ai-act-overview |
-| AI-13 | Commission Art. 6 guidelines (due 2 Feb 2026) | 🟠 | Not read | — | — | worksheet |
+| AI-13 | Art. 6(5) guidelines not adopted by 2 Feb 2026; draft published 19 May 2026, feedback until 23 July 2026 | 🟡 | Commission and AI Act Service Desk pages (not stored) | 2026-12-11 | research (Johnny) | ai-act-overview, worksheet |
+| AI-14 | Draft guidelines: 5(b) = creditworthiness or credit score (either); out: applicant file-prep tools, post-grant prudential monitoring, company assessment on business data only | 🟡 | AI Act Service Desk (draft, not stored) | 2026-12-11 | research (Johnny) | ai-act-overview, worksheet |
+| AI-15 | Draft guidelines: fraud exception only if fraud detection is the main intended use; AML/CFT linked to credit scoring stays 5(b); no fraud exception in 5(c) | 🟠 | Draft PDF hosted by table.media (not the official page); re-check against the official draft | 2026-12-11 | research (Johnny) | ai-act-overview, worksheet, checklists |
 
 ### Standards and guidance
 
@@ -155,6 +157,7 @@ This file replaces `OPEN-QUESTIONS.md`.
 | 5 | Check Data Act Art. 30(5) export wording; check consolidated PSD2 for later amendments to Art. 95 | data-act, EU-09 |
 | 7 | Re-check PSD3/PSR status (monthly while pending) | EU-07 |
 | 8 | Re-check bill 8476 status and amended text (committee report, adoption) | LU-09, LU-15 … LU-17 |
+| 9 | Download the official draft Art. 6 guidelines PDF to `texts/eu/`; re-check when adopted | AI-13 … AI-15 |
 
 ## Recheck schedule
 - **Volatile** (re-check monthly): PSD3/PSR status, CSSF circulars, Luxembourg NIS2 modalities, AI Act guidelines and harmonised standards.

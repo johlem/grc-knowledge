@@ -43,6 +43,16 @@ The general date is still stated as 2 August 2026, but the original high-risk ti
 - **Art. 73** — serious-incident reporting by providers: immediately once a causal link (or its reasonable likelihood) is established; at the latest **15 days**; **2 days** for a widespread infringement or an Art. 3(49)(b) incident; **10 days** if a person died (Art. 73(4)); an incomplete initial report is allowed (Art. 73(5)).
 - **Chapter V (Art. 51–55)** — GPAI models, extra duties for systemic-risk models.
 
+## Commission guidelines on high-risk classification (draft)
+> ⚠️ **Draft, not adopted.** Art. 6(5) required guidelines by 2 Feb 2026; the Commission published a **draft on 19 May 2026** (feedback until 23 July 2026). Guidance only — the Act prevails. Sources: [digital-strategy.ec.europa.eu](https://digital-strategy.ec.europa.eu/en/library/draft-commission-guidelines-classification-high-risk-ai-systems), [AI Act Service Desk](https://ai-act-service-desk.ec.europa.eu/en/guidelines-classification-high-risk-ai-systems).
+
+- **Annex III 5(b) — two distinct uses**, either is enough: evaluating the **creditworthiness** of natural persons, or establishing their **credit score**. In scope: a score from payment behaviour and income used for consumer credit or a mortgage; a credit-agency score shared with a third party deciding on a loan, housing, healthcare or telecoms. The deployer need not be the party that uses the score.
+- **Out of 5(b)**: tools that only help an applicant prepare a credit file without taking part in the formal assessment; post-grant monitoring of credit exposures for internal prudential purposes; assessment of **companies on business data only**, where the system is not intended to evaluate a natural person's personal finances.
+- **Fraud-detection exception — read narrowly**: fraud detection must be the **main** intended use. Then the system is outside 5(b) even if its output later feeds a credit assessment (example: detecting forged or altered ID documents, income or bank statements).
+- **AML/CFT is not the fraud exception**: outside 5(b) only if its intended use does not include creditworthiness assessment; if functionally linked to and intended for creditworthiness or credit scoring → **high-risk under 5(b)**.
+- **5(c)** (life and health insurance) has **no** fraud exception.
+- **Art. 6(3)** is a filter for Annex III systems only; the provider's assessment, documented before placing on the market; **not available if the system profiles natural persons** (a profiling 5(b) system stays high-risk).
+
 ## What an auditor / regulator expects
 - A written **role and risk classification** (prohibited / high-risk / transparency-only / GPAI), with any Art. 6(3) derogation reasoned.
 - High-risk provider: risk-management file, data-governance records, Annex IV documentation, logs, instructions for use, oversight design, QMS, conformity-assessment decision, EU database registration, 10-year retention.
@@ -55,6 +65,7 @@ The general date is still stated as 2 August 2026, but the original high-risk ti
 - DORA still governs the ICT platform the model runs on; the AI Act governs the model itself.
 
 ## Pitfalls
+- Claiming the fraud-detection exception for a model whose main purpose is credit decisioning, or for AML/CFT tooling linked to credit scoring (draft guidelines: still 5(b)).
 - Citing the 12 July 2024 OJ dates for high-risk duties — the omnibus moved them.
 - "We use AI" is not a compliance status: classification is per role and use case.
 - Systems already on the market are not frozen unless Art. 111 conditions hold; a significant change brings the rules forward.

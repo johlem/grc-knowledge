@@ -68,6 +68,7 @@ For each regime: the evidence to show and the questions an inspector or auditor 
 **Inspector will ask:**
 - Provider, deployer, or both for this scorecard?
 - Intended purpose, and which Annex III point?
+- If you rely on the fraud-detection exception: show fraud detection is the **main** intended use; AML/CFT tooling linked to credit scoring is still 5(b) (Commission draft guidelines, May 2026).
 - Show that a human can override the credit decision, and name that person.
 - Why was this outage not an Art. 73 report? If it was: causal-link note and the clock.
 - Don't answer with the ISO certificate or the DORA framework — they don't classify the model.

@@ -35,6 +35,8 @@ Store links here rather than copies of copyrighted documents (ISO standards are 
 | AI Act consolidated 02024R1689-20260727 | EUR-Lex | https://eur-lex.europa.eu/eli/reg/2024/1689/2026-07-27/eng | 27.07.2026 |
 | Regulation (EU) 2026/1744 (Digital Omnibus on AI) | EUR-Lex | https://eur-lex.europa.eu/eli/reg/2026/1744/oj/eng | OJ 24.07.2026 |
 | AI Act Article 73 | AI Act Service Desk | https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-73 | — |
+| Draft Commission guidelines on high-risk classification (Art. 6) | European Commission | https://digital-strategy.ec.europa.eu/en/library/draft-commission-guidelines-classification-high-risk-ai-systems | draft 19.05.2026 |
+| Guidelines on high-risk classification (draft) | AI Act Service Desk | https://ai-act-service-desk.ec.europa.eu/en/guidelines-classification-high-risk-ai-systems | draft |
 | AI Act implementation timeline | AI Act Service Desk | https://ai-act-service-desk.ec.europa.eu/en/ai-act/timeline/timeline-implementation-eu-ai-act | — |
 
 ## EU — other

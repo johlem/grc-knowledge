@@ -11,7 +11,7 @@ tags: [ai-act, classification, worksheet, template, fria, article-6-3, high-risk
 
 # AI system classification worksheet
 
-> Fill this in **before build**, not after go-live. It applies Art. 3, 6 and 27; it is not a classification decision and not legal advice. Read the Commission's Art. 6 guidelines before relying on a derogation.
+> Fill this in **before build**, not after go-live. It applies Art. 3, 6 and 27; it is not a classification decision and not legal advice. The Commission's Art. 6 guidelines are still a **draft** (published 19 May 2026): use them as guidance only — see the AI Act note.
 
 ## 1. Identify the system
 
@@ -41,7 +41,7 @@ A local LLM app is often both deployer and provider of the *application*, not of
 |---|---|---|
 | A | Intended purpose matches an **Art. 5 prohibited practice** (incl. points applying from 2 Dec 2026)? | Yes → **do not build** |
 | B | Safety component of an **Annex I** product requiring third-party conformity assessment? | Yes → high-risk **Art. 6(1)**; Art. 6(3) not available; duties from 2 Aug 2028 |
-| C | Intended purpose in **Annex III**? Bank-relevant: **5(b)** creditworthiness / credit score of natural persons (fraud detection excluded); **5(c)** life and health insurance risk assessment and pricing. Also check biometrics, employment, education, essential public services, law enforcement, migration, justice | Yes → presumptively high-risk **Art. 6(2)** → section 4; duties from 2 Dec 2027 |
+| C | Intended purpose in **Annex III**? Bank-relevant: **5(b)** creditworthiness **or** credit score of natural persons (fraud detection excluded — draft guidelines: only if fraud detection is the **main** intended use; AML/CFT linked to credit scoring stays in 5(b); company assessment on business data only, applicant file-preparation tools and post-grant prudential monitoring are out); **5(c)** life and health insurance risk assessment and pricing (no fraud exception). Also check biometrics, employment, education, essential public services, law enforcement, migration, justice | Yes → presumptively high-risk **Art. 6(2)** → section 4; duties from 2 Dec 2027 |
 | D | GPAI model you place on the market? | Chapter V duties; doesn't by itself make the application high-risk |
 | E | None of the above | Not high-risk. Check **Art. 50** transparency (tell people they interact with AI). No Art. 9–15 file, no FRIA |
 
