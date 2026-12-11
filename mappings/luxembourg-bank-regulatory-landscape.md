@@ -20,7 +20,7 @@ For a Luxembourg credit institution, DORA is the main cyber/ICT law, NIS2 is lar
 |---|---|---|---|
 | **DORA** — Regulation (EU) 2022/2554 | EU regulation, directly applicable, from 17 Jan 2025 | Yes — main regime for ICT risk, incidents, testing, third parties | CSSF |
 | **NIS2** — Directive (EU) 2022/2555 | EU directive, applies through national law: Law of 5 May 2026, in force 10 May 2026 | Banking is in Annex I, but NIS2 Art. 4 disapplies the provisions DORA covers equivalently | CSSF for banking and FMIs (Art. 3 of the Law); ILR for other sectors |
-| **AI Act** — Regulation (EU) 2024/1689, as amended by (EU) 2026/1744 | EU regulation, risk-based, phased dates | Yes, by role (provider / deployer) and use case, not because it is a bank | National market-surveillance authority: **not identified** |
+| **AI Act** — Regulation (EU) 2024/1689, as amended by (EU) 2026/1744 | EU regulation, risk-based, phased dates | Yes, by role (provider / deployer) and use case, not because it is a bank | **CSSF** for AI used by supervised entities; CNPD by default — per **bill 8476**, not yet law |
 | **ISO/IEC 27001:2022** | Voluntary management-system standard | Optional; can underpin DORA Art. 5–16 | None (certification bodies) |
 | **NIST AI RMF 1.0** | Voluntary US framework | Optional method, e.g. to structure an AI Act Art. 9 risk process | None |
 
@@ -38,7 +38,7 @@ For a Luxembourg credit institution, DORA is the main cyber/ICT law, NIS2 is lar
 
 ## Open points
 - Whether the CSSF has issued NIS2-law modalities for banks (registration, measures notification): not found.
-- Luxembourg AI Act market-surveillance authority: not identified.
+- AI Act authorities are in **bill 8476** (deposited 23.12.2024), not yet adopted.
 
 ## Related
 - `regulations/eu/dora/dora-overview.md`

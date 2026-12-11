@@ -38,6 +38,7 @@ Full official texts that may legally be redistributed, kept next to the notes fo
 | Text | Folder |
 |---|---|
 | Loi du 5 mai 2026 (NIS2), Mémorial A n° 225 — French | [`lu/loi-5-mai-2026-nis2/`](lu/loi-5-mai-2026-nis2/) |
+| Projet de loi n° 8476 (AI Act implementation) — **bill**, as deposited 23.12.2024 | [`lu/projet-de-loi-8476-ia/`](lu/projet-de-loi-8476-ia/) |
 
 Licence notice: [`lu/LICENSE.md`](lu/LICENSE.md).
 

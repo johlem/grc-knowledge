@@ -9,7 +9,7 @@ This file replaces `OPEN-QUESTIONS.md`.
 
 | Status | Meaning |
 |---|---|
-| ✅ Verified | Checked word-for-word against the official text stored in [`texts/`](texts/) |
+| ✅ Verified | Checked word-for-word against the official text stored in [`texts/`](texts/). "✅ (bill)" = checked against a bill, not adopted law |
 | 🟡 Official, not stored | Taken from an official source (EUR-Lex page, CSSF, ILR, Legilux, ENISA, EBA, ISO, NIST) that is not stored in `texts/`, or not re-read word-for-word |
 | 🟠 Secondary | Based on secondary sources (commentary, vendor guides) or not yet checked |
 | ❌ Corrected | Was wrong in the source research; corrected in the notes — see [Corrections log](#corrections-log) |
@@ -77,7 +77,10 @@ This file replaces `OPEN-QUESTIONS.md`.
 | LU-06 | Circulars 25/882, 25/892, 25/893, 26/915 form the DORA layer; 20/750 and 22/806 realigned | 🟡 | CSSF communiqué 27.08.2026 | — | — | cssf-circulars, dora-overview |
 | LU-07 | Circulars 25/880, 25/881, 25/883 (9 April 2025) split PSP / non-DORA / non-ICT outsourcing | 🟡 | CSSF update 09.04.2025 | — | — | cssf-circulars, eba |
 | LU-08 | 2026 RoI filing window 11 Feb – 31 Mar 2026 via eDesk; zip naming convention | 🟡 | CSSF news and guide | — | — | register |
-| LU-09 | Luxembourg AI Act market-surveillance authority | 🟠 | Not identified | — | — | ai-act-overview, incident-reporting |
+| LU-09 | AI Act authorities (bill 8476 as deposited): CNPD default market-surveillance authority and single point of contact; CSSF for AI placed on the market, put into service or used by supervised entities; CAA, ILNAS, ILR, ALMPS, ALIA, judicial authority by derogation | ✅ (bill) | Bill 8476 Art. 7, 13 — `texts/lu/projet-de-loi-8476-ia/` | 2026-12-11 | Claude (found by Johnny) | ai-act-bill-8476, ai-act-overview, incident-reporting, landscape |
+| LU-15 | Bill 8476 still in committee after the Conseil d'État opinion of 10 July 2026; not adopted | 🟡 | Parliamentary dossier chd.lu (not stored); re-check | 2026-12-11 | research (Johnny) | ai-act-bill-8476 |
+| LU-16 | Notifying authorities: ILNAS/OLAS and CGPD; ALMPS for Annex I 11–12; CNPD notified body for law-enforcement/immigration/asylum systems | ✅ (bill) | Bill 8476 Art. 2, 6 | 2026-12-11 | Claude | ai-act-bill-8476 |
+| LU-17 | Bill fines: €35m/7 % (Art. 5), €15m/3 % (incl. deployers, Art. 50), €7.5m/1 % (misleading info); SMEs lower amount; CSSF/CAA collect their own | ✅ (bill) | Bill 8476 Art. 16 | 2026-12-11 | Claude | ai-act-bill-8476 |
 
 ### NIS2 — Directive (EU) 2022/2555
 
@@ -151,6 +154,7 @@ This file replaces `OPEN-QUESTIONS.md`.
 | 3 | Check 2024/1774 business-continuity articles | DORA-15 |
 | 5 | Check Data Act Art. 30(5) export wording; check consolidated PSD2 for later amendments to Art. 95 | data-act, EU-09 |
 | 7 | Re-check PSD3/PSR status (monthly while pending) | EU-07 |
+| 8 | Re-check bill 8476 status and amended text (committee report, adoption) | LU-09, LU-15 … LU-17 |
 
 ## Recheck schedule
 - **Volatile** (re-check monthly): PSD3/PSR status, CSSF circulars, Luxembourg NIS2 modalities, AI Act guidelines and harmonised standards.
@@ -163,6 +167,7 @@ This file replaces `OPEN-QUESTIONS.md`.
 |---|---|---|---|---|
 | 2026-12-11 | DORA-06 | Weekend/bank-holiday "noon next working day" rule applies to a bank's DORA reports | Art. 5(5) of 2025/301 excludes credit institutions for the initial notification and intermediate report; only the final report benefits | Research note (incident cheat sheet and crosswalk) |
 | 2026-12-11 | AI-08 | Art. 73 sits in "Chapter III, Section 5" | Art. 73 is in Chapter IX, Section 2; applies from 2 Aug 2026 | Research note (incident cheat sheet) |
+| 2026-12-11 | LU-09 | Research table of market-surveillance authorities omitted ILNAS (Art. 7(5)) and ALIA (Art. 7(8)) | Both are designated by derogation in the bill | Research note (bill 8476) — omission, not error |
 | 2026-12-11 | LU-13 | ILR règlement N26/10 described as covering notification of measures "under Art. 12(1)–(2)" | The notification duty is **Art. 12(3)** (of the measures taken under 12(1)–(2)), for **essential** entities | Research note (first landscape note) |
 | 2026-12-11 | DORA-20 | Missing LEI is a register error for all providers ("a 20-character LEI") | Providers that are legal persons may use LEI **or EUID**; only non-EU legal persons must use an LEI (ITS Art. 3(5)) | Research note (register) |
 | 2026-12-11 | DORA-24 | Comma-quoting rule presented as an ITS requirement | Not in ITS 2024/2956; it is an ESA reporting-package convention | Research note (register) |

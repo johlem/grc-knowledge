@@ -62,7 +62,7 @@ The general date is still stated as 2 August 2026, but the original high-risk ti
 
 ## Open points
 - GPAI transition for models placed before 2 Aug 2025 (Art. 111(3) original: until 2 Aug 2027): re-check in the consolidated text.
-- Luxembourg national market-surveillance authority: not identified.
+- Luxembourg authorities: **bill no. 8476** (not yet law) designates the CNPD as default market-surveillance authority and the **CSSF** for AI placed on the market, put into service or used by entities it supervises — see `regulations/luxembourg/national-law/ai-act-bill-8476.md`.
 
 ## Vocabulary
 - **Provider**: develops an AI system (or has it developed) and places it on the market under its own name.

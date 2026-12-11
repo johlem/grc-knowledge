@@ -65,6 +65,8 @@ Store links here rather than copies of copyrighted documents (ISO standards are 
 | Guide for submission of the RoI | CSSF | https://www.cssf.lu/wp-content/uploads/CSSF-guide-for-submission-of-RoI.pdf | — |
 | Updates of CSSF circulars on ICT risk and ICT outsourcing (25/880, 25/881, 25/883) | CSSF | https://www.cssf.lu/en/2025/04/updates-of-several-cssf-circulars-related-to-ict-risk-management-and-use-of-ict-third-parties-ict-outsourcing/ | 09.04.2025 |
 | SCA RTS page | CSSF | https://www.cssf.lu/en/Document/regulatory-technical-standards-for-strong-customer-authentication-and-common-and-secure-open-standards-of-communication/ | — |
+| Bill 8476 (AI Act implementation) — parliamentary dossier | Chambre des Députés | https://www.chd.lu/fr/dossier/8476 | deposited 23.12.2024 |
+| Bill 8476 — text | Legilux | https://legilux.public.lu/filestore/eli/dl/pl/2024/274/doc/dpl/1/fr/pdf/eli-dl-pl-2024-274-doc-dpl-1-fr-pdf.pdf | as deposited |
 | The NIS 2 Act | ILR | https://www.ilr.lu/en/sectors/niss/nis-2/ | — |
 | Règlement ILR/N26/10 | ILR | https://www.ilr.lu/cadre-legal/reglement-ilr-n26-10-du-26-octobre-2026/ | 26.10.2026 |
 | ILR présente la loi NIS 2 | gouvernement.lu | https://gouvernement.lu/fr/actualites/toutes_actualites/communiques/2026/07-juillet/06-cybersecurite-nis-2.html | 06.07.2026 |
