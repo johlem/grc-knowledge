@@ -83,6 +83,9 @@ This file replaces `OPEN-QUESTIONS.md`.
 | LU-14 | HCPN = single point of contact and cyber-crisis authority; CSIRTs = GOVCERT.LU (State, critical entities) and CIRCL (others) | ✅ | Art. 5–7 | 2026-12-11 | Claude | nis2-law |
 | LU-04 | CSSF NIS2 modalities for banks (registration, Art. 12(3) notification) | 🟠 | Not found | — | — | nis2-law |
 | LU-05 | DORA incident reports via CSSF eDesk / S3 API; fallback ictrisksupervision@cssf.lu (Circular 25/893) | 🟡 | CSSF circular (not stored) | — | — | incident-reporting, checklists |
+| LU-22 | Non-DORA PSPs (e.g. POST Luxembourg) report all ICT incidents under 25/893 (DORA rules); EU-branch of another Member State's entity reports to home authority | 🟡 | Circular 25/893 and CSSF communiqué 28.05.2025 (not stored) | 2026-12-11 | research (Johnny) | cssf-dora-circulars, incident-reporting |
+| LU-23 | Circular 24/847 regime for other entities: classify ≤ 24 h from detection, initial ≤ 4 h, intermediate ≤ 3 working days, final ≤ 20 working days; replaced 11/504 | 🟡 | Circular 24/847 (not stored); **status after NIS2 law to re-check** | 2026-12-11 | research (Johnny) | cssf-dora-circulars, incident-reporting |
+| LU-24 | 25/893 form uses ITS 2025/302 fields; eDesk role "IT Incident Notifier", S3 role "IT Expert"; CSSF instructions of 29.09.2026 (ESA operational instructions 16.09.2026): justify reclassification, all incident types, recovery actions | 🟡 | CSSF user guide and communiqué 29.09.2026 (not stored) | 2026-12-11 | research (Johnny) | cssf-dora-circulars |
 | LU-06 | Circulars 25/882, 25/892, 25/893, 26/915 form the DORA layer; 20/750 and 22/806 realigned | 🟡 | CSSF communiqué 27.08.2026 | — | — | cssf-circulars, dora-overview |
 | LU-07 | Circulars 25/880, 25/881, 25/883 (9 April 2025) split PSP / non-DORA / non-ICT outsourcing | 🟡 | CSSF update 09.04.2025 | — | — | cssf-circulars, eba |
 | LU-08 | 2026 RoI filing window 11 Feb – 31 Mar 2026 via eDesk; zip naming convention | 🟡 | CSSF news and guide | — | — | register |
@@ -185,6 +188,7 @@ This file replaces `OPEN-QUESTIONS.md`.
 | 3 | Check 2024/1774 business-continuity articles | DORA-15 |
 | 5 | Check Data Act Art. 30(5) export wording; check consolidated PSD2 for later amendments to Art. 95 | data-act, EU-09 |
 | 7 | Re-check PSD3/PSR after the 15 Dec 2026 plenary vote, then on OJ publication: store the texts and verify EU-10, EU-11; add Instant Payments Regulation 2024/886 for EU-12 | EU-07, EU-10 … EU-12 |
+| 11 | Check whether Circular CSSF 24/847 was repealed or amended after the NIS2 law (10 May 2026); store 25/893 and 24/847 if reuse terms allow | LU-05, LU-22 … LU-24 |
 | 8 | Re-check bill 8476 status and amended text (committee report, adoption) | LU-09, LU-15 … LU-17 |
 | 10 | Confirm LU-19 (ECB TIBER-EU SSM guide for significant institutions) on ecb.europa.eu / bankingsupervision.europa.eu | LU-19 |
 | 9 | Replace the draft Art. 6 guidelines with the adopted version when published and re-check AI-14 … AI-18 | AI-13 … AI-18 |

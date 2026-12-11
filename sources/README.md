@@ -69,6 +69,10 @@ Store links here rather than copies of copyrighted documents (ISO standards are 
 | Bill 8364 — commission report | Chambre des Députés | https://wdocs-pub.chd.lu/docs/Dossiers_parlementaires/8364/20260415_RapportCommission.pdf | 15.04.2026 |
 | Loi du 5 mai 2026 | CSSF | https://www.cssf.lu/fr/Document/loi-du-5-mai-2026/ | — |
 | DORA and third-country branches (Circulars 25/882, 25/892, 25/893, 26/915) | CSSF | https://www.cssf.lu/en/2026/08/application-of-the-digital-operational-resilience-act-dora-to-third-country-branches-in-luxembourg/ | 27.08.2026 |
+| Circular CSSF 24/847 (ICT incident reporting, non-DORA) | CSSF | https://www.cssf.lu/wp-content/uploads/cssf24_847eng.pdf | — |
+| Two new circulars on ICT incident reporting (25/893 and PSPs) — communiqué | CSSF | https://www.cssf.lu/en/2025/05/publication-of-two-new-circulars-ict-related-incident-classification-and-reporting-for-dora-entities-and-other-payment-service-providers-and-adoption-of-esa-guidelines-on-the-estimation-of-aggregated/ | 28.05.2025 |
+| Major ICT-related Incident Notification — user guide | CSSF | https://www.cssf.lu/wp-content/uploads/Major-ICT-related-Incident-Notification-User-Guide.pdf | — |
+| Additional CSSF operational instructions on DORA incident reporting | CSSF | https://www.cssf.lu/en/2026/09/additional-cssf-operational-instructions-on-dora-major-ict-related-incident-reporting/ | 29.09.2026 |
 | Circular CSSF 25/893 (major ICT-incident reporting) | CSSF | https://www.cssf.lu/wp-content/uploads/cssf25_893eng.pdf | — |
 | DORA RoI submission timeframe 2026 | CSSF | https://www.cssf.lu/en/2026/02/dora-submission-timeframe-for-register-of-information-edesk-portal-open-as-of-11-february-2026/ | Feb 2026 |
 | Guide for submission of the RoI | CSSF | https://www.cssf.lu/wp-content/uploads/CSSF-guide-for-submission-of-RoI.pdf | — |

@@ -40,6 +40,12 @@ Ransomware takes down online banking, exposes customer data, and hits an in-hous
 4. NIS2 — likely displaced by Art. 4.
 Separately: the DORA **client notice** where clients' financial interests are affected (no hour count in the text: without undue delay).
 
+## Who is on which CSSF track
+- **DORA entities and non-DORA PSPs** → Circular 25/893 (this sheet).
+- **Other CSSF-supervised entities** → Circular 24/847 (different clocks: classify ≤ 24 h from detection, initial ≤ 4 h, intermediate ≤ 3 working days, final ≤ 20 working days) — status after the NIS2 law to re-check.
+- **Luxembourg branch of an EU-headquartered entity** → home-country authority.
+- See `regulations/luxembourg/cssf/cssf-dora-circulars.md`.
+
 ## Pitfalls
 - Applying the DORA weekend-to-noon rule to a bank's initial or intermediate report.
 - Counting the DORA 72 h from awareness (it runs from the initial notification).

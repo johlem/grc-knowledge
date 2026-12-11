@@ -30,6 +30,26 @@ Financial entities supervised by the CSSF and in DORA scope; since Circular 26/9
 | **CSSF 25/883** (9 Apr 2025) | Removes ICT outsourcing from Circular 22/806 for DORA entities; non-ICT business-process outsourcing stays under 22/806 |
 | **CSSF 20/750, 22/806** (pre-DORA) | Realigned: for DORA entities, DORA prevails on ICT risk and ICT outsourcing |
 
+## ICT incident reporting to the CSSF — two tracks (per research, CSSF documents not stored)
+
+| Entity | Rule | Channel |
+|---|---|---|
+| DORA financial entities supervised by the CSSF (credit institutions, investment firms, payment and e-money institutions, fund managers, CSDs, CCPs, CASPs, third-country branches) | **Circular CSSF 25/893** (as amended by 26/915) — 24/847 no longer applies to them | eDesk procedure **"DORA Major ICT-related Incident Notification"** or **S3 API** |
+| PSPs under the Law of 10 November 2009 that are **not** DORA entities (the circular names POST Luxembourg) | Same DORA classification and reporting via 25/893, for **all** ICT-related incidents (transition of 6 months from 28 May 2025 has ended) | Same |
+| Other CSSF-supervised entities | **Circular CSSF 24/847** (also implemented NIS 1 notification; left in place "until NIS 2 is transposed") | eDesk **"Major ICT-related Incident Notification"** or S3 API |
+| Luxembourg **branch of an EU entity** with head office in another Member State | Out of scope of 25/893 → report to the **home** authority | Home authority's channel |
+
+**Under 25/893 (DORA):**
+- Deadlines = **RTS 2025/301 Art. 5** (checked in the repo): ≤ 4 h from classification and ≤ 24 h from awareness; intermediate ≤ 72 h after the initial notification; final ≤ 1 month after the latest intermediate. Reminder: **no weekend relief for credit institutions' initial and intermediate reports** (Art. 5(5)).
+- Only **major** incidents (RTS 2024/1772); significant cyber threats voluntary, same form.
+- Form in three sections (initial / intermediate / final) using the fields of **Implementing Regulation (EU) 2025/302**, submitted in that order. eDesk role **"IT Incident Notifier"**; S3 role **"IT Expert"**.
+- **Fallback** if eDesk and S3 are down: email **ictrisksupervision@cssf.lu** within the same deadline, explaining why.
+- **29 Sept 2026**: the CSSF asked entities to follow the **ESAs' operational instructions of 16 Sept 2026** plus CSSF supplementary instructions — concrete causes, impact, systems and third parties; **justify any reclassification** from major to non-major; list **all** applicable incident types; describe recovery actions or explain why none.
+
+**Under 24/847 (non-DORA entities):** classify within **24 h of detection** (notify anyway if inconclusive); initial information **≤ 4 h** after classification as major; intermediate **≤ 3 working days**; final **≤ 20 working days** after the intermediate; weekends and bank holidays can push classification and initial notification to the next working day; very serious impact → inform the CSSF as soon as possible, even before the form. Covers successful unauthorised access and major or significant incidents. Replaced Circular 11/504.
+
+**Neither** replaces the GDPR notification to the CNPD (databreach@cnpd.lu, 72 h) — see `regulations/eu/gdpr/gdpr-breach-notification-cnpd.md`.
+
 ## What an auditor / regulator expects
 - Incident reports filed through the CSSF channel defined in 25/893.
 - Third-party arrangements managed per DORA Art. 28–30 and 25/882.
@@ -47,6 +67,7 @@ A major ICT incident affecting payments at a Luxembourg bank is reported via the
 
 ## Open points
 - Full text of each circular not re-read for this note: check the current consolidated version on cssf.lu before citing.
+- **Status of Circular 24/847 after the NIS2 law (in force 10 May 2026)**: it was kept "until NIS 2 is transposed" — check whether the CSSF has since repealed or amended it.
 
 ## Vocabulary
 - **Circular (CSSF)**: a CSSF publication setting requirements or supervisory expectations for supervised entities.
