@@ -24,6 +24,10 @@ Store links here rather than copies of copyrighted documents (ISO standards are 
 - SSM supervisory priorities 2027-29 — `texts/ecb/ssm-supervisory-priorities-2027-29/` — https://www.bankingsupervision.europa.eu/ecb/pub/pdf/ssm.supervisory_priorities202611.en.pdf
 - ECB Guide on outsourcing cloud services to CSPs (2025) — `texts/ecb/ecb-guide-cloud-outsourcing-2025/` — https://www.bankingsupervision.europa.eu/ecb/pub/pdf/ssm.supervisory_guides202507.en.pdf
 - 2024 Outsourcing Register horizontal analysis (not stored) — https://www.bankingsupervision.europa.eu/ecb/pub/pdf/ssm.outsourcing_horizontal_analysis_202502~c54626829c.en.pdf
+- Press release 18.11.2025, 2025 SREP results and priorities 2026-28 (not stored) — https://www.bankingsupervision.europa.eu/press/pr/date/2025/html/ssm.pr251118~fb9a8367f3.en.html
+- Press release 19.11.2026, 2026 SREP results and priorities 2027-29 (not stored) — https://www.bankingsupervision.europa.eu/press/pr/date/2026/html/ssm.pr261119~4cb883c88e.en.html
+- Press release 16.7.2025, cloud guide (not stored) — https://www.bankingsupervision.europa.eu/press/pr/date/2025/html/ssm.pr250716~c0401b1b6b.en.html
+- Press release 26.7.2024, cyber resilience stress test results (not stored) — https://www.bankingsupervision.europa.eu/press/pr/date/2024/html/ssm.pr240726~06d5776a02.en.html
 - Supervision Newsletter, Outsourcing trends, 19.2.2025 (not stored) — https://www.bankingsupervision.europa.eu/press/supervisory-newsletters/newsletter/2025/html/ssm.nl250219_2.en.html
 
 ## EU — NIS2

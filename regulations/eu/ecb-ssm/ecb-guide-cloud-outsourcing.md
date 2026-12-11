@@ -42,7 +42,7 @@ Institutions directly supervised by ECB Banking Supervision (significant institu
 - An exit plan drafted and approved by the same team, never walked through with the staff who would execute it.
 
 ## Open points
-- Final publication date (16.7.2025) and consultation details (696 comments from 26 respondents) are not in the PDF: 🟡.
+- Publication date and consultation details come from the ECB press release, not the guide: published **16.7.2025**; the ECB considered all **696 comments from 26 respondents** 🟡 (read, not stored).
 
 ## Related
 - [SSM supervisory priorities: ICT and cyber](ssm-supervisory-priorities-ict.md)

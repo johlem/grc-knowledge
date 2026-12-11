@@ -68,7 +68,7 @@ The ECB has collected significant institutions' outsourcing registers each year 
 - About **half the budget** goes to the top **30** external providers; about 90% to the top 400 ✅
 - Non-EU provision is growing: **26.6%** of critical external ICT services come from outside the EU/EEA (21.8% the year before); UK, US, India, Switzerland, Serbia lead ✅
 - Most sub-outsourcing goes to external providers; over half of intragroup contracts are sub-outsourced externally ✅
-- The euro spend figures in the research (ICT about €83.9m, cloud about €50.2m → €57m per institution) are not in the analysis text: 🟡 (Supervision Newsletter of 19.2.2025, not stored)
+- Euro averages are **not** in the analysis PDF (it gives shares and counts only). They come from the **Supervision Newsletter of 19.2.2025**, on the same data: average ICT outsourcing spend per SI about **€83.9m** (about €82.2m the year before, +2.1%); average cloud spend about **€57m** (€50.2m, +13.5%); nearly all banks have cloud contracts for critical functions 🟡 (read, not stored)
 
 The legal register behind this is the DORA register of information (Art. 28(3), ITS 2024/2956). See [DORA register of information](../dora/dora-register-of-information.md).
 
@@ -86,9 +86,9 @@ This section is an interpretation of the priorities, not a quote:
 - Change management treated as an IT process issue rather than a resilience risk.
 
 ## Open points
-- Publication dates (18.11.2025 and 19.11.2026) are not printed in the PDFs: 🟡.
+- Publication dates come from the ECB press releases, not the PDFs: priorities 2026-28 published with the 2025 SREP results on **18.11.2025**, priorities 2027-29 with the 2026 SREP results on **19.11.2026** 🟡 (read, not stored).
 - The Dear CEO letter and the ESRB warning are not stored. Add them if published with reuse terms.
-- 2024 cyber resilience stress test (109 banks, 28 with enhanced sample, results 26.7.2024): 🟡, from ECB press releases not stored. Note: the 2026 thematic exercise was a **geopolitical reverse stress test** (solvency and liquidity), not a cyber test.
+- 2024 cyber resilience stress test, per the ECB press release of **26.7.2024**: launched January 2024; **109** directly supervised banks; **28** in an enhanced sample with an actual IT recovery test and on-site visits; scenario where all preventive measures failed and a cyberattack severely damaged core-system databases; focus on response and recovery 🟡 (read, not stored). Note: the 2026 thematic exercise was a **geopolitical reverse stress test** (solvency and liquidity), not a cyber test.
 - Elderson interview of 10.12.2026 (almost half of banks with insufficient DORA progress): 🟠, not stored.
 
 ## Related
