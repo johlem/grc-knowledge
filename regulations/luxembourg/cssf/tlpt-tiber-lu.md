@@ -101,6 +101,12 @@ The **TIBER Cyber Team (TCT)** oversees; it does **not** run the test. The entit
 - **Exception (Art. 7(2))**: a provider missing some requirements only in exceptional circumstances with documented risk mitigation — the authority can still block contracting.
 - No CSSF/BCL approved-vendor list; the TCT doesn't recommend suppliers.
 
+**Certifications — no closed list**
+- **RTS Art. 7(1)(a)** (checked): CVs and copies of certifications *appropriate under recognised market standards* — no scheme named.
+- **DORA Art. 27(1)** (checked), written for testers: highest suitability and reputability; expertise in TI, pentest and red teaming; **certified by an accreditation body in a Member State or adherence to formal codes of conduct or ethical frameworks**; independent assurance or audit report on risk management of the TLPT (incl. confidentiality and redress); professional indemnity insurance.
+- **TIBER-EU service provider procurement guidance 2025** (not stored): recognised TI and OSINT qualifications, possibly generic security or red-team certifications; **deliberately no list of recommended certifications**; review the certification itself, not the badge name. Expects adherence to a professional **code of conduct** — examples: *Code of Conduct for Ethical Security Testers*, *OSIRA Code of Conduct*. Due-diligence questions: EU accreditation or industry body, formal code of conduct, international security/risk certifications.
+- Certificates are never enough alone: named individuals, references, experience split, insurance and independence are checked too; copies go to the test managers with the compliance evidence **before** contracting.
+
 ### Test manager role and attestation (TIBER-EU 2025, not stored)
 - Sector, cyber and project-management experience; must be able to challenge testers; approvals count as **authority decisions**.
 - TIBER-EU strongly encourages test-manager roles to be held by people **not** doing day-to-day supervision of that entity.
