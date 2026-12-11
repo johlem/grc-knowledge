@@ -2,10 +2,10 @@
 title: DORA register of information — content, critical-function classification, common mistakes
 domain: regulation
 jurisdiction: EU, Luxembourg
-source: DORA Art. 3(22), 28(3); Implementing Regulation (EU) 2024/2956 — https://eur-lex.europa.eu/eli/reg_impl/2024/2956/oj/eng ; CSSF RoI submission news (Feb 2026) and guide
-version: ITS 2024/2956 of 29 November 2024; CSSF 2026 cycle; read 2026-12-11
+source: DORA Art. 3(22), 28(3); Implementing Regulation (EU) 2024/2956 — texts/eu/dora-its-register-of-information-2024-2956/ ; CSSF RoI submission news (Feb 2026) and guide
+version: ITS 2024/2956 of 29 November 2024 (OJ 2.12.2024), checked word-for-word 2026-12-11; CSSF 2026 cycle
 last_reviewed: 2026-12-11
-verification: unverified   # verified | partial | unverified — see VERIFICATION.md
+verification: partial   # verified | partial | unverified — see VERIFICATION.md
 tags: [dora, register-of-information, roi, its-2024-2956, critical-or-important-function, cssf, edesk]
 ---
 
@@ -18,7 +18,7 @@ The full inventory of **all** ICT contractual arrangements (DORA Art. 28(3)), ke
 Every DORA financial entity. In Luxembourg the **CSSF** collects the register and forwards it to the ESAs.
 
 ## Required content (ITS 2024/2956, Art. 5)
-Column codes and closed lists are in Annex I of the ITS and the EBA data model — don't invent values.
+Column codes and closed lists are in Annex I of the ITS (checked); the EBA data model gives the technical format — don't invent values.
 
 | Template | Holds |
 |---|---|
@@ -38,14 +38,28 @@ Column codes and closed lists are in Annex I of the ITS and the EBA data model �
 | B_07.01 | Assessment of ICT services supporting a critical or important function (or a material part) |
 | B_99.01 | Entity's own terms and the closed lists used |
 
-**Scope rules:** all ICT services from direct providers, **including intra-group**; **subcontractors** where they effectively underpin a service supporting a critical or important function.
+**Scope rules (Art. 3(2), Annex I B_05.02):**
+- all ICT services provided by **direct** ICT third-party providers, **including intra-group** providers;
+- **subcontractors** that effectively underpin ICT services supporting a critical or important function (or material part) — i.e. whose disruption would impair security or continuity;
+- where an **intra-group** provider uses subcontractors: at least the **first extra-group subcontractor**, even if the function is not critical (B_05.02(d));
+- supply chain **rank**: direct provider = 1, subcontractors > 1 (Art. 2).
 
-**Format rules:** 20-character **LEI** (ISO 17442); country ISO 3166-1 alpha-2; dates `yyyy-mm-dd`; closed lists for entity type, country, ICT service type; amounts **in units**; keys filled; strings containing commas quoted.
+**Data quality (Art. 3(3)–(4)):** accuracy, completeness, consistency, integrity, uniformity, validity; review regularly and correct errors promptly.
+
+**Format rules (Annex I):**
+- **Financial entities**: 20-character **LEI** (ISO 17442).
+- **ICT providers** that are legal persons: valid **LEI or EUID** (both where available); providers **established outside the EU: LEI only**; individuals acting in a business capacity may use other codes (Art. 3(5), B_05.01.0020).
+- Country ISO 3166-1 alpha-2; currency ISO 4217; dates ISO 8601 `yyyy-mm-dd`; open end date `9999-12-31`.
+- Amounts **in units**.
+- **ICT service type**: closed list **S01–S19** (Annex III) — e.g. S04 ICT security management, S14 ICT operations incl. MSPs, S17–S19 cloud IaaS / PaaS / SaaS.
+- One value per data element; extra rows for extra values (Art. 4(2)).
+- Technical CSV conventions (e.g. quoting strings that contain commas) come from the ESA reporting package, not the ITS.
 
 ## How a function is classified
 - **Art. 3(22):** a function whose disruption would materially impair the entity's financial performance, the soundness or continuity of its services, or continuing compliance with its authorisation or financial-services law.
 - **No official list** (Commission / EIOPA Q&A): the entity decides case by case, considering e.g. whether the function is essential to a key service or legal obligation, impact on financial stability or the real economy, and substitutability.
-- The classification feeds the register: **B_06.01** names the function, **B_02.02** links contract → service → function, **B_07.01** is filled **only** for services supporting a critical or important function (substitutability, exit, audit, impact, alternatives). A non-critical contract is still in B_02 — just not in B_07.01.
+- The classification feeds the register: **B_06.01** names the function (identifier `F1`, `F2`… per LEI + licensed activity + function), records the **criticality assessment** (Yes / No / Assessment not performed), its date, the **RTO and RPO in hours** (`1` if under 1 h, `0` if undefined) and the impact of discontinuation. **B_02.02** links contract → service → function. **B_07.01** is filled **only** for services supporting a critical or important function: substitutability, reason if not substitutable, date of last audit (`9999-12-31` if none), **exit plan Yes/No**, reintegration possibility, impact of discontinuation, alternative providers identified. A non-critical contract is still in B_02 — just not in B_07.01.
+- For services supporting critical functions, B_02.02 also requires notice periods, governing law, country of provision, data storage and **data locations**, data sensitivity and **level of reliance**.
 
 ## Practice (Luxembourg bank)
 - Usual critical candidates: payments, licence-relevant customer onboarding, regulatory reporting, the core ledger. Usually not: email, marketing site hosting, tools that can be dropped without impairing authorisation. The test is **impact of disruption**, not contract value or vendor size.
@@ -58,7 +72,8 @@ Column codes and closed lists are in Annex I of the ITS and the EBA data model �
 - Stopping at the direct vendor instead of including underpinning subcontractors (B_05).
 - Reusing the EBA outsourcing label or an ISO asset rating as the DORA flag — re-decide against Art. 3(22).
 - Flagging a whole vendor critical instead of the function and supporting service.
-- Missing LEIs or trade names instead of legal names.
+- Missing identifiers, or trade names instead of legal names. (Providers: LEI or EUID; non-EU providers: LEI only.)
+- Leaving RTO/RPO at `0` (undefined) for a critical function — it shows the BIA is missing.
 - Free text in closed fields; amounts in thousands.
 - Wrong zip naming.
 - Relying on the 2024 dry-run tolerance for partial registers.
@@ -68,13 +83,16 @@ Column codes and closed lists are in Annex I of the ITS and the EBA data model �
 Art. 30 contract clauses, exit plans, or the yearly cost-and-loss report. The register is what the CSSF and ESAs use to see concentration and designate CTPPs.
 
 ## Open points
-- ITS 2024/2956 not yet in `texts/eu/`; template details here come from the research note — check Annex I before filling.
-- Some sources behind this note are secondary (SpringLex, Advisera): verify against the ITS and CSSF guide.
+- CSSF filing details (window, eDesk role, zip naming) come from CSSF pages not stored in the repo.
+- "No official list of critical functions" relies on an EIOPA/Commission Q&A not stored in the repo.
 
 ## Vocabulary
 - **RoI**: register of information.
 - **ITS**: implementing technical standard.
 - **LEI**: Legal Entity Identifier, 20-character global company code (ISO 17442).
+- **EUID**: European Unique Identifier of companies in EU business registers (Directive (EU) 2017/1132).
+- **Rank**: position of a provider in the ICT service supply chain (1 = direct).
+- **RTO / RPO**: recovery time / point objective, reported in hours in B_06.01.
 - **Intra-group provider**: a group company providing ICT services to the entity.
 - **Subcontractor**: a provider's own supplier in the supply chain.
 - **Substitutability**: how easily a service or provider can be replaced.

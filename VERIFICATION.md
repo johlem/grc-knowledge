@@ -46,8 +46,16 @@ This file replaces `OPEN-QUESTIONS.md`.
 | DORA-10 | Register of information covers all ICT contractual arrangements at entity, sub-consolidated and consolidated level | ✅ | Art. 28(3) | 2026-12-11 | Claude | register, crosswalk |
 | DORA-11 | Continuity plans tested at least yearly and after substantive change; cyber-attack and switchover scenarios (non-micro) | ✅ | Art. 11 | 2026-12-11 | Claude | pra-pca |
 | DORA-12 | Backup frequency based on criticality/confidentiality; restore on physically and logically segregated systems; integrity checks and reconciliations | ✅ | Art. 12 | 2026-12-11 | Claude | pra-pca |
-| DORA-13 | Register filed in the 15 templates of ITS 2024/2956 (B_01.01 … B_99.01) | 🟠 | Research note; ITS not yet in `texts/` | — | — | register, checklists |
-| DORA-14 | Major-incident classification thresholds are in Del. Reg. 2024/1772 | 🟡 | Research note; RTS not yet in `texts/` | — | — | incident-reporting |
+| DORA-13 | Register filed in the 15 templates of ITS 2024/2956 (B_01.01 … B_99.01) | ✅ | ITS 2024/2956 Art. 5, Annex I — `texts/eu/dora-its-register-of-information-2024-2956/` | 2026-12-11 | Claude | register, checklists |
+| DORA-14 | Major = critical services affected (Art. 6) AND malicious unauthorised access (9(5)(b)) or ≥ 2 other thresholds | ✅ | RTS 2024/1772 Art. 6, 8 — `texts/eu/dora-rts-incident-classification-2024-1772/` | 2026-12-11 | Claude | major-incident-classification, incident-reporting |
+| DORA-17 | Thresholds: > 10 % or > 100 000 clients; > 30 % counterparts; > 10 % transactions (number or value); > 24 h duration or > 2 h downtime (critical ICT); 2+ Member States; > €100 000 | ✅ | RTS 2024/1772 Art. 9 | 2026-12-11 | Claude | major-incident-classification, incident-reporting |
+| DORA-18 | Recurring incidents: ≥ 2 in 6 months, same root cause, collectively major; monthly check; not micro/Art. 16(1) | ✅ | RTS 2024/1772 Art. 8(2) | 2026-12-11 | Claude | major-incident-classification |
+| DORA-19 | Economic impact counted without financial recoveries; day-to-day costs, improvements, insurance premiums excluded | ✅ | RTS 2024/1772 Art. 7 | 2026-12-11 | Claude | major-incident-classification |
+| DORA-20 | ICT providers identified by LEI or EUID; non-EU legal persons LEI only | ✅ ❌ | ITS 2024/2956 Art. 3(5), B_05.01.0020 | 2026-12-11 | Claude | register |
+| DORA-21 | Register covers all direct (incl. intra-group) providers; subcontractors underpinning critical functions; first extra-group subcontractor of intra-group providers | ✅ | ITS 2024/2956 Art. 3(2), B_05.02 | 2026-12-11 | Claude | register |
+| DORA-22 | B_06.01 requires RTO and RPO per function in hours; B_07.01 only for services supporting critical functions | ✅ | ITS 2024/2956 Annex I B_06.01, B_07.01 | 2026-12-11 | Claude | register, pra-pca |
+| DORA-23 | Amounts in units; ISO 8601 dates; ISO 3166 countries; ICT service types S01–S19 | ✅ | ITS 2024/2956 Annex I, Annex III | 2026-12-11 | Claude | register |
+| DORA-24 | CSV convention: quote strings containing commas | 🟡 | ESA reporting package (not in the ITS, not stored) | — | — | register |
 | DORA-15 | Del. Reg. 2024/1774 business-continuity components (activation, BIA-based plans, alternative recovery path) | 🟡 | Text in `texts/` but not checked paragraph by paragraph | — | — | pra-pca |
 | DORA-16 | Corrigenda to the 27.12.2022 OJ text | 🟠 | Not checked | — | — | dora-overview |
 
@@ -130,7 +138,6 @@ This file replaces `OPEN-QUESTIONS.md`.
 
 | Priority | Action | Unlocks |
 |---|---|---|
-| 1 | Add ITS 2024/2956 and RTS 2024/1772 to `texts/eu/` | DORA-13, DORA-14 |
 | 2 | Check NIS2 Art. 4 and Art. 21(2) word-for-word | NIS2-04, NIS2-05 |
 | 3 | Check 2024/1774 business-continuity articles | DORA-15 |
 | 4 | Read Mémorial A 225 for the NIS2 Art. 4 equivalence article | LU-03 |
@@ -149,4 +156,6 @@ This file replaces `OPEN-QUESTIONS.md`.
 |---|---|---|---|---|
 | 2026-12-11 | DORA-06 | Weekend/bank-holiday "noon next working day" rule applies to a bank's DORA reports | Art. 5(5) of 2025/301 excludes credit institutions for the initial notification and intermediate report; only the final report benefits | Research note (incident cheat sheet and crosswalk) |
 | 2026-12-11 | AI-08 | Art. 73 sits in "Chapter III, Section 5" | Art. 73 is in Chapter IX, Section 2; applies from 2 Aug 2026 | Research note (incident cheat sheet) |
+| 2026-12-11 | DORA-20 | Missing LEI is a register error for all providers ("a 20-character LEI") | Providers that are legal persons may use LEI **or EUID**; only non-EU legal persons must use an LEI (ITS Art. 3(5)) | Research note (register) |
+| 2026-12-11 | DORA-24 | Comma-quoting rule presented as an ITS requirement | Not in ITS 2024/2956; it is an ESA reporting-package convention | Research note (register) |
 | 2026-12-11 | AI-07 | 10-day death clock "not found, uncertain" | Art. 73(4): 10 days if a person died | Research extract was incomplete |

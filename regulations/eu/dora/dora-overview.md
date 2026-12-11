@@ -26,7 +26,7 @@ Five pillars (Art. 1):
 | Pillar | Articles | Essentials |
 |---|---|---|
 | ICT risk management | 5–16 | Management body accountable (Art. 5); ICT risk framework (Art. 6); protection, detection, response and recovery, backup, learning (Art. 7–14); simplified regime (Art. 16). Detailed by **Delegated Regulation (EU) 2024/1774** (RTS under Art. 15 and 16(3), drafted jointly by the ESAs). |
-| Incident reporting | 17–23 | Classification of major incidents (Art. 18); reporting (Art. 19): **initial notification → intermediate report(s) → final report** once root cause and actual impact are known. **Deadlines are in the Art. 20 RTS — Delegated Regulation (EU) 2025/301, Art. 5 — not in Art. 19:** initial ≤ 4 h from classification as major and ≤ 24 h from awareness; intermediate ≤ 72 h from the initial notification; final ≤ one month after the (latest) intermediate report. The weekend/bank-holiday "noon next working day" relief (Art. 5(4)) does **not** apply to credit institutions' initial and intermediate reports (Art. 5(5)). Art. 23 pulls payment-related operational/security incidents of banks, payment institutions, AISPs and e-money institutions into this chapter. Voluntary notification of significant cyber threats. |
+| Incident reporting | 17–23 | Classification of major incidents (Art. 18; criteria and thresholds in RTS 2024/1772 — see `dora-major-incident-classification.md`); reporting (Art. 19): **initial notification → intermediate report(s) → final report** once root cause and actual impact are known. **Deadlines are in the Art. 20 RTS — Delegated Regulation (EU) 2025/301, Art. 5 — not in Art. 19:** initial ≤ 4 h from classification as major and ≤ 24 h from awareness; intermediate ≤ 72 h from the initial notification; final ≤ one month after the (latest) intermediate report. The weekend/bank-holiday "noon next working day" relief (Art. 5(4)) does **not** apply to credit institutions' initial and intermediate reports (Art. 5(5)). Art. 23 pulls payment-related operational/security incidents of banks, payment institutions, AISPs and e-money institutions into this chapter. Voluntary notification of significant cyber threats. |
 | Resilience testing | 24–27 | Testing programme for all except microenterprises. **TLPT at least every 3 years** only for entities identified by the authority (excluding Art. 16(1) entities and microenterprises); scope validated by the authority (Art. 26). Significant credit institutions (Art. 6(4) of Reg. 1024/2013) may use **only external testers**. |
 | ICT third-party risk | 28–30 | Entity remains **fully responsible** (Art. 28); **register of information** of **all** ICT contractual arrangements, at entity and consolidated level, flagging critical or important functions; at least yearly report to the authority (Art. 28(3)); minimum contract clauses — audit, access, exit, subcontracting (Art. 30). |
 | Oversight of CTPPs | 31–44 | Critical ICT third-party providers overseen by the ESAs as Lead Overseers. |
@@ -64,6 +64,7 @@ Five pillars (Art. 1):
 - `mappings/incident-reporting-dora-nis2-gdpr-ai-act.md`
 - `mappings/dora-iso-27001-crosswalk.md`
 - `regulations/eu/dora/dora-register-of-information.md`
+- `regulations/eu/dora/dora-major-incident-classification.md`
 
 ## Vocabulary
 - **Financial entity**: an entity listed in DORA Art. 2(1).

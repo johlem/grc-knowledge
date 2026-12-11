@@ -11,7 +11,8 @@ Store links here rather than copies of copyrighted documents (ISO standards are 
 | RTS on ICT risk management framework | EBA | https://www.eba.europa.eu/activities/single-rulebook/regulatory-activities/operational-resilience/regulatory-technical-standards-ict-risk-management-framework-and-simplified-ict-risk-management | — |
 | DORA level 2 acts | EIOPA | https://www.eiopa.europa.eu/digital-operational-resilience-act-dora_en | — |
 | DORA oversight | EIOPA | https://www.eiopa.europa.eu/digital-operational-resilience-act-dora/dora-oversight_en | — |
-| Implementing Regulation (EU) 2024/2956 (register of information ITS) | EUR-Lex | https://eur-lex.europa.eu/eli/reg_impl/2024/2956/oj/eng | 29.11.2024 |
+| Implementing Regulation (EU) 2024/2956 (register of information ITS) | EUR-Lex | https://eur-lex.europa.eu/eli/reg_impl/2024/2956/oj/eng | OJ 2.12.2024; in `texts/eu/` |
+| Delegated Regulation (EU) 2024/1772 (incident classification RTS) | EUR-Lex | https://eur-lex.europa.eu/eli/reg_del/2024/1772/oj/eng | OJ 25.6.2024; in `texts/eu/` |
 | Delegated Regulation (EU) 2025/301 (incident report content and time limits) | EUR-Lex | https://eur-lex.europa.eu/eli/reg_del/2025/301/oj/eng | in `texts/eu/` |
 | DORA Q&A on critical or important functions (DORA001-2622) | EIOPA | https://www.eiopa.europa.eu/qa-regulation/questions-and-answers-database/dora001-2622_en | — |
 | DORA RoI dry-run workshop presentation | EBA | https://www.eba.europa.eu/sites/default/files/2024-06/ad13f433-ebe4-46db-9258-d7a144578592/Presentation%20-%20DORA%20RoI%20reporting%20Dry%20Run%20exercise%20workshop%20on%20the%20tools.pdf | June 2024 |

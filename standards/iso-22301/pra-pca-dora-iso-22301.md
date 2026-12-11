@@ -52,6 +52,7 @@ DORA financial entities, for the ICT supporting **critical or important function
 | Review | Evaluation and improvement | Art. 11 review; Art. 13 learning | Minutes showing the plan changed |
 
 ## Practice (Luxembourg bank)
+- **The register asks for them**: ITS 2024/2956 template B_06.01 requires the **RTO and RPO of each function in hours** (`0` = not defined). Use the same figures as the BIA — the CSSF can compare.
 - **RTO/RPO are yours to justify**: DORA requires objectives and timeframes but gives no universal figure. The value is where disruption would materially impair performance, soundness, continuity or authorisation. A 4 h RTO copied from another bank is not an analysis.
 - **PCA and PRA point at each other**: each critical function has one row in both. Online banking critical with its ledger at a cloud provider → the PRA states backup frequency for that ledger, where the copy sits, how restore is proved on a non-source system, and what happens if the provider can't meet the RTO (the RTS "alternative").
 - **One exercise, filed twice**: ISO exercise record and Art. 11 test record. Never two conflicting RTOs.

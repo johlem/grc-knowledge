@@ -13,6 +13,8 @@ TEXTS=(
   "dora|32022R2554"
   "dora-rts-ict-risk-2024-1774|32024R1774"
   "dora-rts-incident-reporting-2025-301|32025R0301"
+  "dora-rts-incident-classification-2024-1772|32024R1772"
+  "dora-its-register-of-information-2024-2956|32024R2956"
   "nis2|32022L2555"
   "nis2-implementing-regulation-2024-2690|32024R2690"
   "gdpr|32016R0679"
