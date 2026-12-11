@@ -60,6 +60,8 @@ Not high-risk only if **no significant risk of harm** to health, safety or funda
 | (c) Detects patterns/deviations in prior human decisions, not replacing/influencing them without proper human review | |
 | (d) Preparatory task for an Annex III assessment | |
 
+**Examples (AI Act Service Desk, Annex III point 5):** filter applies to a chatbot giving factual answers, report summarisation, translation, speech-to-text summaries — when a human reviews the output. It does **not** apply to a chatbot giving personalised legal answers that drive the decision, or to fraud-flagging that decides further scrutiny.
+
 **Override:** a system that performs **profiling of natural persons** is always high-risk (Art. 6(3), last subparagraph). Profiling = automated processing **of personal data** to **evaluate personal aspects** (all three needed — draft guidelines para. 110–112). A credit score is profiling; a local chatbot that doesn't evaluate people isn't.
 If you claim the exception: **document the assessment before** placing on the market / putting into service, **register under Art. 49(2)** and keep it for the authority (Art. 6(4)). A README sentence is not that assessment.
 

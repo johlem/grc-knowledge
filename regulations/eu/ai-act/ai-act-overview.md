@@ -63,8 +63,15 @@ The general date is still stated as 2 August 2026, but the original high-risk ti
 - Fraud exception only if fraud detection is the **main** intended use, preceding all other purposes (pattern recognition and anomaly detection rather than ability or willingness to repay) (para. 307). Then out of 5(b) even if its output feeds a credit assessment (para. 308). Example: detecting forged ID, income or bank statements.
 - **AML/CFT is not covered** by the fraud exception (para. 309): out of scope only if its intended use does not include creditworthiness; if **functionally linked and simultaneously intended** for creditworthiness or credit scoring → **high-risk under 5(b)**.
 
-**Annex III 5(c) — life and health insurance (para. 321)**
+**Annex III 5(c) — life and health insurance (para. 321; Service Desk examples)**
 - **No fraud exception**: a risk-assessment or pricing system stays high-risk even with a fraud feature; only a **distinct system** for fraud falls outside.
+- **In scope**: life-insurance underwriting from applicant data (age, health, family history, lifestyle, occupation) and mortality tables; predicting a risk group's expected medical cost to set its premium.
+- **Out of scope**: **claims management** (validity of a claim, amount to pay, validating claimant data); **product design** that does not assess an individual's risk profile.
+
+**Art. 6(3) in practice — assistant-type tools (Service Desk examples, Annex III point 5)**
+- **Filter applies** (narrow procedural / preparatory, Art. 6(3)(a), (d)), as long as a human reviews the output and the tool doesn't evaluate the person: a chatbot answering **factual** questions (e.g. the applicant's age); **summarising** reports; **translating** applications; speech-to-text **summaries** checked by the case handler who was present.
+- **Stays high-risk**: a chatbot giving **personalised legal answers** that materially influence the eligibility decision; a tool **flagging** applications as possibly fraudulent when the flag decides further scrutiny, delay or refusal; prioritisation tools.
+- Lesson for internal LLM tools: **factual retrieval and summarising with human review** can fall under the filter (where the Annex III use applies and there's no profiling); **personalised evaluation or recommendations** that drive the decision do not.
 
 **Art. 6(3) filter and profiling (general part, para. 109–112)**
 - Filter for Annex III systems only; not available if the system **profiles** natural persons.

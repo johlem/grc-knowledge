@@ -122,6 +122,8 @@ This file replaces `OPEN-QUESTIONS.md`.
 | AI-16 | Draft guidelines: pricing alone not 5(b) unless integrated with creditworthiness assessment; only essential services count (not securities, margin trading, complex instruments, premium cards, leisure/travel loans) | ✅ (draft) | Annex III chapter para. 300–305 | 2026-12-11 | Claude | ai-act-overview, worksheet, checklists |
 | AI-17 | Draft guidelines: broadly presented multi-purpose / GPAI systems not consistently excluding high-risk uses are deemed high-risk; disclaimer alone insufficient | ✅ (draft) | General principles para. 12 | 2026-12-11 | Claude | ai-act-overview, worksheet |
 | AI-18 | Draft guidelines: profiling = automated processing + personal data + evaluation of personal aspects (cumulative) | ✅ (draft) | General part para. 109–112 | 2026-12-11 | Claude | ai-act-overview, worksheet |
+| AI-19 | 5(c): in scope life underwriting and group premium pricing; out claims management and product design without individual risk assessment | ✅ (draft) | AI Act Service Desk "Essential Services" print (11.12.2026), stored | 2026-12-11 | Claude (found by Johnny) | ai-act-overview |
+| AI-20 | Art. 6(3) examples: factual chatbot, summaries, translation, speech-to-text with human review → filter; personalised legal-answer chatbot and decisive fraud flagging → high-risk | ✅ (draft) | AI Act Service Desk "Essential Services" print (11.12.2026), stored | 2026-12-11 | Claude (found by Johnny) | ai-act-overview, worksheet |
 
 ### Standards and guidance
 
