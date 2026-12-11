@@ -55,6 +55,13 @@ Column codes and closed lists are in Annex I of the ITS (checked); the EBA data 
 - One value per data element; extra rows for extra values (Art. 4(2)).
 - Technical CSV conventions (e.g. quoting strings that contain commas) come from the ESA reporting package, not the ITS.
 
+## Official templates and filing format
+- **Legal templates:** Annex I of Implementing Regulation (EU) 2024/2956 of **29 November 2024** (OJ **2.12.2024**): **15** linked templates: B_01.01–B_01.03, B_02.01–B_02.03, B_03.01–B_03.03, B_04.01, B_05.01–B_05.02, B_06.01, B_07.01, B_99.01 ✅. The ITS keeps them technology-neutral: open tables with fixed columns, unlimited rows, linked by keys ✅.
+- **Filing format:** in practice an **xBRL-CSV package** under the ESA taxonomy, not a free-form spreadsheet. The working material (data model, DPM annotated table layout, validation rules, taxonomy, sample package, filing rules) is on the EBA DORA preparation page 🟡. The illustrative Excel from the EBA and the 2024 dry-run Excel are **not** the filing format 🟡.
+- **Who you file with:** the national competent authority. In Luxembourg, the CSSF. Its guide to submission error messages (11.2.2026, English only) is the reference for rejected files 🟡.
+- **Open conflict:** this note says the 2026 eDesk cycle was for entities **not** supervised by the ECB (LU-08). Later research says significant institutions **also** file through the CSSF, not directly to the ECB (LU-27, 🟠). Check the CSSF page before relying on either.
+- Germany, for comparison: BaFin collects through its own macro-enabled Excel template and converts it 🟡.
+
 ## How a function is classified
 - **Art. 3(22):** a function whose disruption would materially impair the entity's financial performance, the soundness or continuity of its services, or continuing compliance with its authorisation or financial-services law.
 - **No official list** (Commission / EIOPA Q&A): the entity decides case by case, considering e.g. whether the function is essential to a key service or legal obligation, impact on financial stability or the real economy, and substitutability.
@@ -83,10 +90,13 @@ Column codes and closed lists are in Annex I of the ITS (checked); the EBA data 
 Art. 30 contract clauses, exit plans, or the yearly cost-and-loss report. The register is what the CSSF and ESAs use to see concentration and designate CTPPs.
 
 ## Open points
-- CSSF filing details (window, eDesk role, zip naming) come from CSSF pages not stored in the repo.
+- CSSF filing details (window, eDesk role, zip naming, error guide) come from CSSF pages not stored in the repo.
+- Whether significant institutions file through the CSSF eDesk channel (LU-08 vs LU-27).
 - "No official list of critical functions" relies on an EIOPA/Commission Q&A not stored in the repo.
 
 ## Vocabulary
+- **xBRL-CSV**: a reporting format that packs CSV tables with metadata linking each column to a taxonomy, so supervisors can validate them automatically.
+- **DPM (Data Point Model)**: the EBA's dictionary that defines every reportable data point and its validation rules.
 - **RoI**: register of information.
 - **ITS**: implementing technical standard.
 - **LEI**: Legal Entity Identifier, 20-character global company code (ISO 17442).

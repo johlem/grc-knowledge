@@ -75,6 +75,8 @@ This file replaces `OPEN-QUESTIONS.md`.
 | DORA-41 | 4.13 gross costs, positive, thousands of units, no netting; extra glossary items (P&L charges, provisions, pending losses, uncollected revenues, timing losses); 4.14 recoveries whenever received; aggregated report sums all entities | 🟡 | ITS 2025/302 Annex I/II glossary (not stored) | 2026-12-11 | research (Johnny) | dora-intermediate-final |
 | DORA-42 | Field 3.35 (IoCs) limited to entities in scope of NIS2 | 🟡 | ITS 2025/302 (not stored) — check | 2026-12-11 | research (Johnny) | dora-intermediate-final |
 | DORA-43 | CSSF expects named systems in 3.28, non-empty 3.34, specific 4.6 | 🟠 | CSSF instructions (see LU-24), not stored | 2026-12-11 | research (Johnny) | dora-intermediate-final |
+| DORA-44 | ITS 2024/2956 of 29.11.2024 (OJ 2.12.2024): 15 linked templates B_01.01–B_99.01; technology-neutral open tables linked by keys | ✅ | ITS 2024/2956 title, recitals, Annex I | 2026-12-11 | Claude | register |
+| DORA-45 | Filing is an xBRL-CSV package under the ESA taxonomy; EBA publishes data model, DPM layout, validation rules, taxonomy, sample package; illustrative and dry-run Excels are not the filing format | 🟡 | EBA DORA preparation page (not stored) | 2026-12-11 | research (Johnny) | register |
 | DORA-15 | Del. Reg. 2024/1774 business-continuity components (activation, BIA-based plans, alternative recovery path) | 🟡 | Text in `texts/` but not checked paragraph by paragraph | — | — | pra-pca |
 | DORA-16 | Corrigenda to the 27.12.2022 OJ text | 🟠 | Not checked | — | — | dora-overview |
 
@@ -97,6 +99,8 @@ This file replaces `OPEN-QUESTIONS.md`.
 | LU-23 | Circular 24/847 regime for other entities: classify ≤ 24 h from detection, initial ≤ 4 h, intermediate ≤ 3 working days, final ≤ 20 working days; replaced 11/504 | 🟡 | Circular 24/847 (not stored); **status after NIS2 law to re-check** | 2026-12-11 | research (Johnny) | cssf-dora-circulars, incident-reporting |
 | LU-24 | 25/893 form uses ITS 2025/302 fields; eDesk role "IT Incident Notifier", S3 role "IT Expert"; CSSF instructions of 29.09.2026 (ESA operational instructions 16.09.2026): justify reclassification, all incident types, recovery actions | 🟡 | CSSF user guide and communiqué 29.09.2026 (not stored) | 2026-12-11 | research (Johnny) | cssf-dora-circulars |
 | LU-25 | eDesk filing: LuxTrust account + IT Incident Notifier role (assigned by Advanced User); procedure names; sections in order; Submit + pop-up confirmation = filing; attachments sent with their section; significant cyber threats separate | 🟡 | CSSF user guide (not stored) | 2026-12-11 | research (Johnny) | cssf-edesk-incident-filing |
+| LU-26 | CSSF guide to interpreting and resolving RoI submission error messages, 11.2.2026, English only | 🟡 | CSSF website (not stored) | 2026-12-11 | research (Johnny) | register |
+| LU-27 | Significant institutions file the RoI through the CSSF, not directly to the ECB — **conflicts with LU-08** (eDesk cycle for non-ECB-supervised entities) | 🟠 | Research only; check CSSF RoI page | 2026-12-11 | research (Johnny) | register |
 | LU-06 | Circulars 25/882, 25/892, 25/893, 26/915 form the DORA layer; 20/750 and 22/806 realigned | 🟡 | CSSF communiqué 27.08.2026 | — | — | cssf-circulars, dora-overview |
 | LU-07 | Circulars 25/880, 25/881, 25/883 (9 April 2025) split PSP / non-DORA / non-ICT outsourcing | 🟡 | CSSF update 09.04.2025 | — | — | cssf-circulars, eba |
 | LU-08 | 2026 RoI filing window 11 Feb – 31 Mar 2026 via eDesk; zip naming convention | 🟡 | CSSF news and guide | — | — | register |
@@ -129,6 +133,12 @@ This file replaces `OPEN-QUESTIONS.md`.
 | GDPR-02 | CNPD channel: email Word form V2 to databreach@cnpd.lu, no portal, optional GPG; preliminary/complete/complementary notifications; no financial-sector regime | 🟡 | CNPD pages and form (not stored) | 2026-12-11 | research (Johnny) | gdpr-breach-notification-cnpd, incident-reporting |
 | GDPR-03 | Art. 33(2)–(5): processor without undue delay; minimum content; phased information; document all breaches | ✅ | GDPR Art. 33 — `texts/eu/gdpr/` | 2026-12-11 | Claude | gdpr-breach-notification-cnpd |
 | GDPR-04 | Art. 34: high risk → inform data subjects; exceptions (encryption, later measures, disproportionate effort → public communication) | ✅ | GDPR Art. 34 | 2026-12-11 | Claude | gdpr-breach-notification-cnpd, incident-reporting |
+| GDPR-05 | Art. 30 fixes content, not form: controller fields (a)–(g) incl. joint controller; processor fields (a)–(d); written incl. electronic; available on request | ✅ | GDPR Art. 30(1)–(4) | 2026-12-11 | Claude | gdpr-records |
+| GDPR-06 | Exemption below 250 staff unless risk, non-occasional processing, or special-category/criminal data | ✅ | GDPR Art. 30(5) | 2026-12-11 | Claude | gdpr-records |
+| GDPR-07 | Commission may lay down SCCs for Art. 28 contracts (28(7)); authorities may adopt their own (28(8)); Commission did so in Implementing Decision 2021/915 | ✅ 🟡 | GDPR Art. 28(7)–(8) ✅; Decision 2021/915 not stored 🟡 | 2026-12-11 | Claude | gdpr-records |
+| GDPR-08 | Transfer SCCs: Implementing Decision 2021/914 | 🟡 | EUR-Lex (not stored) | 2026-12-11 | Claude | gdpr-records |
+| GDPR-09 | EDPB DPIA template (DOCX) adopted 10.3.2026, published 14.4.2026, after public consultation | 🟠 | Research only | 2026-12-11 | research (Johnny) | gdpr-records |
+| GDPR-10 | Authority Art. 30 templates: DSK controller/processor, CNIL simplified ODS, CNPD example (not a complete bank register) | 🟡 | Authority websites (not stored) | 2026-12-11 | research (Johnny) | gdpr-records |
 
 ### AI Act — Regulation (EU) 2024/1689 (consolidated 27.07.2026)
 
@@ -215,6 +225,7 @@ This file replaces `OPEN-QUESTIONS.md`.
 | Priority | Action | Unlocks |
 |---|---|---|
 | 3 | Check 2024/1774 business-continuity articles | DORA-15 |
+| 4 | Resolve LU-08 vs LU-27: do significant institutions file the RoI through CSSF eDesk? | LU-08, LU-27 |
 | 4 | Store ITS 2025/302 (CELEX 32025R0302) and check fields 3.x, 4.x, glossary, 3.35 scope and 4.12 wording | DORA-40 … DORA-42, LU-24 |
 | 5 | Check Data Act Art. 30(5) export wording; check consolidated PSD2 for later amendments to Art. 95 | data-act, EU-09 |
 | 7 | Re-check PSD3/PSR after the 15 Dec 2026 plenary vote, then on OJ publication: store the texts and verify EU-10, EU-11; add Instant Payments Regulation 2024/886 for EU-12 | EU-07, EU-10 … EU-12 |
@@ -241,3 +252,4 @@ This file replaces `OPEN-QUESTIONS.md`.
 | 2026-12-11 | DORA-24 | Comma-quoting rule presented as an ITS requirement | Not in ITS 2024/2956; it is an ESA reporting-package convention | Research note (register) |
 | 2026-12-11 | AI-07 | 10-day death clock "not found, uncertain" | Art. 73(4): 10 days if a person died | Research extract was incomplete |
 | 2026-12-11 | DORA-39 | Field 4.12 threshold "in Articles 7 and 14 of Delegated Regulation (EU) 2024/1772" | 2024/1772 has 13 articles; costs are defined in Art. 7, the EUR 100 000 threshold is Art. 9(6). If the ITS itself says "Art. 14", recheck once stored | Research note (final report) |
+| 2026-12-11 | GDPR-07 | "There is no official EU template for an Article 28 processor agreement" | GDPR Art. 28(7) lets the Commission lay down standard clauses for Art. 28 contracts; it did so in Implementing Decision (EU) 2021/915 (optional to use) | Research note (templates) |
