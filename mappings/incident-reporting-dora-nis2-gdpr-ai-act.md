@@ -44,7 +44,7 @@ Separately: the DORA **client notice** where clients' financial interests are af
 - **DORA entities and non-DORA PSPs** → Circular 25/893 (this sheet).
 - **Other CSSF-supervised entities** → Circular 24/847 (different clocks: classify ≤ 24 h from detection, initial ≤ 4 h, intermediate ≤ 3 working days, final ≤ 20 working days) — status after the NIS2 law to re-check.
 - **Luxembourg branch of an EU-headquartered entity** → home-country authority.
-- See `regulations/luxembourg/cssf/cssf-dora-circulars.md`.
+- See `regulations/luxembourg/cssf/cssf-dora-circulars.md`; step-by-step filing: `checklists/cssf-edesk-incident-filing.md`.
 
 ## Pitfalls
 - Applying the DORA weekend-to-noon rule to a bank's initial or intermediate report.

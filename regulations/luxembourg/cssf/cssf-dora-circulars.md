@@ -48,6 +48,8 @@ Financial entities supervised by the CSSF and in DORA scope; since Circular 26/9
 
 **Under 24/847 (non-DORA entities):** classify within **24 h of detection** (notify anyway if inconclusive); initial information **≤ 4 h** after classification as major; intermediate **≤ 3 working days**; final **≤ 20 working days** after the intermediate; weekends and bank holidays can push classification and initial notification to the next working day; very serious impact → inform the CSSF as soon as possible, even before the form. Covers successful unauthorised access and major or significant incidents. Replaced Circular 11/504.
 
+Step-by-step eDesk filing: `checklists/cssf-edesk-incident-filing.md`.
+
 **Neither** replaces the GDPR notification to the CNPD (databreach@cnpd.lu, 72 h) — see `regulations/eu/gdpr/gdpr-breach-notification-cnpd.md`.
 
 ## What an auditor / regulator expects
