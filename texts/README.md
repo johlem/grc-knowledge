@@ -7,7 +7,8 @@ Full official texts that may legally be redistributed, kept next to the notes fo
 |---|---|---|
 | EU law from EUR-Lex (DORA, NIS2, GDPR, AI Act, CRA, RTS/ITS…) | **Yes** | Reuse authorised with acknowledgement of the source (Commission Decision 2011/833/EU) |
 | US federal publications (e.g. NIST) | **Yes** | US government works are generally public domain; credit the source |
-| Luxembourg laws (Legilux), CSSF circulars, ILR règlements, ENISA documents | **Check first** | Read each site's reuse terms before committing; otherwise keep only the link in `sources/` |
+| Luxembourg laws (Legilux) | **Yes, with source** | Official acts, stored unchanged with ELI and source — see `lu/LICENSE.md` |
+| CSSF circulars, ILR règlements, ENISA documents | **Check first** | Read each site's reuse terms before committing; otherwise keep only the link in `sources/` |
 | ISO / IEC standards | **No** | Copyrighted and sold by ISO: notes in your own words only |
 
 ## Texts in the repo (EU, English, downloaded 2026-12-11) — 19 texts
@@ -32,6 +33,13 @@ Full official texts that may legally be redistributed, kept next to the notes fo
 | PSD2 — Directive (EU) 2015/2366 | [`eu/psd2/`](eu/psd2/) |
 | PSD2 SCA RTS — Delegated Reg. (EU) 2018/389 | [`eu/psd2-rts-sca-2018-389/`](eu/psd2-rts-sca-2018-389/) |
 | SME definition — Recommendation 2003/361/EC | [`eu/sme-definition-recommendation-2003-361/`](eu/sme-definition-recommendation-2003-361/) |
+
+## Luxembourg texts
+| Text | Folder |
+|---|---|
+| Loi du 5 mai 2026 (NIS2), Mémorial A n° 225 — French | [`lu/loi-5-mai-2026-nis2/`](lu/loi-5-mai-2026-nis2/) |
+
+Licence notice: [`lu/LICENSE.md`](lu/LICENSE.md).
 
 ## How to add more EU texts
 Either download the PDF from EUR-Lex and send it to Claude in the chat, or run the script on your machine, from the repo root:

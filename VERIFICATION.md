@@ -63,11 +63,16 @@ This file replaces `OPEN-QUESTIONS.md`.
 
 | ID | Claim | Status | Evidence | Checked | By | Notes using it |
 |---|---|---|---|---|---|---|
-| LU-01 | NIS2 Law of 5 May 2026 (Mémorial A n° 225) in force 10 May 2026 | 🟡 | Legilux / ILR pages | — | — | nis2-law, nis2-overview |
-| LU-02 | CSSF (not ILR) is the NIS2 competent authority for banking and FMIs (Art. 3 of the law) | 🟡 | Legilux | — | — | nis2-law, landscape, incident-reporting |
-| LU-03 | Art. 1(8) of the Law of 5 May 2026 transposes NIS2 Art. 4: equivalent sectoral act (DORA) → law's provisions incl. Chapter 6 don't apply; equivalence via Art. 12(1)–(2) or Art. 14(1)–(6) | 🟡 | Verbatim text quoted from Mémorial A 225 by research; bill 8364 commission report (15.04.2026); PDF not yet stored | 2026-12-11 | research (Johnny) | nis2-law, landscape, incident-reporting, checklists |
-| LU-10 | Art. 1(5): law does not apply to entities excluded from DORA under DORA Art. 2(4) (scope exclusion, not lex specialis) | 🟡 | Research quoting Mémorial A 225 | 2026-12-11 | research (Johnny) | nis2-law |
-| LU-04 | CSSF NIS2 modalities for banks (registration, Art. 12 notification); national fines | 🟠 | Not found | — | — | nis2-law |
+| LU-01 | NIS2 Law of 5 May 2026 published in Mémorial A n° 225 on 6 May 2026 | ✅ | `texts/lu/loi-5-mai-2026-nis2/` | 2026-12-11 | Claude | nis2-law, nis2-overview |
+| LU-01b | In force 10 May 2026 | 🟡 | No entry-into-force article in the law; general publication rule + ILR page | — | — | nis2-law, nis2-overview |
+| LU-02 | CSSF (not ILR) is the NIS2 competent authority for banking and FMIs (Annex I 3°, 4°), and for 8°/9° activities it supervises | ✅ | Art. 3 — `texts/lu/loi-5-mai-2026-nis2/` | 2026-12-11 | Claude | nis2-law, landscape, incident-reporting |
+| LU-03 | Art. 1(8) of the Law of 5 May 2026 transposes NIS2 Art. 4: equivalent sectoral act (DORA) → law's provisions incl. Chapter 6 don't apply; equivalence via Art. 12(1)–(2) or Art. 14(1)–(6) | ✅ | Art. 1(8) — `texts/lu/loi-5-mai-2026-nis2/`; bill 8364 commission report (15.04.2026) for the DORA link | 2026-12-11 | Claude (found by Johnny) | nis2-law, landscape, incident-reporting, checklists |
+| LU-10 | Art. 1(5): law does not apply to entities excluded from DORA under DORA Art. 2(4) (scope exclusion, not lex specialis) | ✅ | Art. 1(5) | 2026-12-11 | Claude | nis2-law |
+| LU-11 | Fines: Art. 12/14 breaches up to €10m or 2 % (essential), €7m or 1.4 % (important); other breaches ≤ €250 000; penalty ≤ €1 250/day, ≤ €25 000 total | ✅ | Art. 25–26 | 2026-12-11 | Claude | nis2-law |
+| LU-12 | Registration within 2 months of entry into force; changes within 2 weeks | ✅ | Art. 11(4) | 2026-12-11 | Claude | nis2-law |
+| LU-13 | Essential entities notify their Art. 12 measures; modalities by règlement or circular of the competent authority | ✅ ❌ | Art. 12(3) | 2026-12-11 | Claude | nis2-law |
+| LU-14 | HCPN = single point of contact and cyber-crisis authority; CSIRTs = GOVCERT.LU (State, critical entities) and CIRCL (others) | ✅ | Art. 5–7 | 2026-12-11 | Claude | nis2-law |
+| LU-04 | CSSF NIS2 modalities for banks (registration, Art. 12(3) notification) | 🟠 | Not found | — | — | nis2-law |
 | LU-05 | DORA incident reports via CSSF eDesk / S3 API; fallback ictrisksupervision@cssf.lu (Circular 25/893) | 🟡 | CSSF circular (not stored) | — | — | incident-reporting, checklists |
 | LU-06 | Circulars 25/882, 25/892, 25/893, 26/915 form the DORA layer; 20/750 and 22/806 realigned | 🟡 | CSSF communiqué 27.08.2026 | — | — | cssf-circulars, dora-overview |
 | LU-07 | Circulars 25/880, 25/881, 25/883 (9 April 2025) split PSP / non-DORA / non-ICT outsourcing | 🟡 | CSSF update 09.04.2025 | — | — | cssf-circulars, eba |
@@ -81,8 +86,8 @@ This file replaces `OPEN-QUESTIONS.md`.
 | NIS2-01 | Transposition deadline 17 October 2024 | ✅ | Art. 41(1) — `texts/eu/nis2/` | 2026-12-11 | Claude | nis2-overview |
 | NIS2-02 | Early warning ≤ 24 h, incident notification ≤ 72 h from awareness | ✅ | Art. 23(4)(a)–(b) | 2026-12-11 | Claude | nis2-overview, incident-reporting |
 | NIS2-03 | Final report ≤ one month after the incident notification; progress report if ongoing | ✅ | Art. 23(4)(d)–(e) | 2026-12-11 | Claude | nis2-overview, incident-reporting |
-| NIS2-04 | Art. 21(2)(a)–(j) minimum measures list | 🟡 | Research note citing EUR-Lex; not re-read word-for-word | — | — | nis2-overview, checklists |
-| NIS2-05 | Art. 4: sector-specific Union acts with equivalent obligations displace NIS2 provisions | 🟡 | Recitals confirmed; Art. 4 operative text not re-read | — | — | landscape, nis2-overview |
+| NIS2-04 | Art. 21(2)(a)–(j) minimum measures list | ✅ | Art. 21(2) — `texts/eu/nis2/` | 2026-12-11 | Claude | nis2-overview, checklists |
+| NIS2-05 | Art. 4: sector-specific Union acts with equivalent obligations displace NIS2 provisions incl. Chapter VII | ✅ | Art. 4(1)–(2) | 2026-12-11 | Claude | landscape, nis2-overview |
 | NIS2-06 | Medium-sized = < 250 staff and turnover ≤ €50m and/or balance sheet ≤ €43m (small < 50 / €10m; micro < 10 / €2m) | ✅ | Rec. 2003/361/EC Annex Art. 2 — `texts/eu/sme-definition-recommendation-2003-361/` | 2026-12-11 | Claude | nis2-overview |
 
 ### GDPR — Regulation (EU) 2016/679
@@ -143,9 +148,7 @@ This file replaces `OPEN-QUESTIONS.md`.
 
 | Priority | Action | Unlocks |
 |---|---|---|
-| 2 | Check NIS2 Art. 4 and Art. 21(2) word-for-word | NIS2-04, NIS2-05 |
 | 3 | Check 2024/1774 business-continuity articles | DORA-15 |
-| 4 | Store the Mémorial A 225 PDF in `texts/lu/` (check Legilux reuse terms) and check Art. 1(5), 1(8), 3 word-for-word | LU-01, LU-02, LU-03, LU-10 |
 | 5 | Check Data Act Art. 30(5) export wording; check consolidated PSD2 for later amendments to Art. 95 | data-act, EU-09 |
 | 7 | Re-check PSD3/PSR status (monthly while pending) | EU-07 |
 
@@ -160,6 +163,7 @@ This file replaces `OPEN-QUESTIONS.md`.
 |---|---|---|---|---|
 | 2026-12-11 | DORA-06 | Weekend/bank-holiday "noon next working day" rule applies to a bank's DORA reports | Art. 5(5) of 2025/301 excludes credit institutions for the initial notification and intermediate report; only the final report benefits | Research note (incident cheat sheet and crosswalk) |
 | 2026-12-11 | AI-08 | Art. 73 sits in "Chapter III, Section 5" | Art. 73 is in Chapter IX, Section 2; applies from 2 Aug 2026 | Research note (incident cheat sheet) |
+| 2026-12-11 | LU-13 | ILR règlement N26/10 described as covering notification of measures "under Art. 12(1)–(2)" | The notification duty is **Art. 12(3)** (of the measures taken under 12(1)–(2)), for **essential** entities | Research note (first landscape note) |
 | 2026-12-11 | DORA-20 | Missing LEI is a register error for all providers ("a 20-character LEI") | Providers that are legal persons may use LEI **or EUID**; only non-EU legal persons must use an LEI (ITS Art. 3(5)) | Research note (register) |
 | 2026-12-11 | DORA-24 | Comma-quoting rule presented as an ITS requirement | Not in ITS 2024/2956; it is an ESA reporting-package convention | Research note (register) |
 | 2026-12-11 | AI-07 | 10-day death clock "not found, uncertain" | Art. 73(4): 10 days if a person died | Research extract was incomplete |

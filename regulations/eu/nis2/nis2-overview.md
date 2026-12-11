@@ -3,7 +3,7 @@ title: NIS2 — overview, and what it means for a Luxembourg bank
 domain: regulation
 jurisdiction: EU (with Luxembourg transposition)
 source: Directive (EU) 2022/2555, OJ L 333, 27.12.2022, pp. 80–152 — https://eur-lex.europa.eu/eli/dir/2022/2555/oj/eng ; Implementing Regulation (EU) 2024/2690
-version: OJ text of 27 December 2022; read 2026-12-11
+version: OJ text of 27 December 2022; Art. 4, 21(2), 23(4), 41 checked word-for-word 2026-12-11
 last_reviewed: 2026-12-11
 verification: partial   # verified | partial | unverified — see VERIFICATION.md
 tags: [nis2, cybersecurity, incident-reporting, essential-entity, important-entity, lex-specialis]
@@ -19,7 +19,7 @@ EU directive requiring essential and important entities in critical sectors to t
 - **Size does not matter** for some entities: qualified trust service providers, TLD name registries, DNS service providers, providers of public electronic communications networks or services, among others.
 - Entities are **essential** or **important** (Art. 3).
 - EU transposition deadline: **17 October 2024**. Member States had to draw up entity lists and notify the Commission by 17 April 2025, then every two years.
-- **Luxembourg:** Law of 5 May 2026, in force **10 May 2026** (see `regulations/luxembourg/national-law/nis2-law-5-may-2026.md`).
+- **Luxembourg:** Law of 5 May 2026, in force **10 May 2026** (see `regulations/luxembourg/national-law/nis2-law-5-may-2026.md`): Art. 12 = NIS2 Art. 21, Art. 14 = NIS2 Art. 23, Art. 1(8) = NIS2 Art. 4; fines up to €10m / 2 % (essential) and €7m / 1.4 % (important).
 
 ## Key requirements
 - **Art. 20 — governance:** management bodies approve the measures, oversee their implementation and undergo training.

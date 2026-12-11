@@ -15,7 +15,7 @@ Companion repos: `blueteam-knowledge` · `redteam-knowledge`.
 | [`checklists/`](checklists/) | Audit and inspection checklists (evidence to show, questions asked) |
 | [`templates/`](templates/) | Note template and reusable GRC templates (e.g. AI system classification worksheet) |
 | [`sources/`](sources/) | Index of official sources and reference documents |
-| [`texts/`](texts/) | Full official texts that may be redistributed (EU law from EUR-Lex) |
+| [`texts/`](texts/) | Full official texts that may be redistributed (EU law from EUR-Lex, Luxembourg law from Legilux) |
 | [`scripts/`](scripts/) | Helper scripts (e.g. download EU texts) |
 | [`GLOSSARY.md`](GLOSSARY.md) | GRC and legal vocabulary |
 | [`VERIFICATION.md`](VERIFICATION.md) | Claims register: what was checked against official texts, open items, corrections log |
@@ -55,5 +55,6 @@ Personal study notes. Not legal advice. Always check the official, current text.
 | Notes, mappings, checklists, templates (everything not listed below) | [CC BY 4.0](LICENSE) — reuse freely, with credit to Johnny Lemarquis / JOHLEM |
 | [`scripts/`](scripts/) | [MIT](scripts/LICENSE) |
 | [`texts/eu/`](texts/eu/) | © European Union, EUR-Lex reuse terms — see [`texts/eu/LICENSE.md`](texts/eu/LICENSE.md) |
+| [`texts/lu/`](texts/lu/) | Official Luxembourg legislation (Legilux) — see [`texts/lu/LICENSE.md`](texts/lu/LICENSE.md) |
 
 ISO/IEC standards are not included: they are copyrighted and must be bought from ISO.
