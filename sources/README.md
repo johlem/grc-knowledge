@@ -22,6 +22,8 @@ Store links here rather than copies of copyrighted documents (ISO standards are 
 ## Luxembourg — CSSF register of information
 - Register of information: guidance tables on submission to the CSSF (7.4.2025, upd. 24.4.2025; not stored) — https://www.cssf.lu/en/Document/register-of-information-guidance-tables-on-submission-to-the-cssf/ — PDF https://www.cssf.lu/wp-content/uploads/CSSF-RoI-Submission-Summary-Table.pdf
 - Communiqué 11.2.2026, RoI submission window (not stored) — https://www.cssf.lu/en/2026/02/dora-submission-timeframe-for-register-of-information-edesk-portal-open-as-of-11-february-2026/
+- Communiqué 17.2.2026, third-country branches of credit institutions: 30 June 2026 best effort (not stored) — https://www.cssf.lu/en/2026/02/dora-submission-timeframe-for-register-of-information-for-third-country-branches-of-credit-institutions-having-their-head-office-in-a-third-country/
+- Update 17.3.2026, RoI collection deadlines (not stored) — https://www.cssf.lu/en/2026/03/dora-register-of-information-collection/
 - Guide to RoI error messages, 11.2.2026 (not stored) — https://www.cssf.lu/fr/Document/guide-dinterpretation-et-de-resolution-des-messages-derreur-cssf-lies-a-la-soumission-du-registre-dora-uniquement-en-anglais/
 - Hub: ICT and cyber risk for DORA entities — https://www.cssf.lu/en/ict-and-cyber-risk-for-dora-entities/
 

@@ -90,7 +90,7 @@ For a CSSF-supervised Luxembourg parent filing a consolidated register (Table 2)
 
 ## Practice (Luxembourg bank)
 - Usual critical candidates: payments, licence-relevant customer onboarding, regulatory reporting, the core ledger. Usually not: email, marketing site hosting, tools that can be dropped without impairing authorisation. The test is **impact of disruption**, not contract value or vendor size.
-- **2026 CSSF cycle:** entities that file with the CSSF (not those under direct ECB supervision) filed via **eDesk between 11 February and 31 March 2026**, as plain CSV files in a zip using ESA folder and file names. The submitting LEI must be known to the CSSF, and someone must hold the eDesk role "DORA Reporting". **Third-country branches** of DORA entity types supervised by the CSSF must now file too (ESA Q&A 102), within the **same window**. An earlier "best-effort 30 June 2026" date for branches is not in the communiqué and has no source yet 🟠.
+- **2026 CSSF cycle:** entities that file with the CSSF (not those under direct ECB supervision) filed via **eDesk between 11 February and 31 March 2026**, as plain CSV files in a zip using ESA folder and file names. The submitting LEI must be known to the CSSF, and someone must hold the eDesk role "DORA Reporting". **Third-country branches** of DORA entity types supervised by the CSSF must now file too (ESA Q&A DORA102–3097, December 2025), within the same window (communiqué 11.2.2026). **Exception:** third-country branches of **credit institutions** with their head office in a third country got until **30 June 2026, on a best-effort basis**, to test the requirement before the next collection on **31 March 2027** (communiqué 17.2.2026, repeated 17.3.2026) 🟡.
 - Zip naming: `LEI.IND_Country_Version_ReferenceDate_Timestamp.zip` (or `CON` for consolidated) — otherwise rejected.
 
 ## Common mistakes
@@ -111,7 +111,6 @@ Art. 30 contract clauses, exit plans, or the yearly cost-and-loss report. The re
 
 ## Open points
 - CSSF filing details (window, eDesk role, zip naming, error guide) come from CSSF pages not stored in the repo.
-- Source for the "30 June 2026 best effort" date for third-country branches (not in the 11.2.2026 communiqué).
 - "No official list of critical functions" relies on an EIOPA/Commission Q&A not stored in the repo.
 
 ## Vocabulary
