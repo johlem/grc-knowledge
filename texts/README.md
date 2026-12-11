@@ -10,8 +10,22 @@ Full official texts that may legally be redistributed, kept next to the notes fo
 | Luxembourg laws (Legilux), CSSF circulars, ILR règlements, ENISA documents | **Check first** | Read each site's reuse terms before committing; otherwise keep only the link in `sources/` |
 | ISO / IEC standards | **No** | Copyrighted and sold by ISO: notes in your own words only |
 
-## How to add the EU texts
-EUR-Lex can't be reached from Claude's workspace, so run this once on your machine, from the repo root:
+## Texts in the repo (EU, English, downloaded 2026-12-11)
+| Text | Folder |
+|---|---|
+| DORA — Regulation (EU) 2022/2554 | [`eu/dora/`](eu/dora/) |
+| DORA RTS on ICT risk — Delegated Reg. (EU) 2024/1774 | [`eu/dora-rts-ict-risk-2024-1774/`](eu/dora-rts-ict-risk-2024-1774/) |
+| DORA RTS on incident reports — Delegated Reg. (EU) 2025/301 | [`eu/dora-rts-incident-reporting-2025-301/`](eu/dora-rts-incident-reporting-2025-301/) |
+| NIS2 — Directive (EU) 2022/2555 | [`eu/nis2/`](eu/nis2/) |
+| NIS2 Implementing Reg. (EU) 2024/2690 | [`eu/nis2-implementing-regulation-2024-2690/`](eu/nis2-implementing-regulation-2024-2690/) |
+| GDPR — Regulation (EU) 2016/679 | [`eu/gdpr/`](eu/gdpr/) |
+| AI Act — original Regulation (EU) 2024/1689 | [`eu/ai-act-original/`](eu/ai-act-original/) |
+| AI Act — consolidated 27 July 2026 | [`eu/ai-act-consolidated-2026-07-27/`](eu/ai-act-consolidated-2026-07-27/) |
+| Digital Omnibus on AI — Regulation (EU) 2026/1744 | [`eu/ai-act-digital-omnibus-2026-1744/`](eu/ai-act-digital-omnibus-2026-1744/) |
+| Cyber Resilience Act — Regulation (EU) 2024/2847 | [`eu/cyber-resilience-act/`](eu/cyber-resilience-act/) |
+
+## How to add more EU texts
+Either download the PDF from EUR-Lex and send it to Claude in the chat, or run the script on your machine, from the repo root:
 
 ```bash
 ./scripts/fetch-eu-texts.sh
