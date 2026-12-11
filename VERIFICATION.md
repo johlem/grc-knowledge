@@ -9,7 +9,7 @@ This file replaces `OPEN-QUESTIONS.md`.
 
 | Status | Meaning |
 |---|---|
-| ✅ Verified | Checked word-for-word against the official text stored in [`texts/`](texts/). "✅ (bill)" = checked against a bill, not adopted law |
+| ✅ Verified | Checked word-for-word against the official text stored in [`texts/`](texts/). "✅ (bill)" = checked against a bill, not adopted law; "✅ (draft)" = checked against a draft guidance text, not adopted |
 | 🟡 Official, not stored | Taken from an official source (EUR-Lex page, CSSF, ILR, Legilux, ENISA, EBA, ISO, NIST) that is not stored in `texts/`, or not re-read word-for-word |
 | 🟠 Secondary | Based on secondary sources (commentary, vendor guides) or not yet checked |
 | ❌ Corrected | Was wrong in the source research; corrected in the notes — see [Corrections log](#corrections-log) |
@@ -117,8 +117,11 @@ This file replaces `OPEN-QUESTIONS.md`.
 | AI-11 | Implementing Decision (EU) 2026/2274 (12 Oct 2026, OJ 14 Oct 2026) publishes EN 18286:2026 (AI Act QMS, incl. post-market monitoring) | ✅ | `texts/eu/ai-act-harmonised-standards-decision-2026-2274/` | 2026-12-11 | Claude | iso-42001, ai-act-42001 crosswalk |
 | AI-12 | GPAI transition for models placed before 2 Aug 2025 (Art. 111(3)) | 🟠 | Not re-checked in consolidated text | — | — | ai-act-overview |
 | AI-13 | Art. 6(5) guidelines not adopted by 2 Feb 2026; draft published 19 May 2026, feedback until 23 July 2026 | 🟡 | Commission and AI Act Service Desk pages (not stored) | 2026-12-11 | research (Johnny) | ai-act-overview, worksheet |
-| AI-14 | Draft guidelines: 5(b) = creditworthiness or credit score (either); out: applicant file-prep tools, post-grant prudential monitoring, company assessment on business data only | 🟡 | AI Act Service Desk (draft, not stored) | 2026-12-11 | research (Johnny) | ai-act-overview, worksheet |
-| AI-15 | Draft guidelines: fraud exception only if fraud detection is the main intended use; AML/CFT linked to credit scoring stays 5(b); no fraud exception in 5(c) | 🟠 | Draft PDF hosted by table.media (not the official page); re-check against the official draft | 2026-12-11 | research (Johnny) | ai-act-overview, worksheet, checklists |
+| AI-14 | Draft guidelines: 5(b) = creditworthiness or credit score (either); out: applicant file-prep tools, post-grant prudential monitoring, company assessment on business data only, owner guaranteeing a company loan | ✅ (draft) | Annex III chapter para. 299, 73–74 and examples — `texts/eu/ai-act-draft-guidelines-high-risk-classification-2026/` | 2026-12-11 | Claude (found by Johnny) | ai-act-overview, worksheet |
+| AI-15 | Draft guidelines: fraud exception only if fraud detection is the main intended use; AML/CFT linked to credit scoring stays 5(b); no fraud exception in 5(c) (only a distinct system escapes) | ✅ (draft) | Annex III chapter para. 306–309, 321 | 2026-12-11 | Claude (found by Johnny) | ai-act-overview, worksheet, checklists |
+| AI-16 | Draft guidelines: pricing alone not 5(b) unless integrated with creditworthiness assessment; only essential services count (not securities, margin trading, complex instruments, premium cards, leisure/travel loans) | ✅ (draft) | Annex III chapter para. 300–305 | 2026-12-11 | Claude | ai-act-overview, worksheet, checklists |
+| AI-17 | Draft guidelines: broadly presented multi-purpose / GPAI systems not consistently excluding high-risk uses are deemed high-risk; disclaimer alone insufficient | ✅ (draft) | General principles para. 12 | 2026-12-11 | Claude | ai-act-overview, worksheet |
+| AI-18 | Draft guidelines: profiling = automated processing + personal data + evaluation of personal aspects (cumulative) | ✅ (draft) | General part para. 109–112 | 2026-12-11 | Claude | ai-act-overview, worksheet |
 
 ### Standards and guidance
 
@@ -157,7 +160,7 @@ This file replaces `OPEN-QUESTIONS.md`.
 | 5 | Check Data Act Art. 30(5) export wording; check consolidated PSD2 for later amendments to Art. 95 | data-act, EU-09 |
 | 7 | Re-check PSD3/PSR status (monthly while pending) | EU-07 |
 | 8 | Re-check bill 8476 status and amended text (committee report, adoption) | LU-09, LU-15 … LU-17 |
-| 9 | Download the official draft Art. 6 guidelines PDF to `texts/eu/`; re-check when adopted | AI-13 … AI-15 |
+| 9 | Replace the draft Art. 6 guidelines with the adopted version when published and re-check AI-14 … AI-18 | AI-13 … AI-18 |
 
 ## Recheck schedule
 - **Volatile** (re-check monthly): PSD3/PSR status, CSSF circulars, Luxembourg NIS2 modalities, AI Act guidelines and harmonised standards.

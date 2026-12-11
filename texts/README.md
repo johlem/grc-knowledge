@@ -33,6 +33,7 @@ Full official texts that may legally be redistributed, kept next to the notes fo
 | PSD2 — Directive (EU) 2015/2366 | [`eu/psd2/`](eu/psd2/) |
 | PSD2 SCA RTS — Delegated Reg. (EU) 2018/389 | [`eu/psd2-rts-sca-2018-389/`](eu/psd2-rts-sca-2018-389/) |
 | SME definition — Recommendation 2003/361/EC | [`eu/sme-definition-recommendation-2003-361/`](eu/sme-definition-recommendation-2003-361/) |
+| Draft Commission guidelines on high-risk AI classification (Art. 6) — **draft**, May 2026 | [`eu/ai-act-draft-guidelines-high-risk-classification-2026/`](eu/ai-act-draft-guidelines-high-risk-classification-2026/) |
 
 ## Luxembourg texts
 | Text | Folder |

@@ -44,14 +44,31 @@ The general date is still stated as 2 August 2026, but the original high-risk ti
 - **Chapter V (Art. 51–55)** — GPAI models, extra duties for systemic-risk models.
 
 ## Commission guidelines on high-risk classification (draft)
-> ⚠️ **Draft, not adopted.** Art. 6(5) required guidelines by 2 Feb 2026; the Commission published a **draft on 19 May 2026** (feedback until 23 July 2026). Guidance only — the Act prevails. Sources: [digital-strategy.ec.europa.eu](https://digital-strategy.ec.europa.eu/en/library/draft-commission-guidelines-classification-high-risk-ai-systems), [AI Act Service Desk](https://ai-act-service-desk.ec.europa.eu/en/guidelines-classification-high-risk-ai-systems).
+> ⚠️ **Draft, not adopted, not binding.** Art. 6(5) required guidelines by 2 Feb 2026; the Commission published a **draft on 19 May 2026** (feedback until 23 July 2026). Checked against the draft text in `texts/eu/ai-act-draft-guidelines-high-risk-classification-2026/` (paragraph numbers below). Only the CJEU gives an authoritative interpretation.
 
-- **Annex III 5(b) — two distinct uses**, either is enough: evaluating the **creditworthiness** of natural persons, or establishing their **credit score**. In scope: a score from payment behaviour and income used for consumer credit or a mortgage; a credit-agency score shared with a third party deciding on a loan, housing, healthcare or telecoms. The deployer need not be the party that uses the score.
-- **Out of 5(b)**: tools that only help an applicant prepare a credit file without taking part in the formal assessment; post-grant monitoring of credit exposures for internal prudential purposes; assessment of **companies on business data only**, where the system is not intended to evaluate a natural person's personal finances.
-- **Fraud-detection exception — read narrowly**: fraud detection must be the **main** intended use. Then the system is outside 5(b) even if its output later feeds a credit assessment (example: detecting forged or altered ID documents, income or bank statements).
-- **AML/CFT is not the fraud exception**: outside 5(b) only if its intended use does not include creditworthiness assessment; if functionally linked to and intended for creditworthiness or credit scoring → **high-risk under 5(b)**.
-- **5(c)** (life and health insurance) has **no** fraud exception.
-- **Art. 6(3)** is a filter for Annex III systems only; the provider's assessment, documented before placing on the market; **not available if the system profiles natural persons** (a profiling 5(b) system stays high-risk).
+**Intended purpose (general principles, para. 10–14)**
+- Classification follows the provider's **intended purpose** across instructions, marketing, terms of service and technical documentation.
+- A multi-purpose or general-purpose system presented as broadly applicable, **without consistently limiting or excluding high-risk uses**, is deemed to include them → **high-risk**. A disclaimer in the terms of service alone is not enough (para. 12).
+- Deployers can become providers under Art. 25(1) (own name, substantial modification, change of intended purpose) (para. 14).
+
+**Annex III 5(b) — credit (Annex III chapter, para. 297–309 and examples)**
+- Two distinct uses, **either is enough**: evaluating **creditworthiness** or establishing a **credit score** of natural persons (para. 299).
+- **Pricing alone is not 5(b)**, even if it uses credit-score data — unless pricing and creditworthiness assessment are **combined in one integrated process** (para. 300).
+- Only **essential** private services count: bank account, payment services (incl. ancillary overdraft), loans and credit, credit-line or card-limit extension, mortgages, public financial support schemes (para. 302–303). **Not essential**: securities, margin trading, complex instruments, premium credit cards, leisure/travel loans (para. 304). Serving both → high-risk; the provider must show the system is **solely** for non-essential services (para. 305).
+- **Natural persons only**: assessing companies on business data only is out; so is the **owner** assessed as guarantor of a **company** loan (the company is the beneficiary) (general part, para. 73–74).
+- **In scope (examples)**: score from payment behaviour and income for consumer credit or mortgage; credit-agency score shared with a third party (deployer need not be the user of the score).
+- **Out of scope (examples)**: customer classification, segmentation, personalised marketing and pricing simulations distinct from the credit assessment; tools helping applicants prepare a credit file; complaint handling after a decision; **post-grant monitoring of credit exposures for internal prudential purposes**; collateral valuation; margin credit as a non-essential service.
+
+**Fraud and AML/CFT (para. 306–309)**
+- Fraud exception only if fraud detection is the **main** intended use, preceding all other purposes (pattern recognition and anomaly detection rather than ability or willingness to repay) (para. 307). Then out of 5(b) even if its output feeds a credit assessment (para. 308). Example: detecting forged ID, income or bank statements.
+- **AML/CFT is not covered** by the fraud exception (para. 309): out of scope only if its intended use does not include creditworthiness; if **functionally linked and simultaneously intended** for creditworthiness or credit scoring → **high-risk under 5(b)**.
+
+**Annex III 5(c) — life and health insurance (para. 321)**
+- **No fraud exception**: a risk-assessment or pricing system stays high-risk even with a fraud feature; only a **distinct system** for fraud falls outside.
+
+**Art. 6(3) filter and profiling (general part, para. 109–112)**
+- Filter for Annex III systems only; not available if the system **profiles** natural persons.
+- Profiling = **three cumulative elements**: automated processing, of personal data, to **evaluate personal aspects** (prediction, assessment or judgement). Simple classification by age, sex or height is not necessarily profiling.
 
 ## What an auditor / regulator expects
 - A written **role and risk classification** (prohibited / high-risk / transparency-only / GPAI), with any Art. 6(3) derogation reasoned.
