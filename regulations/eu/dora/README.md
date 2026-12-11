@@ -8,3 +8,4 @@ Notes on: ICT risk management, incident reporting, resilience testing (incl. TLP
 - [DORA — overview for a Luxembourg bank](dora-overview.md)
 - [DORA register of information](dora-register-of-information.md)
 - [DORA major-incident classification (RTS 2024/1772)](dora-major-incident-classification.md)
+- [DORA intermediate and final reports (RTS 2025/301, ITS 2025/302)](dora-intermediate-and-final-reports.md)

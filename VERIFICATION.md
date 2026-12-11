@@ -65,6 +65,16 @@ This file replaces `OPEN-QUESTIONS.md`.
 | DORA-31 | Replay and purple teaming within 10 weeks of end of active testing; suspension or limited purple teaming (prior validation) counted in the 12 weeks | ✅ | RTS Art. 11(10), 12(5) | 2026-12-11 | Claude | tlpt-tiber-lu |
 | DORA-32 | Host TLPT authorities: 20 working days to decide on participation | ✅ | RTS (cooperation article) | 2026-12-11 | Claude (found by Johnny) | tlpt-tiber-lu |
 | DORA-33 | Testers: certified by a Member State accreditation body or adherence to formal codes of conduct/ethical frameworks; independent assurance or audit report; indemnity insurance. RTS asks TI providers for certifications "appropriate under recognised market standards" — no scheme named | ✅ | DORA Art. 27(1); RTS Art. 7(1)(a) | 2026-12-11 | Claude (found by Johnny) | tlpt-tiber-lu |
+| DORA-34 | Intermediate report minimum content: 12 items (a)–(l), incl. reference code, occurrence, recovery, classification criteria, type, TTPs, functional areas, infrastructure, clients' financial interest, other authorities, temporary actions, IoCs | ✅ | 2025/301 Art. 3 | 2026-12-11 | Claude | dora-intermediate-final |
+| DORA-35 | Updated intermediate report without undue delay and in any case when regular activities are recovered; final ≤ 1 month after the latest updated intermediate report | ✅ | 2025/301 Art. 5(1)(b)–(c) | 2026-12-11 | Claude | dora-intermediate-final |
+| DORA-36 | Unable to meet a deadline → inform the authority without undue delay, no later than the deadline, with reasons | ✅ | 2025/301 Art. 5(3) | 2026-12-11 | Claude | dora-intermediate-final |
+| DORA-37 | Final report content: root causes, resolution and root-cause dates, resolution, resolution-authority info, direct and indirect costs and recoveries, recurring incidents | ✅ | 2025/301 Art. 4 | 2026-12-11 | Claude | dora-intermediate-final |
+| DORA-38 | Economic impact: costs and losses listed in Art. 7(1) (a)–(h), without recoveries; exclusions Art. 7(2) (maintenance, skills upkeep, post-incident enhancements, insurance premiums); estimates allowed; amounts summed | ✅ | 2024/1772 Art. 7 | 2026-12-11 | Claude | dora-intermediate-final, major-incident-classification |
+| DORA-39 | Economic-impact threshold: costs and losses exceeded or likely to exceed EUR 100 000 | ✅ | 2024/1772 Art. 9(6) | 2026-12-11 | Claude | dora-intermediate-final |
+| DORA-40 | ITS fields: intermediate 3.1–3.35, final 4.1–4.16, general 1.1–1.15 with 1.1 = report type; update earlier fields; estimates flagged; final-only fields optional at intermediate stage | 🟡 | ITS 2025/302 Annex I (not stored) | 2026-12-11 | research (Johnny) | dora-intermediate-final, cssf-edesk-incident-filing |
+| DORA-41 | 4.13 gross costs, positive, thousands of units, no netting; extra glossary items (P&L charges, provisions, pending losses, uncollected revenues, timing losses); 4.14 recoveries whenever received; aggregated report sums all entities | 🟡 | ITS 2025/302 Annex I/II glossary (not stored) | 2026-12-11 | research (Johnny) | dora-intermediate-final |
+| DORA-42 | Field 3.35 (IoCs) limited to entities in scope of NIS2 | 🟡 | ITS 2025/302 (not stored) — check | 2026-12-11 | research (Johnny) | dora-intermediate-final |
+| DORA-43 | CSSF expects named systems in 3.28, non-empty 3.34, specific 4.6 | 🟠 | CSSF instructions (see LU-24), not stored | 2026-12-11 | research (Johnny) | dora-intermediate-final |
 | DORA-15 | Del. Reg. 2024/1774 business-continuity components (activation, BIA-based plans, alternative recovery path) | 🟡 | Text in `texts/` but not checked paragraph by paragraph | — | — | pra-pca |
 | DORA-16 | Corrigenda to the 27.12.2022 OJ text | 🟠 | Not checked | — | — | dora-overview |
 
@@ -187,6 +197,7 @@ This file replaces `OPEN-QUESTIONS.md`.
 | Priority | Action | Unlocks |
 |---|---|---|
 | 3 | Check 2024/1774 business-continuity articles | DORA-15 |
+| 4 | Store ITS 2025/302 (CELEX 32025R0302) and check fields 3.x, 4.x, glossary, 3.35 scope and 4.12 wording | DORA-40 … DORA-42, LU-24 |
 | 5 | Check Data Act Art. 30(5) export wording; check consolidated PSD2 for later amendments to Art. 95 | data-act, EU-09 |
 | 7 | Re-check PSD3/PSR after the 15 Dec 2026 plenary vote, then on OJ publication: store the texts and verify EU-10, EU-11; add Instant Payments Regulation 2024/886 for EU-12 | EU-07, EU-10 … EU-12 |
 | 11 | Check whether Circular CSSF 24/847 was repealed or amended after the NIS2 law (10 May 2026); store 25/893 and 24/847 if reuse terms allow | LU-05, LU-22 … LU-24 |
@@ -211,3 +222,4 @@ This file replaces `OPEN-QUESTIONS.md`.
 | 2026-12-11 | DORA-20 | Missing LEI is a register error for all providers ("a 20-character LEI") | Providers that are legal persons may use LEI **or EUID**; only non-EU legal persons must use an LEI (ITS Art. 3(5)) | Research note (register) |
 | 2026-12-11 | DORA-24 | Comma-quoting rule presented as an ITS requirement | Not in ITS 2024/2956; it is an ESA reporting-package convention | Research note (register) |
 | 2026-12-11 | AI-07 | 10-day death clock "not found, uncertain" | Art. 73(4): 10 days if a person died | Research extract was incomplete |
+| 2026-12-11 | DORA-39 | Field 4.12 threshold "in Articles 7 and 14 of Delegated Regulation (EU) 2024/1772" | 2024/1772 has 13 articles; costs are defined in Art. 7, the EUR 100 000 threshold is Art. 9(6). If the ITS itself says "Art. 14", recheck once stored | Research note (final report) |

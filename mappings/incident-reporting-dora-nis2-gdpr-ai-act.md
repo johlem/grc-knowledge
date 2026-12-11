@@ -57,6 +57,9 @@ Separately: the DORA **client notice** where clients' financial interests are af
 - Luxembourg AI Act authority depends on **bill 8476** (not yet law). Its commentary says an AI incident that is also a cyber incident goes to **both** the AI authority and the NIS2 authority.
 - CNPD channel and form from CNPD pages (not stored) — see `regulations/eu/gdpr/gdpr-breach-notification-cnpd.md`.
 
+## See also
+- [DORA intermediate and final reports: content and fields 3.x / 4.x](../regulations/eu/dora/dora-intermediate-and-final-reports.md)
+
 ## Vocabulary
 - **Major ICT-related incident**: DORA legal class, determined with the criteria of Delegated Regulation 2024/1772.
 - **Initial / intermediate / final report**: the three DORA submissions (Art. 19(4)).

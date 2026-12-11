@@ -85,6 +85,7 @@ All three must hold: (a) could affect critical or important functions, other fin
 - Treating classification as a one-off: reclassify as facts emerge; the 4 h clock runs from the moment it becomes major.
 
 ## Related
+- [DORA intermediate and final reports](dora-intermediate-and-final-reports.md)
 - `mappings/incident-reporting-dora-nis2-gdpr-ai-act.md` — reporting clocks once major
 - `regulations/eu/dora/dora-overview.md`
 

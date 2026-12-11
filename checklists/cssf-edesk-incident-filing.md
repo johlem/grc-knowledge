@@ -48,6 +48,9 @@ Classify first, then file the **initial → intermediate → final** sections in
 - Using the 24/847 procedure as a DORA entity (or the reverse).
 - Forgetting the client notice where clients' financial interests are affected (DORA Art. 19(3)).
 
+## See also
+- [DORA intermediate and final reports: content and fields 3.x / 4.x](../regulations/eu/dora/dora-intermediate-and-final-reports.md)
+
 ## Vocabulary
 - **eDesk**: CSSF online portal for supervised entities.
 - **LuxTrust**: Luxembourg strong-authentication provider used by eDesk.
