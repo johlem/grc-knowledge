@@ -40,7 +40,9 @@ Store links here rather than copies of copyrighted documents (ISO standards are 
 ## EU — other
 | Text | Publisher | Link | Version / date used |
 |---|---|---|---|
-| Commission Implementing Decision (EU) 2026/2274 (EN 18286 citation) | EUR-Lex | https://eur-lex.europa.eu/eli/dec_impl/2026/2274/oj | OJ 14.10.2026 |
+| Commission Implementing Decision (EU) 2026/2274 (EN 18286 citation) | EUR-Lex | https://eur-lex.europa.eu/eli/dec_impl/2026/2274/oj | OJ 14.10.2026; in `texts/eu/` |
+| Directive (EU) 2015/2366 (PSD2) | EUR-Lex | https://eur-lex.europa.eu/eli/dir/2015/2366/oj | in `texts/eu/` |
+| Commission Recommendation 2003/361/EC (SME definition) | EUR-Lex | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32003H0361 | in `texts/eu/` |
 | AI Act Art. 6 and Art. 27 | AI Act Service Desk | https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-6 | — |
 | EBA amends ICT guidelines (EBA/GL/2025/02) | EBA | https://www.eba.europa.eu/publications-and-media/press-releases/eba-amends-its-guidelines-ict-and-security-risk-management-measures-context-dora-application | 11.02.2025 |
 | Guidelines on ICT and security risk management | EBA | https://www.eba.europa.eu/activities/single-rulebook/regulatory-activities/internal-governance/guidelines-ict-and-security-risk-management | — |

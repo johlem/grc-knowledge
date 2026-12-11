@@ -15,7 +15,7 @@ tags: [nis2, cybersecurity, incident-reporting, essential-entity, important-enti
 EU directive requiring essential and important entities in critical sectors to take cybersecurity risk-management measures and report significant incidents; it applies through national law (Luxembourg: Law of 5 May 2026).
 
 ## Who it applies to
-- Public or private entities of a type listed in **Annex I** (sectors of high criticality) or **Annex II** (other critical sectors), that are **medium-sized or larger** under Recommendation 2003/361/EC, and that provide services or carry out activities in the Union (Art. 2). The numeric ceilings are in that Recommendation, not in the directive.
+- Public or private entities of a type listed in **Annex I** (sectors of high criticality) or **Annex II** (other critical sectors), that are **medium-sized or larger** under Recommendation 2003/361/EC, and that provide services or carry out activities in the Union (Art. 2). Under the Recommendation (Annex Art. 2): **medium-sized** = fewer than **250** staff **and** turnover ≤ **€50m** and/or balance sheet ≤ **€43m**; small = < 50 staff, ≤ €10m; micro = < 10 staff, ≤ €2m. Anything at or above the medium-sized ceilings is "large". (Partner/linked-enterprise rules in the Recommendation also apply.)
 - **Size does not matter** for some entities: qualified trust service providers, TLD name registries, DNS service providers, providers of public electronic communications networks or services, among others.
 - Entities are **essential** or **important** (Art. 3).
 - EU transposition deadline: **17 October 2024**. Member States had to draw up entity lists and notify the Commission by 17 April 2025, then every two years.
@@ -62,7 +62,6 @@ EU directive requiring essential and important entities in critical sectors to t
 - ILR guidance does not automatically transfer to a CSSF-supervised bank.
 
 ## Open points
-- Medium-sized enterprise ceilings: read Recommendation 2003/361/EC before any scope decision.
 
 ## Vocabulary
 - **Essential / important entity**: the two NIS2 categories; essential entities face stricter, proactive supervision.

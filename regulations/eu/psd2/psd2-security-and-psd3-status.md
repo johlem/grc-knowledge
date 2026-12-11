@@ -3,9 +3,9 @@ title: PSD2 security (Art. 95, 97, RTS 2018/389) and the status of PSD3 / PSR
 domain: regulation
 jurisdiction: EU, Luxembourg
 source: Directive (EU) 2015/2366 ; Delegated Regulation (EU) 2018/389 — https://eur-lex.europa.eu/eli/reg_del/2018/389/oj/eng ; CSSF page on the SCA RTS
-version: Research as of 2026-12-11; PSD3/PSR status as of that date
+version: PSD2 Art. 95, 97 (original OJ text) and RTS 2018/389 Art. 4, 5, 9, 21 checked against texts/eu/ on 2026-12-11; PSD3/PSR status as of that date (secondary)
 last_reviewed: 2026-12-11
-verification: unverified   # verified | partial | unverified — see VERIFICATION.md
+verification: partial   # verified | partial | unverified — see VERIFICATION.md
 tags: [psd2, sca, rts-2018-389, psd3, psr, payments, dynamic-linking, eidas2, dora]
 ---
 
@@ -20,7 +20,7 @@ Payment service providers: credit institutions, payment and e-money institutions
 ## Key requirements
 - **Art. 95**: manage operational and security risks of payment services; report them to the competent authority.
 - **Art. 97**: **SCA** for online account access, electronic payment initiation, and any remote action implying a fraud risk.
-- **Delegated Regulation (EU) 2018/389** (27 Nov 2017): two or more **independent** elements (knowledge, possession, inherence) producing an **authentication code**; for remote payments, **dynamic linking** to amount and payee. Exemptions exist — if used, monitor fraud rates and be able to show them to the CSSF and EBA. Third-party providers access accounts via a **dedicated interface** using the same authentication offered to the customer.
+- **Delegated Regulation (EU) 2018/389** (27 Nov 2017): two or more **independent** elements (knowledge, possession, inherence) producing an **authentication code**; for remote payments, **dynamic linking** to amount and payee. Each element's breach must not compromise the others (**independence**, Art. 9). Exemptions exist (Art. 10–18) — to use them, record and monitor fraud data **at least quarterly**, split remote / non-remote (Art. 21), and be able to show it to the CSSF and EBA. Third-party providers access accounts via a **dedicated interface** using the same authentication offered to the customer.
 - The remaining EBA ICT guideline (3.8, via Circular CSSF 25/880) covers payment-user relationship management — see `regulations/eu/eba-ict-guidelines/eba-ict-guidelines-after-dora.md`.
 
 ## PSD3 / PSR status (11 Dec 2026)
@@ -43,7 +43,7 @@ A customer pays from a phone using a wallet:
 
 ## Open points
 - PSD3/PSR adoption and publication: re-check (volatile).
-- PSD2 and 2018/389 not yet in `texts/eu/`.
+- `texts/eu/psd2/` is the original 2015 OJ text: check EUR-Lex for later amendments (consolidated version) before quoting Art. 95.
 
 ## Vocabulary
 - **PSD2 / PSD3**: second / third Payment Services Directive.

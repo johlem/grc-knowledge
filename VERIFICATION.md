@@ -82,7 +82,7 @@ This file replaces `OPEN-QUESTIONS.md`.
 | NIS2-03 | Final report ≤ one month after the incident notification; progress report if ongoing | ✅ | Art. 23(4)(d)–(e) | 2026-12-11 | Claude | nis2-overview, incident-reporting |
 | NIS2-04 | Art. 21(2)(a)–(j) minimum measures list | 🟡 | Research note citing EUR-Lex; not re-read word-for-word | — | — | nis2-overview, checklists |
 | NIS2-05 | Art. 4: sector-specific Union acts with equivalent obligations displace NIS2 provisions | 🟡 | Recitals confirmed; Art. 4 operative text not re-read | — | — | landscape, nis2-overview |
-| NIS2-06 | Medium-sized ceilings (Recommendation 2003/361/EC) | 🟠 | Recommendation not read | — | — | nis2-overview |
+| NIS2-06 | Medium-sized = < 250 staff and turnover ≤ €50m and/or balance sheet ≤ €43m (small < 50 / €10m; micro < 10 / €2m) | ✅ | Rec. 2003/361/EC Annex Art. 2 — `texts/eu/sme-definition-recommendation-2003-361/` | 2026-12-11 | Claude | nis2-overview |
 
 ### GDPR — Regulation (EU) 2016/679
 
@@ -105,7 +105,7 @@ This file replaces `OPEN-QUESTIONS.md`.
 | AI-08 | Art. 73 is in Chapter IX and applies from 2 Aug 2026 | ✅ ❌ | Chapter IX Sect. 2; Art. 113 | 2026-12-11 | Claude | incident-reporting |
 | AI-09 | Profiling of natural persons → always high-risk; Art. 6(3) assessment documented before market, registration under Art. 49(2) | ✅ | Art. 6(3)–(4) | 2026-12-11 | Claude | worksheet |
 | AI-10 | Art. 17 provider QMS is in Chapter III Section 3 | ✅ | Consolidated text structure | 2026-12-11 | Claude | iso-42001 |
-| AI-11 | Implementing Decision (EU) 2026/2274 cites EN 18286:2026 as harmonised standard for the provider QMS | 🟡 | Research note; decision not stored | — | — | iso-42001, ai-act-42001 crosswalk |
+| AI-11 | Implementing Decision (EU) 2026/2274 (12 Oct 2026, OJ 14 Oct 2026) publishes EN 18286:2026 (AI Act QMS, incl. post-market monitoring) | ✅ | `texts/eu/ai-act-harmonised-standards-decision-2026-2274/` | 2026-12-11 | Claude | iso-42001, ai-act-42001 crosswalk |
 | AI-12 | GPAI transition for models placed before 2 Aug 2025 (Art. 111(3)) | 🟠 | Not re-checked in consolidated text | — | — | ai-act-overview |
 | AI-13 | Commission Art. 6 guidelines (due 2 Feb 2026) | 🟠 | Not read | — | — | worksheet |
 
@@ -124,12 +124,16 @@ This file replaces `OPEN-QUESTIONS.md`.
 
 | ID | Claim | Status | Evidence | Checked | By | Notes using it |
 |---|---|---|---|---|---|---|
-| EU-01 | eIDAS 2 (2024/1183) in force 20 May 2024; wallet ≈ 24 Dec 2026; private relying-party acceptance ≈ 24 Dec 2027 (calculated) | 🟠 | Research; dates calculated, not printed | — | — | eidas2 |
-| EU-02 | Relying-party registration under Impl. Reg. 2025/848; validation on the relying party (Art. 5b(9)) | 🟡 | Research citing EUR-Lex | — | — | eidas2-relying-party |
+| EU-01 | eIDAS 2 in force 20 May 2024; wallet within 24 months and private relying-party acceptance within 36 months of the implementing acts (Art. 5a(1), 5f(2)); banking named; micro/small excluded; user's voluntary request | ✅ | `texts/eu/eidas2/` | 2026-12-11 | Claude | eidas2 |
+| EU-01b | Calendar dates ≈ 24 Dec 2026 / ≈ 24 Dec 2027 | 🟡 | Calculated from the implementing acts' entry into force (not printed in 2024/1183) | — | — | eidas2 |
+| EU-02 | Relying-party registration under Impl. Reg. 2025/848 (access and registration certificates); validation on the relying party (Art. 5b(9)) | ✅ | `texts/eu/eidas2/`, `texts/eu/eidas2-relying-party-registration-2025-848/` | 2026-12-11 | Claude | eidas2-relying-party |
 | EU-03 | Luxembourg wallet and relying-party registrar | 🟠 | Not confirmed | — | — | eidas2 |
-| EU-04 | Data Act applies from 12 Sept 2025; switching charges prohibited from 12 Jan 2027 | 🟡 | Research citing EUR-Lex | — | — | data-act |
-| EU-05 | Data Act switching: ≤ 2 months notice, ≤ 30 days transition, Art. 30(5) export | 🟠 | Not checked against the text | — | — | data-act |
-| EU-06 | PSD2 SCA: two independent elements, dynamic linking for remote payments (RTS 2018/389) | 🟡 | Research citing EUR-Lex | — | — | psd2, eidas2 |
+| EU-04 | Data Act applies from 12 Sept 2025; reduced switching charges until 12 Jan 2027, prohibited from 12 Jan 2027 | ✅ | Art. 50, 29 — `texts/eu/data-act/` | 2026-12-11 | Claude | data-act |
+| EU-05 | Data Act switching: notice ≤ 2 months; transition ≤ 30 calendar days; data retrieval ≥ 30 days | ✅ | Art. 25 | 2026-12-11 | Claude | data-act |
+| EU-05b | Functional equivalence only for infrastructure-type services; measures against unlawful third-country governmental access | ✅ | Art. 30(1), 32 | 2026-12-11 | Claude | data-act |
+| EU-06 | PSD2 SCA: two or more elements (knowledge/possession/inherence) → authentication code; dynamic linking to amount and payee for remote payments; independence of elements | ✅ | PSD2 Art. 97; RTS 2018/389 Art. 4, 5, 9 — `texts/eu/psd2/`, `texts/eu/psd2-rts-sca-2018-389/` | 2026-12-11 | Claude | psd2, eidas2 |
+| EU-08 | Using SCA exemptions requires at least quarterly fraud monitoring, remote / non-remote | ✅ | RTS 2018/389 Art. 21 | 2026-12-11 | Claude | psd2 |
+| EU-09 | PSD2 Art. 95: operational and security risk framework; annual risk assessment to the competent authority | ✅ | PSD2 Art. 95 (original OJ text; later amendments not checked) | 2026-12-11 | Claude | psd2 |
 | EU-07 | PSD3/PSR not adopted as of 11 Dec 2026 (Council position 29 Oct 2026) | 🟠 | Secondary tracker; volatile | 2026-12-11 | — | psd2 |
 
 ---
@@ -141,8 +145,7 @@ This file replaces `OPEN-QUESTIONS.md`.
 | 2 | Check NIS2 Art. 4 and Art. 21(2) word-for-word | NIS2-04, NIS2-05 |
 | 3 | Check 2024/1774 business-continuity articles | DORA-15 |
 | 4 | Read Mémorial A 225 for the NIS2 Art. 4 equivalence article | LU-03 |
-| 5 | Add eIDAS 2, Data Act, PSD2, RTS 2018/389 to `texts/eu/` | EU-01 … EU-06 |
-| 6 | Read Implementing Decision 2026/2274 | AI-11 |
+| 5 | Check Data Act Art. 30(5) export wording; check consolidated PSD2 for later amendments to Art. 95 | data-act, EU-09 |
 | 7 | Re-check PSD3/PSR status (monthly while pending) | EU-07 |
 
 ## Recheck schedule

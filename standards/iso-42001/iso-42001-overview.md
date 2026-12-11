@@ -2,10 +2,10 @@
 title: ISO/IEC 42001:2023 — AI management system, and what it is not
 domain: standard
 jurisdiction: International (with EU AI Act angle)
-source: ISO catalogue — https://www.iso.org/standard/42001 ; AI Act consolidated 02024R1689-20260727 Art. 17, 40 ; Commission Implementing Decision (EU) 2026/2274 — https://eur-lex.europa.eu/eli/dec_impl/2026/2274/oj
+source: ISO catalogue — https://www.iso.org/standard/42001 ; AI Act consolidated 02024R1689-20260727 Art. 17, 40 ; Commission Implementing Decision (EU) 2026/2274 — texts/eu/ai-act-harmonised-standards-decision-2026-2274/
 version: Edition 1, published December 2023; read 2026-12-11
 last_reviewed: 2026-12-11
-verification: unverified   # verified | partial | unverified — see VERIFICATION.md
+verification: partial   # verified | partial | unverified — see VERIFICATION.md
 tags: [iso-42001, aims, ai-act, en-18286, harmonised-standard, qms]
 ---
 
@@ -26,7 +26,7 @@ Any organisation that develops, provides or uses AI systems and chooses to use i
 
 ## What it is not (AI Act)
 - **Presumption of conformity** (AI Act Art. 40) only comes from **harmonised standards** cited in the Official Journal, and only for what they cover.
-- First citation reported: **Commission Implementing Decision (EU) 2026/2274** of 12 Oct 2026 (OJ 14 Oct 2026), citing **EN 18286:2026** *Artificial intelligence — Quality management system for EU AI Act regulatory purposes* — for the provider QMS, incl. post-market monitoring. **The presumption does not attach to an ISO/IEC 42001 certificate.**
+- **Commission Implementing Decision (EU) 2026/2274** of 12 Oct 2026 (OJ 14 Oct 2026) — checked — publishes the reference of **EN 18286:2026** *Artificial intelligence — Quality management system for EU AI Act regulatory purposes* — for the provider QMS, incl. post-market monitoring. **The presumption does not attach to an ISO/IEC 42001 certificate.**
 - Art. 17 (provider QMS) is in Chapter III Section 3: applies from **2 Dec 2027** (Annex III) / **2 Aug 2028** (Annex I). EN 18286 can be used earlier; it does not pull the legal duty forward.
 
 ## What an auditor expects
@@ -41,7 +41,7 @@ Certification auditor: AIMS scope, AI policy, risk and impact assessments, SoA w
 - Confusing EN 18286 (harmonised, AI Act QMS) with ISO/IEC 42001 (voluntary AIMS).
 
 ## Open points
-- Implementing Decision 2026/2274 and EN 18286 not yet read from the official text.
+- The EN 18286 standard itself is sold by CEN/national bodies; only its citation was checked.
 
 ## Vocabulary
 - **AIMS**: AI management system.

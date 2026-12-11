@@ -22,6 +22,13 @@ TEXTS=(
   "ai-act-consolidated-2026-07-27|02024R1689-20260727"
   "ai-act-digital-omnibus-2026-1744|32026R1744"
   "cyber-resilience-act|32024R2847"
+  "ai-act-harmonised-standards-decision-2026-2274|32026D2274"
+  "data-act|32023R2854"
+  "eidas2|32024R1183"
+  "eidas2-relying-party-registration-2025-848|32025R0848"
+  "psd2|32015L2366"
+  "psd2-rts-sca-2018-389|32018R0389"
+  "sme-definition-recommendation-2003-361|32003H0361"
 )
 
 for entry in "${TEXTS[@]}"; do

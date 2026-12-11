@@ -3,9 +3,9 @@ title: Data Act — cloud switching and security for a bank as cloud customer
 domain: regulation
 jurisdiction: EU
 source: Regulation (EU) 2023/2854 — https://eur-lex.europa.eu/eli/reg/2023/2854/oj/eng
-version: Research as of 2026-12-11 (official text not yet in texts/eu/)
+version: Art. 25, 29, 30(1), 32, 50 checked against texts/eu/data-act/ on 2026-12-11
 last_reviewed: 2026-12-11
-verification: unverified   # verified | partial | unverified — see VERIFICATION.md
+verification: partial   # verified | partial | unverified — see VERIFICATION.md
 tags: [data-act, cloud-switching, egress-fees, exit, dora, third-party-risk]
 ---
 
@@ -21,7 +21,7 @@ In force 11 Jan 2024, applies from **12 Sept 2025**. For a bank, mainly **Chapte
 - **Switching charges** (incl. egress): may be reduced until **11 Jan 2027**, **prohibited from 12 Jan 2027**. Standard service fees and early-termination penalties are not switching charges.
 - Security during switching: high level of security during transfer and retrieval; the provider isn't required to compromise service security or integrity to switch.
 - **Chapter VII**: providers take technical, organisational and legal measures against unlawful **international governmental access** to non-personal data held in the EU. Personal data stay under the GDPR.
-- Contract mechanics (Art. 23–32, per research): notice of **max. two months**, transition of **max. 30 days**, export in a structured machine-readable format where Art. 30(5) applies. **Functional equivalence** (Art. 30(1)) is an obligation for infrastructure-type providers, not every SaaS.
+- Contract mechanics (Art. 25, checked): maximum **notice** to start switching **≤ two months**; mandatory maximum **transitional period of 30 calendar days**; **minimum data-retrieval period of at least 30 calendar days** after the transitional period. Export in a structured machine-readable format where Art. 30(5) applies (not re-checked). **Functional equivalence** (Art. 30(1)) is an obligation for infrastructure-type providers, not every SaaS.
 
 ## What an auditor / regulator expects
 The cloud contract marked against Art. 23–32; the exit test in the PRA; a note of which data are personal (outside Art. 32).
@@ -35,8 +35,7 @@ Use **one clause set** combining DORA Art. 28/30 exit requirements and Data Act 
 - Assuming every SaaS contract is a "data processing service" — check contract by contract.
 
 ## Open points
-- Article-level wording (notice, transition, Art. 30(5)) not checked against the official text.
-- Regulation 2023/2854 not yet in `texts/eu/`.
+- Art. 30(5) export wording not re-checked.
 
 ## Vocabulary
 - **Data processing service**: digital service (cloud, etc.) enabling on-demand access to configurable computing resources.

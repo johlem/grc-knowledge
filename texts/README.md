@@ -10,7 +10,7 @@ Full official texts that may legally be redistributed, kept next to the notes fo
 | Luxembourg laws (Legilux), CSSF circulars, ILR règlements, ENISA documents | **Check first** | Read each site's reuse terms before committing; otherwise keep only the link in `sources/` |
 | ISO / IEC standards | **No** | Copyrighted and sold by ISO: notes in your own words only |
 
-## Texts in the repo (EU, English, downloaded 2026-12-11)
+## Texts in the repo (EU, English, downloaded 2026-12-11) — 19 texts
 | Text | Folder |
 |---|---|
 | DORA — Regulation (EU) 2022/2554 | [`eu/dora/`](eu/dora/) |
@@ -25,6 +25,13 @@ Full official texts that may legally be redistributed, kept next to the notes fo
 | AI Act — consolidated 27 July 2026 | [`eu/ai-act-consolidated-2026-07-27/`](eu/ai-act-consolidated-2026-07-27/) |
 | Digital Omnibus on AI — Regulation (EU) 2026/1744 | [`eu/ai-act-digital-omnibus-2026-1744/`](eu/ai-act-digital-omnibus-2026-1744/) |
 | Cyber Resilience Act — Regulation (EU) 2024/2847 | [`eu/cyber-resilience-act/`](eu/cyber-resilience-act/) |
+| Harmonised standard EN 18286 citation — Implementing Decision (EU) 2026/2274 | [`eu/ai-act-harmonised-standards-decision-2026-2274/`](eu/ai-act-harmonised-standards-decision-2026-2274/) |
+| Data Act — Regulation (EU) 2023/2854 | [`eu/data-act/`](eu/data-act/) |
+| eIDAS 2 — Regulation (EU) 2024/1183 | [`eu/eidas2/`](eu/eidas2/) |
+| eIDAS 2 relying-party registration — Implementing Reg. (EU) 2025/848 | [`eu/eidas2-relying-party-registration-2025-848/`](eu/eidas2-relying-party-registration-2025-848/) |
+| PSD2 — Directive (EU) 2015/2366 | [`eu/psd2/`](eu/psd2/) |
+| PSD2 SCA RTS — Delegated Reg. (EU) 2018/389 | [`eu/psd2-rts-sca-2018-389/`](eu/psd2-rts-sca-2018-389/) |
+| SME definition — Recommendation 2003/361/EC | [`eu/sme-definition-recommendation-2003-361/`](eu/sme-definition-recommendation-2003-361/) |
 
 ## How to add more EU texts
 Either download the PDF from EUR-Lex and send it to Claude in the chat, or run the script on your machine, from the repo root:
