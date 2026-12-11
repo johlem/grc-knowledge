@@ -5,6 +5,7 @@ jurisdiction: EU, Luxembourg
 source: Directive (EU) 2015/2366 ; Delegated Regulation (EU) 2018/389 — https://eur-lex.europa.eu/eli/reg_del/2018/389/oj/eng ; CSSF page on the SCA RTS
 version: Research as of 2026-12-11; PSD3/PSR status as of that date
 last_reviewed: 2026-12-11
+verification: unverified   # verified | partial | unverified — see VERIFICATION.md
 tags: [psd2, sca, rts-2018-389, psd3, psr, payments, dynamic-linking, eidas2, dora]
 ---
 

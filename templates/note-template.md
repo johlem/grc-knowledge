@@ -5,6 +5,7 @@ jurisdiction: <EU | Luxembourg | International | US>
 source: <Official text, article/clause, URL>
 version: <Version or publication date of the text used>
 last_reviewed: <YYYY-MM-DD>
+verification: <verified | partial | unverified>   # see VERIFICATION.md
 tags: [<dora>, <incident-reporting>, ...]
 ---
 

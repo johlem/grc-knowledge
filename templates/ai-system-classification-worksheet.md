@@ -5,6 +5,7 @@ jurisdiction: EU
 source: AI Act consolidated 02024R1689-20260727 Art. 3, 5, 6, 25, 27, 49, 50, Annex III ; AI Act Service Desk (Art. 6, Art. 27)
 version: Checked against the consolidated text 2026-12-11
 last_reviewed: 2026-12-11
+verification: partial   # verified | partial | unverified — see VERIFICATION.md
 tags: [ai-act, classification, worksheet, template, fria, article-6-3, high-risk]
 ---
 

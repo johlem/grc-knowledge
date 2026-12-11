@@ -5,6 +5,7 @@ jurisdiction: EU, Luxembourg
 source: Delegated Regulation (EU) 2025/301 Art. 5; DORA Art. 18–19, 23; Circular CSSF 25/893; NIS2 Art. 4, 23; GDPR Art. 33–34; AI Act Art. 3(49), 73, 113 (consolidated 02024R1689-20260727)
 version: Texts in texts/eu/ checked on 2026-12-11
 last_reviewed: 2026-12-11
+verification: partial   # verified | partial | unverified — see VERIFICATION.md
 tags: [incident-reporting, dora, nis2, gdpr, ai-act, cssf, cnpd, deadlines, cheat-sheet]
 ---
 

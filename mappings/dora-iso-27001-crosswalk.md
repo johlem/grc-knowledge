@@ -5,6 +5,7 @@ jurisdiction: EU, International, Luxembourg
 source: Regulation (EU) 2022/2554; Delegated Regulations (EU) 2024/1774, 2024/1772, 2025/301; Circulars CSSF 25/882, 25/892, 25/893; ISO/IEC 27001:2022 clause and Annex A identifiers only
 version: Analysis as of 2026-12-11
 last_reviewed: 2026-12-11
+verification: partial   # verified | partial | unverified — see VERIFICATION.md
 tags: [dora, iso-27001, mapping, crosswalk, soa, gap-analysis]
 ---
 

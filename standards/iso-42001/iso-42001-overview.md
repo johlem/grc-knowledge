@@ -5,6 +5,7 @@ jurisdiction: International (with EU AI Act angle)
 source: ISO catalogue — https://www.iso.org/standard/42001 ; AI Act consolidated 02024R1689-20260727 Art. 17, 40 ; Commission Implementing Decision (EU) 2026/2274 — https://eur-lex.europa.eu/eli/dec_impl/2026/2274/oj
 version: Edition 1, published December 2023; read 2026-12-11
 last_reviewed: 2026-12-11
+verification: unverified   # verified | partial | unverified — see VERIFICATION.md
 tags: [iso-42001, aims, ai-act, en-18286, harmonised-standard, qms]
 ---
 

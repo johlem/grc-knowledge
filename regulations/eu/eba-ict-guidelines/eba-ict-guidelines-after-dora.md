@@ -5,6 +5,7 @@ jurisdiction: EU, Luxembourg
 source: EBA press release 11 Feb 2025 ; EBA/GL/2025/02 ; CSSF update 9 April 2025 — https://www.cssf.lu/en/2025/04/updates-of-several-cssf-circulars-related-to-ict-risk-management-and-use-of-ict-third-parties-ict-outsourcing/
 version: EBA/GL/2019/04 as amended by EBA/GL/2025/02 (applicable from 20 May 2025); read 2026-12-11
 last_reviewed: 2026-12-11
+verification: unverified   # verified | partial | unverified — see VERIFICATION.md
 tags: [eba, ict-guidelines, dora, psd2, cssf, circular-25-880, circular-25-881, circular-25-883, outsourcing]
 ---
 

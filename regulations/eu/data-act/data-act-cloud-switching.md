@@ -5,6 +5,7 @@ jurisdiction: EU
 source: Regulation (EU) 2023/2854 — https://eur-lex.europa.eu/eli/reg/2023/2854/oj/eng
 version: Research as of 2026-12-11 (official text not yet in texts/eu/)
 last_reviewed: 2026-12-11
+verification: unverified   # verified | partial | unverified — see VERIFICATION.md
 tags: [data-act, cloud-switching, egress-fees, exit, dora, third-party-risk]
 ---
 

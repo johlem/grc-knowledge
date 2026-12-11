@@ -5,6 +5,7 @@ jurisdiction: EU, International, Luxembourg
 source: DORA Art. 3(22), 11, 12 (texts/eu/dora); Delegated Regulation (EU) 2024/1774 (texts/eu/dora-rts-ict-risk-2024-1774); ISO 22301:2019 — https://www.iso.org/standard/75106.html
 version: DORA Art. 11–12 key points checked against the official text 2026-12-11
 last_reviewed: 2026-12-11
+verification: partial   # verified | partial | unverified — see VERIFICATION.md
 tags: [pra, pca, bcp, drp, business-continuity, dora, iso-22301, rto, rpo, backup]
 ---
 

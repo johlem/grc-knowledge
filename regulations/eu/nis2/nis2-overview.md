@@ -5,6 +5,7 @@ jurisdiction: EU (with Luxembourg transposition)
 source: Directive (EU) 2022/2555, OJ L 333, 27.12.2022, pp. 80–152 — https://eur-lex.europa.eu/eli/dir/2022/2555/oj/eng ; Implementing Regulation (EU) 2024/2690
 version: OJ text of 27 December 2022; read 2026-12-11
 last_reviewed: 2026-12-11
+verification: partial   # verified | partial | unverified — see VERIFICATION.md
 tags: [nis2, cybersecurity, incident-reporting, essential-entity, important-entity, lex-specialis]
 ---
 

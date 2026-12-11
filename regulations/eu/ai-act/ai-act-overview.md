@@ -5,6 +5,7 @@ jurisdiction: EU
 source: Regulation (EU) 2024/1689, consolidated 02024R1689-20260727 — https://eur-lex.europa.eu/eli/reg/2024/1689/2026-07-27/eng ; amended by Regulation (EU) 2026/1744 — https://eur-lex.europa.eu/eli/reg/2026/1744/oj/eng
 version: Consolidated text of 27 July 2026; Art. 27, 73, 113 and Annex III checked against the official text 2026-12-11
 last_reviewed: 2026-12-11
+verification: partial   # verified | partial | unverified — see VERIFICATION.md
 tags: [ai-act, high-risk, provider, deployer, fria, digital-omnibus, credit-scoring]
 ---
 

@@ -1,0 +1,152 @@
+# Verification
+
+How far each important claim in this repo can be trusted, how it was checked, and what was corrected.
+This file replaces `OPEN-QUESTIONS.md`.
+
+> Scope: claims someone would **act on** — deadlines, dates, thresholds, article numbers, competent authorities, scope rules. Not every sentence.
+
+## Status scale
+
+| Status | Meaning |
+|---|---|
+| ✅ Verified | Checked word-for-word against the official text stored in [`texts/`](texts/) |
+| 🟡 Official, not stored | Taken from an official source (EUR-Lex page, CSSF, ILR, Legilux, ENISA, EBA, ISO, NIST) that is not stored in `texts/`, or not re-read word-for-word |
+| 🟠 Secondary | Based on secondary sources (commentary, vendor guides) or not yet checked |
+| ❌ Corrected | Was wrong in the source research; corrected in the notes — see [Corrections log](#corrections-log) |
+
+**Note-level status** (the `verification:` field in each note's header):
+- `verified` — all key claims ✅
+- `partial` — key claims mix ✅ and 🟡/🟠
+- `unverified` — key claims 🟡/🟠 only, or not yet checked
+
+## How to verify a claim
+1. Find the official text in `texts/` (or add it: see [`texts/README.md`](texts/README.md)).
+2. Locate the exact article / paragraph and compare the wording.
+3. Update the row below: status, evidence (article + file), date, who checked.
+4. If the note was wrong: fix it, log it in the corrections log, and update the note's `verification:` field and `last_reviewed:` date.
+5. Re-run `./scripts/verification-report.sh` to see the overall state.
+
+---
+
+## Claims register
+
+### DORA — Regulation (EU) 2022/2554 and level 2
+
+| ID | Claim | Status | Evidence | Checked | By | Notes using it |
+|---|---|---|---|---|---|---|
+| DORA-01 | DORA applies from 17 January 2025 | ✅ | Art. 64 — `texts/eu/dora/` | 2026-12-11 | Claude | dora-overview, landscape |
+| DORA-02 | Initial notification: ≤ 4 h from classification as major and ≤ 24 h from awareness | ✅ | Del. Reg. 2025/301 Art. 5(1)(a) — `texts/eu/dora-rts-incident-reporting-2025-301/` | 2026-12-11 | Claude | incident-reporting, dora-overview, crosswalk, checklists |
+| DORA-03 | Classified major later than 24 h after awareness → initial within 4 h of classification | ✅ | 2025/301 Art. 5(2) | 2026-12-11 | Claude | incident-reporting |
+| DORA-04 | Intermediate report ≤ 72 h from submission of the initial notification, even if nothing changed | ✅ | 2025/301 Art. 5(1)(b) | 2026-12-11 | Claude | incident-reporting, dora-overview |
+| DORA-05 | Final report ≤ one month after the (latest) intermediate report | ✅ | 2025/301 Art. 5(1)(c) | 2026-12-11 | Claude | incident-reporting, dora-overview |
+| DORA-06 | Weekend/bank-holiday "noon next working day" relief does **not** apply to credit institutions' initial and intermediate reports | ✅ ❌ | 2025/301 Art. 5(4)–(5) | 2026-12-11 | Claude | incident-reporting, dora-overview, crosswalk, checklists |
+| DORA-07 | Unable to meet a deadline → inform the authority before it expires, with reasons | ✅ | 2025/301 Art. 5(3) | 2026-12-11 | Claude | incident-reporting |
+| DORA-08 | TLPT at least every 3 years for entities identified by the authority | ✅ | Art. 26(1) — `texts/eu/dora/` | 2026-12-11 | Claude | dora-overview, checklists |
+| DORA-09 | Significant credit institutions may only use external testers for TLPT | ✅ | Art. 26(8) | 2026-12-11 | Claude | dora-overview |
+| DORA-10 | Register of information covers all ICT contractual arrangements at entity, sub-consolidated and consolidated level | ✅ | Art. 28(3) | 2026-12-11 | Claude | register, crosswalk |
+| DORA-11 | Continuity plans tested at least yearly and after substantive change; cyber-attack and switchover scenarios (non-micro) | ✅ | Art. 11 | 2026-12-11 | Claude | pra-pca |
+| DORA-12 | Backup frequency based on criticality/confidentiality; restore on physically and logically segregated systems; integrity checks and reconciliations | ✅ | Art. 12 | 2026-12-11 | Claude | pra-pca |
+| DORA-13 | Register filed in the 15 templates of ITS 2024/2956 (B_01.01 … B_99.01) | 🟠 | Research note; ITS not yet in `texts/` | — | — | register, checklists |
+| DORA-14 | Major-incident classification thresholds are in Del. Reg. 2024/1772 | 🟡 | Research note; RTS not yet in `texts/` | — | — | incident-reporting |
+| DORA-15 | Del. Reg. 2024/1774 business-continuity components (activation, BIA-based plans, alternative recovery path) | 🟡 | Text in `texts/` but not checked paragraph by paragraph | — | — | pra-pca |
+| DORA-16 | Corrigenda to the 27.12.2022 OJ text | 🟠 | Not checked | — | — | dora-overview |
+
+### Luxembourg / CSSF
+
+| ID | Claim | Status | Evidence | Checked | By | Notes using it |
+|---|---|---|---|---|---|---|
+| LU-01 | NIS2 Law of 5 May 2026 (Mémorial A n° 225) in force 10 May 2026 | 🟡 | Legilux / ILR pages | — | — | nis2-law, nis2-overview |
+| LU-02 | CSSF (not ILR) is the NIS2 competent authority for banking and FMIs (Art. 3 of the law) | 🟡 | Legilux | — | — | nis2-law, landscape, incident-reporting |
+| LU-03 | Article of the law implementing NIS2 Art. 4 DORA equivalence | 🟠 | Secondary commentary only | — | — | nis2-law, incident-reporting |
+| LU-04 | CSSF NIS2 modalities for banks (registration, Art. 12 notification); national fines | 🟠 | Not found | — | — | nis2-law |
+| LU-05 | DORA incident reports via CSSF eDesk / S3 API; fallback ictrisksupervision@cssf.lu (Circular 25/893) | 🟡 | CSSF circular (not stored) | — | — | incident-reporting, checklists |
+| LU-06 | Circulars 25/882, 25/892, 25/893, 26/915 form the DORA layer; 20/750 and 22/806 realigned | 🟡 | CSSF communiqué 27.08.2026 | — | — | cssf-circulars, dora-overview |
+| LU-07 | Circulars 25/880, 25/881, 25/883 (9 April 2025) split PSP / non-DORA / non-ICT outsourcing | 🟡 | CSSF update 09.04.2025 | — | — | cssf-circulars, eba |
+| LU-08 | 2026 RoI filing window 11 Feb – 31 Mar 2026 via eDesk; zip naming convention | 🟡 | CSSF news and guide | — | — | register |
+| LU-09 | Luxembourg AI Act market-surveillance authority | 🟠 | Not identified | — | — | ai-act-overview, incident-reporting |
+
+### NIS2 — Directive (EU) 2022/2555
+
+| ID | Claim | Status | Evidence | Checked | By | Notes using it |
+|---|---|---|---|---|---|---|
+| NIS2-01 | Transposition deadline 17 October 2024 | ✅ | Art. 41(1) — `texts/eu/nis2/` | 2026-12-11 | Claude | nis2-overview |
+| NIS2-02 | Early warning ≤ 24 h, incident notification ≤ 72 h from awareness | ✅ | Art. 23(4)(a)–(b) | 2026-12-11 | Claude | nis2-overview, incident-reporting |
+| NIS2-03 | Final report ≤ one month after the incident notification; progress report if ongoing | ✅ | Art. 23(4)(d)–(e) | 2026-12-11 | Claude | nis2-overview, incident-reporting |
+| NIS2-04 | Art. 21(2)(a)–(j) minimum measures list | 🟡 | Research note citing EUR-Lex; not re-read word-for-word | — | — | nis2-overview, checklists |
+| NIS2-05 | Art. 4: sector-specific Union acts with equivalent obligations displace NIS2 provisions | 🟡 | Recitals confirmed; Art. 4 operative text not re-read | — | — | landscape, nis2-overview |
+| NIS2-06 | Medium-sized ceilings (Recommendation 2003/361/EC) | 🟠 | Recommendation not read | — | — | nis2-overview |
+
+### GDPR — Regulation (EU) 2016/679
+
+| ID | Claim | Status | Evidence | Checked | By | Notes using it |
+|---|---|---|---|---|---|---|
+| GDPR-01 | Breach notification to the authority without undue delay, where feasible ≤ 72 h after awareness | ✅ | Art. 33(1) — `texts/eu/gdpr/` | 2026-12-11 | Claude | incident-reporting |
+| GDPR-02 | CNPD current notification form | 🟠 | Not opened | — | — | incident-reporting |
+
+### AI Act — Regulation (EU) 2024/1689 (consolidated 27.07.2026)
+
+| ID | Claim | Status | Evidence | Checked | By | Notes using it |
+|---|---|---|---|---|---|---|
+| AI-01 | High-risk duties (Ch. III Sect. 1–3): 2 Dec 2027 (Annex III), 2 Aug 2028 (Annex I) | ✅ | Art. 113(c) — `texts/eu/ai-act-consolidated-2026-07-27/` | 2026-12-11 | Claude | ai-act-overview, worksheet, iso-42001 |
+| AI-02 | Omnibus-added prohibitions (Art. 5(1)(ba)–(bb), 5(1a)–(1b)) from 2 Dec 2026 | ✅ | Art. 113(a) | 2026-12-11 | Claude | ai-act-overview, worksheet |
+| AI-03 | Articles 102–110 apply from 27 July 2026 | ✅ | Art. 113(d) | 2026-12-11 | Claude | ai-act-overview |
+| AI-04 | Annex III 5(b) = creditworthiness/credit score of natural persons (fraud detection excluded); 5(c) = life and health insurance | ✅ | Annex III point 5 | 2026-12-11 | Claude | ai-act-overview, worksheet, checklists |
+| AI-05 | FRIA required for deployers of Annex III 5(b)–(c) before deployment | ✅ | Art. 27(1) | 2026-12-11 | Claude | ai-act-overview, worksheet, checklists |
+| AI-06 | A DPIA can meet some FRIA obligations; the FRIA complements it | ✅ | Art. 27(4) | 2026-12-11 | Claude | worksheet |
+| AI-07 | Serious incident: ≤ 15 days; 2 days for widespread / Art. 3(49)(b); 10 days if death; incomplete initial report allowed | ✅ | Art. 73(2)–(5) | 2026-12-11 | Claude | incident-reporting, ai-act-overview, checklists |
+| AI-08 | Art. 73 is in Chapter IX and applies from 2 Aug 2026 | ✅ ❌ | Chapter IX Sect. 2; Art. 113 | 2026-12-11 | Claude | incident-reporting |
+| AI-09 | Profiling of natural persons → always high-risk; Art. 6(3) assessment documented before market, registration under Art. 49(2) | ✅ | Art. 6(3)–(4) | 2026-12-11 | Claude | worksheet |
+| AI-10 | Art. 17 provider QMS is in Chapter III Section 3 | ✅ | Consolidated text structure | 2026-12-11 | Claude | iso-42001 |
+| AI-11 | Implementing Decision (EU) 2026/2274 cites EN 18286:2026 as harmonised standard for the provider QMS | 🟡 | Research note; decision not stored | — | — | iso-42001, ai-act-42001 crosswalk |
+| AI-12 | GPAI transition for models placed before 2 Aug 2025 (Art. 111(3)) | 🟠 | Not re-checked in consolidated text | — | — | ai-act-overview |
+| AI-13 | Commission Art. 6 guidelines (due 2 Feb 2026) | 🟠 | Not read | — | — | worksheet |
+
+### Standards and guidance
+
+| ID | Claim | Status | Evidence | Checked | By | Notes using it |
+|---|---|---|---|---|---|---|
+| STD-01 | ISO/IEC 27001:2022 Edition 3, published Oct 2022 | 🟡 | ISO catalogue page | — | — | iso-27001-overview |
+| STD-02 | ISO clause and Annex A wording | 🟠 | Copyrighted; licensed copy needed | — | — | crosswalks |
+| STD-03 | ENISA mapping table v1.2 (Sept 2025) is advisory; maps 2024/2690 to ISO 27001 etc.; rows 1.1 and 7.1 | 🟡 | ENISA xlsx (not stored) | — | — | iso-27001-official-mappings |
+| STD-04 | ISO/IEC 42001:2023 Edition 1, Dec 2023 | 🟡 | ISO catalogue page | — | — | iso-42001 |
+| STD-05 | NIST AI RMF 1.0 (NIST AI 100-1), 26 Jan 2023 | 🟡 | NIST page | — | — | nist-ai-rmf |
+| STD-06 | EBA/GL/2025/02 applies from 20 May 2025; only payment-user relationship management (old GL 3.8) remains | 🟡 | EBA press release | — | — | eba |
+
+### Other EU texts (not yet stored)
+
+| ID | Claim | Status | Evidence | Checked | By | Notes using it |
+|---|---|---|---|---|---|---|
+| EU-01 | eIDAS 2 (2024/1183) in force 20 May 2024; wallet ≈ 24 Dec 2026; private relying-party acceptance ≈ 24 Dec 2027 (calculated) | 🟠 | Research; dates calculated, not printed | — | — | eidas2 |
+| EU-02 | Relying-party registration under Impl. Reg. 2025/848; validation on the relying party (Art. 5b(9)) | 🟡 | Research citing EUR-Lex | — | — | eidas2-relying-party |
+| EU-03 | Luxembourg wallet and relying-party registrar | 🟠 | Not confirmed | — | — | eidas2 |
+| EU-04 | Data Act applies from 12 Sept 2025; switching charges prohibited from 12 Jan 2027 | 🟡 | Research citing EUR-Lex | — | — | data-act |
+| EU-05 | Data Act switching: ≤ 2 months notice, ≤ 30 days transition, Art. 30(5) export | 🟠 | Not checked against the text | — | — | data-act |
+| EU-06 | PSD2 SCA: two independent elements, dynamic linking for remote payments (RTS 2018/389) | 🟡 | Research citing EUR-Lex | — | — | psd2, eidas2 |
+| EU-07 | PSD3/PSR not adopted as of 11 Dec 2026 (Council position 29 Oct 2026) | 🟠 | Secondary tracker; volatile | 2026-12-11 | — | psd2 |
+
+---
+
+## Open items (priority)
+
+| Priority | Action | Unlocks |
+|---|---|---|
+| 1 | Add ITS 2024/2956 and RTS 2024/1772 to `texts/eu/` | DORA-13, DORA-14 |
+| 2 | Check NIS2 Art. 4 and Art. 21(2) word-for-word | NIS2-04, NIS2-05 |
+| 3 | Check 2024/1774 business-continuity articles | DORA-15 |
+| 4 | Read Mémorial A 225 for the NIS2 Art. 4 equivalence article | LU-03 |
+| 5 | Add eIDAS 2, Data Act, PSD2, RTS 2018/389 to `texts/eu/` | EU-01 … EU-06 |
+| 6 | Read Implementing Decision 2026/2274 | AI-11 |
+| 7 | Re-check PSD3/PSR status (monthly while pending) | EU-07 |
+
+## Recheck schedule
+- **Volatile** (re-check monthly): PSD3/PSR status, CSSF circulars, Luxembourg NIS2 modalities, AI Act guidelines and harmonised standards.
+- **Stable** (re-check every 6 months or on amendment): EU regulations and RTS in `texts/eu/`.
+- When EUR-Lex publishes a new consolidated version of a stored text, add it and re-run the claims that cite it.
+
+## Corrections log
+
+| Date | Claim | What the research said | What the official text says | Source of the error |
+|---|---|---|---|---|
+| 2026-12-11 | DORA-06 | Weekend/bank-holiday "noon next working day" rule applies to a bank's DORA reports | Art. 5(5) of 2025/301 excludes credit institutions for the initial notification and intermediate report; only the final report benefits | Research note (incident cheat sheet and crosswalk) |
+| 2026-12-11 | AI-08 | Art. 73 sits in "Chapter III, Section 5" | Art. 73 is in Chapter IX, Section 2; applies from 2 Aug 2026 | Research note (incident cheat sheet) |
+| 2026-12-11 | AI-07 | 10-day death clock "not found, uncertain" | Art. 73(4): 10 days if a person died | Research extract was incomplete |

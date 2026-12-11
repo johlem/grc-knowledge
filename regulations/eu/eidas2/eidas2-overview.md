@@ -5,6 +5,7 @@ jurisdiction: EU
 source: Regulation (EU) 2024/1183 — https://eur-lex.europa.eu/eli/reg/2024/1183/oj ; Implementing Regulation (EU) 2024/2979 ; Implementing Regulation (EU) 2025/848
 version: Research as of 2026-12-11 (official texts not yet in texts/eu/)
 last_reviewed: 2026-12-11
+verification: unverified   # verified | partial | unverified — see VERIFICATION.md
 tags: [eidas2, eudi-wallet, digital-identity, relying-party, sca, psd2]
 ---
 

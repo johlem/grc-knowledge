@@ -5,6 +5,7 @@ jurisdiction: International
 source: ISO catalogue entry — https://www.iso.org/standard/27001 ; ISO/IEC 27000 family — https://www.iso.org/standard/iso-iec-27000-family
 version: Edition 3, published October 2022 (stage 60.60 on 25 Oct 2022); read 2026-12-11
 last_reviewed: 2026-12-11
+verification: unverified   # verified | partial | unverified — see VERIFICATION.md
 tags: [iso-27001, isms, soa, certification, dora]
 ---
 

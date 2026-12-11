@@ -18,7 +18,7 @@ Companion repos: `blueteam-knowledge` · `redteam-knowledge`.
 | [`texts/`](texts/) | Full official texts that may be redistributed (EU law from EUR-Lex) |
 | [`scripts/`](scripts/) | Helper scripts (e.g. download EU texts) |
 | [`GLOSSARY.md`](GLOSSARY.md) | GRC and legal vocabulary |
-| [`OPEN-QUESTIONS.md`](OPEN-QUESTIONS.md) | Points still to confirm from official sources |
+| [`VERIFICATION.md`](VERIFICATION.md) | Claims register: what was checked against official texts, open items, corrections log |
 
 **Start here:** [How the instruments fit together for a Luxembourg bank](mappings/luxembourg-bank-regulatory-landscape.md) · [Incident reporting cheat sheet](mappings/incident-reporting-dora-nis2-gdpr-ai-act.md) · [Audit checklists](checklists/audit-checklists-luxembourg-bank.md)
 
@@ -29,6 +29,20 @@ Companion repos: `blueteam-knowledge` · `redteam-knowledge`.
 - Every note starts with the metadata block from [`templates/note-template.md`](templates/note-template.md).
 - File names: lowercase, hyphens, no numbering (e.g. `dora-ict-incident-reporting.md`).
 - Always cite the official source (article, paragraph, version/date). Laws change: record the date of the version you used.
+- Add every claim someone would act on (deadline, date, threshold, authority) to [`VERIFICATION.md`](VERIFICATION.md) with its status.
+
+## Verification
+
+Every note has a `verification:` field (`verified`, `partial`, `unverified`). Key claims — deadlines, dates, thresholds, article numbers, authorities — are tracked one by one in [`VERIFICATION.md`](VERIFICATION.md):
+
+| | |
+|---|---|
+| ✅ | Checked word-for-word against the official text in [`texts/`](texts/) |
+| 🟡 | From an official source not stored in the repo |
+| 🟠 | Secondary source or not yet checked |
+| ❌ | Found wrong in the research and corrected (see the corrections log) |
+
+Run `./scripts/verification-report.sh` for the status of every note and stale reviews (> 180 days).
 
 ## Disclaimer
 

@@ -5,6 +5,7 @@ jurisdiction: Luxembourg
 source: CSSF communiqué of 27 August 2026 — https://www.cssf.lu/en/2026/08/application-of-the-digital-operational-resilience-act-dora-to-third-country-branches-in-luxembourg/
 version: Circulars as cited by the CSSF on 27 August 2026; read 2026-12-11
 last_reviewed: 2026-12-11
+verification: unverified   # verified | partial | unverified — see VERIFICATION.md
 tags: [cssf, dora, circulars, luxembourg, third-party-risk, incident-reporting, third-country-branches]
 ---
 

@@ -5,6 +5,7 @@ jurisdiction: EU, Luxembourg
 source: DORA Art. 3(22), 28(3); Implementing Regulation (EU) 2024/2956 — https://eur-lex.europa.eu/eli/reg_impl/2024/2956/oj/eng ; CSSF RoI submission news (Feb 2026) and guide
 version: ITS 2024/2956 of 29 November 2024; CSSF 2026 cycle; read 2026-12-11
 last_reviewed: 2026-12-11
+verification: unverified   # verified | partial | unverified — see VERIFICATION.md
 tags: [dora, register-of-information, roi, its-2024-2956, critical-or-important-function, cssf, edesk]
 ---
 

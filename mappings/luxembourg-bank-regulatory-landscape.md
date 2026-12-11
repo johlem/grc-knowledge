@@ -5,6 +5,7 @@ jurisdiction: EU, Luxembourg, International, US
 source: DORA (EU) 2022/2554; NIS2 (EU) 2022/2555; Luxembourg Law of 5 May 2026 (Mémorial A n° 225); AI Act (EU) 2024/1689 consolidated 02024R1689-20260727; ISO/IEC 27001:2022; NIST AI 100-1
 version: Texts as read on 2026-12-11
 last_reviewed: 2026-12-11
+verification: partial   # verified | partial | unverified — see VERIFICATION.md
 tags: [dora, nis2, ai-act, iso-27001, nist-ai-rmf, luxembourg, cssf, ilr, lex-specialis]
 ---
 

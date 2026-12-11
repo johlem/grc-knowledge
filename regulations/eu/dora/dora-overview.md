@@ -5,6 +5,7 @@ jurisdiction: EU (with Luxembourg practice)
 source: Regulation (EU) 2022/2554, OJ L 333, 27.12.2022 — https://eur-lex.europa.eu/eli/reg/2022/2554/oj/eng ; Delegated Regulation (EU) 2024/1774 ; Delegated Regulation (EU) 2025/301
 version: OJ text of 27 December 2022 (later corrigenda not checked); 2025/301 Art. 5 checked against the official text 2026-12-11
 last_reviewed: 2026-12-11
+verification: partial   # verified | partial | unverified — see VERIFICATION.md
 tags: [dora, ict-risk, incident-reporting, tlpt, third-party-risk, register-of-information, cssf]
 ---
 

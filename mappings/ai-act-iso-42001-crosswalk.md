@@ -5,6 +5,7 @@ jurisdiction: EU, International
 source: AI Act consolidated 02024R1689-20260727; ISO/IEC 42001:2023 clause and Annex A identifiers only; Commission Implementing Decision (EU) 2026/2274
 version: Analysis as of 2026-12-11
 last_reviewed: 2026-12-11
+verification: partial   # verified | partial | unverified — see VERIFICATION.md
 tags: [ai-act, iso-42001, mapping, crosswalk, en-18286, gap-analysis]
 ---
 

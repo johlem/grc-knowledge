@@ -5,6 +5,7 @@ jurisdiction: EU, International
 source: ENISA NIS2 Technical Implementation Guidance, mapping table v1.2 (Sept 2025) — https://www.enisa.europa.eu/sites/default/files/2025-09/ENISA_Technical_Implementation_Guidance_Mapping_table_version_1.2.xlsx ; Implementing Regulation (EU) 2024/2690 — https://eur-lex.europa.eu/eli/reg_impl/2024/2690/oj/eng
 version: ENISA mapping table v1.2, September 2025; read 2026-12-11
 last_reviewed: 2026-12-11
+verification: unverified   # verified | partial | unverified — see VERIFICATION.md
 tags: [iso-27001, mapping, nis2, dora, ai-act, enisa, implementing-regulation-2024-2690]
 ---
 

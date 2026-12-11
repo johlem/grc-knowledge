@@ -5,6 +5,7 @@ jurisdiction: EU, Luxembourg, International
 source: DORA; Delegated Regulations 2024/1772, 2025/301; ITS 2024/2956; Circulars CSSF 25/882, 25/892, 25/893; NIS2 Art. 4, 20, 21, 23; AI Act Art. 6, 9–17, 26, 27, 73; ISO/IEC 27001:2022 (structure only)
 version: Working checklists as of 2026-12-11
 last_reviewed: 2026-12-11
+verification: partial   # verified | partial | unverified — see VERIFICATION.md
 tags: [audit, checklist, evidence, dora, nis2, ai-act, iso-27001, cssf-inspection]
 ---
 

@@ -5,6 +5,7 @@ jurisdiction: US
 source: NIST AI 100-1 — https://www.nist.gov/publications/artificial-intelligence-risk-management-framework-ai-rmf-10 ; https://doi.org/10.6028/NIST.AI.100-1
 version: AI RMF 1.0, published 26 January 2023; read 2026-12-11
 last_reviewed: 2026-12-11
+verification: unverified   # verified | partial | unverified — see VERIFICATION.md
 tags: [nist, ai-rmf, ai-risk, ai-act]
 ---
 

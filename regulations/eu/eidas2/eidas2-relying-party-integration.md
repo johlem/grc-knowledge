@@ -5,6 +5,7 @@ jurisdiction: EU
 source: Regulation (EU) 2024/1183 Art. 5a, 5b, 5f — https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202401183 ; Implementing Regulation (EU) 2025/848 — https://eur-lex.europa.eu/eli/reg_impl/2025/848/oj/eng ; Delegated Regulation (EU) 2018/389
 version: Research as of 2026-12-11
 last_reviewed: 2026-12-11
+verification: unverified   # verified | partial | unverified — see VERIFICATION.md
 tags: [eidas2, eudi-wallet, relying-party, registration, access-certificate, selective-disclosure, sca]
 ---
 

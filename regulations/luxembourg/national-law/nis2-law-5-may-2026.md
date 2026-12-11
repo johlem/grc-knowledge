@@ -5,6 +5,7 @@ jurisdiction: Luxembourg
 source: Loi du 5 mai 2026, Mémorial A n° 225 — https://legilux.public.lu/eli/etat/leg/loi/2026/05/05/a225/jo ; ILR NIS2 page ; Règlement ILR/N26/10
 version: Mémorial A n° 225, published 6 May 2026; read 2026-12-11
 last_reviewed: 2026-12-11
+verification: unverified   # verified | partial | unverified — see VERIFICATION.md
 tags: [nis2, luxembourg, cssf, ilr, transposition, registration]
 ---
 
