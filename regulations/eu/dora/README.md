@@ -6,3 +6,4 @@ Notes on: ICT risk management, incident reporting, resilience testing (incl. TLP
 
 ## Notes
 - [DORA — overview for a Luxembourg bank](dora-overview.md)
+- [DORA register of information](dora-register-of-information.md)

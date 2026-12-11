@@ -12,6 +12,7 @@ Companion repos: `blueteam-knowledge` · `redteam-knowledge`.
 | [`regulations/luxembourg/`](regulations/luxembourg/) | Luxembourg: CSSF circulars and national laws |
 | [`standards/`](standards/) | Standards and frameworks: ISO 27001/27002, ISO 22301, ISO 42001, NIST |
 | [`mappings/`](mappings/) | Cross-references between texts (e.g. DORA ↔ ISO 27001 controls) |
+| [`checklists/`](checklists/) | Audit and inspection checklists (evidence to show, questions asked) |
 | [`templates/`](templates/) | Note template and reusable GRC templates |
 | [`sources/`](sources/) | Index of official sources and reference documents |
 | [`texts/`](texts/) | Full official texts that may be redistributed (EU law from EUR-Lex) |
@@ -19,7 +20,7 @@ Companion repos: `blueteam-knowledge` · `redteam-knowledge`.
 | [`GLOSSARY.md`](GLOSSARY.md) | GRC and legal vocabulary |
 | [`OPEN-QUESTIONS.md`](OPEN-QUESTIONS.md) | Points still to confirm from official sources |
 
-**Start here:** [How the instruments fit together for a Luxembourg bank](mappings/luxembourg-bank-regulatory-landscape.md)
+**Start here:** [How the instruments fit together for a Luxembourg bank](mappings/luxembourg-bank-regulatory-landscape.md) · [Incident reporting cheat sheet](mappings/incident-reporting-dora-nis2-gdpr-ai-act.md) · [Audit checklists](checklists/audit-checklists-luxembourg-bank.md)
 
 ## Conventions
 

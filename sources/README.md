@@ -11,6 +11,10 @@ Store links here rather than copies of copyrighted documents (ISO standards are 
 | RTS on ICT risk management framework | EBA | https://www.eba.europa.eu/activities/single-rulebook/regulatory-activities/operational-resilience/regulatory-technical-standards-ict-risk-management-framework-and-simplified-ict-risk-management | — |
 | DORA level 2 acts | EIOPA | https://www.eiopa.europa.eu/digital-operational-resilience-act-dora_en | — |
 | DORA oversight | EIOPA | https://www.eiopa.europa.eu/digital-operational-resilience-act-dora/dora-oversight_en | — |
+| Implementing Regulation (EU) 2024/2956 (register of information ITS) | EUR-Lex | https://eur-lex.europa.eu/eli/reg_impl/2024/2956/oj/eng | 29.11.2024 |
+| Delegated Regulation (EU) 2025/301 (incident report content and time limits) | EUR-Lex | https://eur-lex.europa.eu/eli/reg_del/2025/301/oj/eng | in `texts/eu/` |
+| DORA Q&A on critical or important functions (DORA001-2622) | EIOPA | https://www.eiopa.europa.eu/qa-regulation/questions-and-answers-database/dora001-2622_en | — |
+| DORA RoI dry-run workshop presentation | EBA | https://www.eba.europa.eu/sites/default/files/2024-06/ad13f433-ebe4-46db-9258-d7a144578592/Presentation%20-%20DORA%20RoI%20reporting%20Dry%20Run%20exercise%20workshop%20on%20the%20tools.pdf | June 2024 |
 | DORA incident reporting — operational instructions (RTS 2025/301) | EIOPA | https://www.eiopa.europa.eu/document/download/c008472b-9d24-4629-81e9-aedffc62a2c9_en?filename=DORA%20Incident%20Reporting%20-%20Operational%20Instructions.pdf | 16.09.2026 |
 
 ## EU — NIS2
@@ -29,6 +33,7 @@ Store links here rather than copies of copyrighted documents (ISO standards are 
 | Regulation (EU) 2024/1689 (original) | EUR-Lex | https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng | OJ 12.07.2024 |
 | AI Act consolidated 02024R1689-20260727 | EUR-Lex | https://eur-lex.europa.eu/eli/reg/2024/1689/2026-07-27/eng | 27.07.2026 |
 | Regulation (EU) 2026/1744 (Digital Omnibus on AI) | EUR-Lex | https://eur-lex.europa.eu/eli/reg/2026/1744/oj/eng | OJ 24.07.2026 |
+| AI Act Article 73 | AI Act Service Desk | https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-73 | — |
 | AI Act implementation timeline | AI Act Service Desk | https://ai-act-service-desk.ec.europa.eu/en/ai-act/timeline/timeline-implementation-eu-ai-act | — |
 
 ## Luxembourg
@@ -37,6 +42,9 @@ Store links here rather than copies of copyrighted documents (ISO standards are 
 | Loi du 5 mai 2026 (NIS2), Mémorial A n° 225 | Legilux | https://legilux.public.lu/eli/etat/leg/loi/2026/05/05/a225/jo | published 06.05.2026 |
 | Loi du 5 mai 2026 | CSSF | https://www.cssf.lu/fr/Document/loi-du-5-mai-2026/ | — |
 | DORA and third-country branches (Circulars 25/882, 25/892, 25/893, 26/915) | CSSF | https://www.cssf.lu/en/2026/08/application-of-the-digital-operational-resilience-act-dora-to-third-country-branches-in-luxembourg/ | 27.08.2026 |
+| Circular CSSF 25/893 (major ICT-incident reporting) | CSSF | https://www.cssf.lu/wp-content/uploads/cssf25_893eng.pdf | — |
+| DORA RoI submission timeframe 2026 | CSSF | https://www.cssf.lu/en/2026/02/dora-submission-timeframe-for-register-of-information-edesk-portal-open-as-of-11-february-2026/ | Feb 2026 |
+| Guide for submission of the RoI | CSSF | https://www.cssf.lu/wp-content/uploads/CSSF-guide-for-submission-of-RoI.pdf | — |
 | The NIS 2 Act | ILR | https://www.ilr.lu/en/sectors/niss/nis-2/ | — |
 | Règlement ILR/N26/10 | ILR | https://www.ilr.lu/cadre-legal/reglement-ilr-n26-10-du-26-octobre-2026/ | 26.10.2026 |
 | ILR présente la loi NIS 2 | gouvernement.lu | https://gouvernement.lu/fr/actualites/toutes_actualites/communiques/2026/07-juillet/06-cybersecurite-nis-2.html | 06.07.2026 |

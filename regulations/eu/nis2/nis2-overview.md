@@ -34,7 +34,7 @@ EU directive requiring essential and important entities in critical sectors to t
   - (i) human-resources security, access control and asset management
   - (j) MFA or continuous authentication, secured voice/video/text and emergency communications, where appropriate
 - **Art. 21(3)–(4):** consider supplier-specific vulnerabilities; take corrective measures when gaps are found.
-- **Art. 23 — significant incidents:** **early warning within 24 h** of awareness, **incident notification within 72 h**, then the follow-on reports (final report — see open points), to the CSIRT or competent authority.
+- **Art. 23 — significant incidents:** **early warning within 24 h** of awareness, **incident notification within 72 h**, an intermediate report on request, and a **final report not later than one month after the incident notification** (Art. 23(4)(d)); if the incident is still ongoing then, a progress report and a final report within one month of handling it (Art. 23(4)(e)). Reports go to the CSIRT or competent authority.
 - **Art. 27 — registration** of specified digital entity types (due 17 January 2025), forwarded to ENISA.
 - **Implementing Regulation (EU) 2024/2690** (17 October 2024): technical and methodological requirements for DNS, TLD, cloud, data-centre, CDN, managed service and managed security service providers, online marketplaces, search engines, social networks and trust services. **ENISA Technical Implementation Guidance** (June 2025, v1.0) supports it but is not binding.
 - **Art. 4 — sector-specific Union acts:** where such an act imposes at least equivalent obligations, the matching NIS2 provisions (including Chapter VII supervision and enforcement) do not apply.
@@ -62,7 +62,6 @@ EU directive requiring essential and important entities in critical sectors to t
 
 ## Open points
 - Medium-sized enterprise ceilings: read Recommendation 2003/361/EC before any scope decision.
-- Exact wording/timing of the Art. 23(4) final report (commonly one month): confirm in the official HTML before citing in a filing.
 
 ## Vocabulary
 - **Essential / important entity**: the two NIS2 categories; essential entities face stricter, proactive supervision.
