@@ -61,6 +61,7 @@ Five pillars (Art. 1):
 - Corrigenda to the 27 December 2022 OJ text: not checked.
 
 ## Related
+- [ECB cloud guide and SSM ICT priorities](../ecb-ssm/README.md)
 - `mappings/incident-reporting-dora-nis2-gdpr-ai-act.md`
 - `mappings/dora-iso-27001-crosswalk.md`
 - `regulations/eu/dora/dora-register-of-information.md`

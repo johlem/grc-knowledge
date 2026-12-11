@@ -159,6 +159,24 @@ This file replaces `OPEN-QUESTIONS.md`.
 | AI-24 | Profiling blocks the filter: recruiter-deviation tool evaluating recruiters' personal characteristics; customs consignment risk is not profiling | ✅ (draft) | General part para. 109–112 and examples | 2026-12-11 | Claude | ai-act-overview |
 | AI-20 | Art. 6(3) examples: factual chatbot, summaries, translation, speech-to-text with human review → filter; personalised legal-answer chatbot and decisive fraud flagging → high-risk | ✅ (draft) | AI Act Service Desk "Essential Services" print (11.12.2026), stored | 2026-12-11 | Claude (found by Johnny) | ai-act-overview, worksheet |
 
+### ECB Banking Supervision (SSM)
+
+| ID | Claim | Status | Evidence | Checked | By | Notes using it |
+|---|---|---|---|---|---|---|
+| ECB-01 | Priority 2 in 2026-28 and 2027-29 is operational resilience and ICT; DORA implementation, esp. ICT third-party risk and incident response | ✅ | Priorities 2026-28 §2.3; 2027-29 §2.3 — `texts/ecb/` | 2026-12-11 | Claude | ssm-priorities |
+| ECB-02 | 2025 SREP: operational and ICT risk worst average scores; recurring weaknesses in cyber strategies, cyber-incident management, TPRM | ✅ | Priorities 2026-28 p. 11 | 2026-12-11 | Claude | ssm-priorities |
+| ECB-03 | 2026-28 work programme: follow-up of material shortcomings, two OSI campaigns (cyber, TPRM) targeting more vulnerable banks, TLPT, ICT change-management review, cloud-dependency deep dive | ✅ | Priorities 2026-28 pp. 11–12 | 2026-12-11 | Claude | ssm-priorities |
+| ECB-04 | CTPP oversight launched January 2026; complements, does not substitute, banks' TPRM | ✅ | Priorities 2026-28 p. 12 | 2026-12-11 | Claude | ssm-priorities |
+| ECB-05 | 2027-29: priorities broadly similar; 2026 SREP deficiencies in cyber practices, basic cyber hygiene, TPRM; non-EU cloud concentration, low substitutability, weak exit and migration | ✅ | Priorities 2027-29 pp. 2, 11–12 | 2026-12-11 | Claude | ssm-priorities |
+| ECB-06 | 2027-29 activities: system-wide ICT remediation (refocusing exercise), cyber OSI continued and TPRM OSI extended, TLPT, change-management extension, cloud-dependency review, PQC survey, frontier-AI action plans after Dear CEO letter with ESRB warning, Lead Overseer risks passed to banks | ✅ | Priorities 2027-29 pp. 12–14 | 2026-12-11 | Claude | ssm-priorities |
+| ECB-07 | Outsourcing Register 2024 (ref. 31.12.2023, 3rd year): ~82% of critical external contracts difficult/impossible to substitute (~80% before), ~95% of those hard to reintegrate; ~50% of budget to top 30; 26.6% of critical external ICT services from non-EU/EEA (21.8%) | 🟡 | ECB 2024 Outsourcing Register horizontal analysis, pp. 2, 13, 16, 17, 20 — read word-for-word, not stored (no reuse statement) | 2026-12-11 | Claude | ssm-priorities |
+| ECB-08 | Average ICT outsourcing spend ~€83.9m and cloud spend ~€50.2m → ~€57m per SI | 🟡 | Not in the horizontal analysis text; Supervision Newsletter 19.2.2025 (not stored) | 2026-12-11 | research (Johnny) | ssm-priorities |
+| ECB-09 | Cloud guide: not legally binding, no rules beyond DORA; addressed to directly supervised institutions; proportionality per DORA Art. 4; same expectations where a non-CSP provider relies on cloud for critical or important functions | ✅ | Cloud guide §1.1–1.2 — `texts/ecb/ecb-guide-cloud-outsourcing-2025/` | 2026-12-11 | Claude | ecb-cloud-guide |
+| ECB-10 | Cloud guide good practices: abrupt CSP discontinuation must not exceed max tolerable downtime/data loss; don't rely only on DR certifications; exit plan before go-live, independently verified; unique keys; data-location country list; independent monitoring tools; joint audits | ✅ | Cloud guide §2.2–2.5 | 2026-12-11 | Claude | ecb-cloud-guide |
+| ECB-11 | Publication dates: priorities 18.11.2025 and 19.11.2026; cloud guide final 16.7.2025 (696 comments, 26 respondents) | 🟡 | ECB website (not in PDFs) | 2026-12-11 | research (Johnny) | ssm-priorities, ecb-cloud-guide |
+| ECB-12 | 2024 cyber resilience stress test: 109 banks, 28 enhanced, recovery scenario, results 26.7.2024 | 🟡 | ECB press releases (not stored) | 2026-12-11 | research (Johnny) | ssm-priorities |
+| ECB-13 | Elderson interview 10.12.2026: ICT second-largest category of outstanding measures; almost half of banks insufficient DORA progress | 🟠 | Interview (not stored) | 2026-12-11 | research (Johnny) | ssm-priorities |
+
 ### Standards and guidance
 
 | ID | Claim | Status | Evidence | Checked | By | Notes using it |

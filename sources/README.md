@@ -19,6 +19,13 @@ Store links here rather than copies of copyrighted documents (ISO standards are 
 | DORA RoI dry-run workshop presentation | EBA | https://www.eba.europa.eu/sites/default/files/2024-06/ad13f433-ebe4-46db-9258-d7a144578592/Presentation%20-%20DORA%20RoI%20reporting%20Dry%20Run%20exercise%20workshop%20on%20the%20tools.pdf | June 2024 |
 | DORA incident reporting — operational instructions (RTS 2025/301) | EIOPA | https://www.eiopa.europa.eu/document/download/c008472b-9d24-4629-81e9-aedffc62a2c9_en?filename=DORA%20Incident%20Reporting%20-%20Operational%20Instructions.pdf | 16.09.2026 |
 
+## EU — ECB Banking Supervision (SSM)
+- SSM supervisory priorities 2026-28 — `texts/ecb/ssm-supervisory-priorities-2026-28/` — https://www.bankingsupervision.europa.eu/framework/priorities/pdf/ssm.supervisory_priorities202511.en.pdf
+- SSM supervisory priorities 2027-29 — `texts/ecb/ssm-supervisory-priorities-2027-29/` — https://www.bankingsupervision.europa.eu/ecb/pub/pdf/ssm.supervisory_priorities202611.en.pdf
+- ECB Guide on outsourcing cloud services to CSPs (2025) — `texts/ecb/ecb-guide-cloud-outsourcing-2025/` — https://www.bankingsupervision.europa.eu/ecb/pub/pdf/ssm.supervisory_guides202507.en.pdf
+- 2024 Outsourcing Register horizontal analysis (not stored) — https://www.bankingsupervision.europa.eu/ecb/pub/pdf/ssm.outsourcing_horizontal_analysis_202502~c54626829c.en.pdf
+- Supervision Newsletter, Outsourcing trends, 19.2.2025 (not stored) — https://www.bankingsupervision.europa.eu/press/supervisory-newsletters/newsletter/2025/html/ssm.nl250219_2.en.html
+
 ## EU — NIS2
 | Text | Publisher | Link | Version / date used |
 |---|---|---|---|

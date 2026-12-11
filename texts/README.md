@@ -59,3 +59,6 @@ To add a text, append a `name|CELEX` line to the list in the script.
 - Keep each text in its own folder with its `SOURCE.md`.
 - When a consolidated version changes, add it as a new file and keep the date in the name.
 - The Official Journal is the only authentic version; these copies are for reference.
+
+## ECB
+`texts/ecb/` holds ECB supervisory documents whose printed terms allow educational, non-commercial reproduction. See [`ecb/LICENSE.md`](ecb/LICENSE.md).

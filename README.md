@@ -8,14 +8,14 @@ Companion repos: `blueteam-knowledge` · `redteam-knowledge`.
 
 | Folder | Content |
 |---|---|
-| [`regulations/eu/`](regulations/eu/) | EU regulations and directives: DORA, NIS2, GDPR, AI Act, Cyber Resilience Act, eIDAS 2, Data Act, PSD2/PSD3, EBA ICT guidelines |
+| [`regulations/eu/`](regulations/eu/) | EU regulations and directives: DORA, NIS2, GDPR, AI Act, Cyber Resilience Act, eIDAS 2, Data Act, PSD2/PSD3, EBA ICT guidelines, ECB Banking Supervision (SSM priorities, cloud guide) |
 | [`regulations/luxembourg/`](regulations/luxembourg/) | Luxembourg: CSSF circulars and national laws |
 | [`standards/`](standards/) | Standards and frameworks: ISO 27001/27002, ISO 22301, ISO 42001, NIST |
 | [`mappings/`](mappings/) | Cross-references between texts (e.g. DORA ↔ ISO 27001 controls) |
 | [`checklists/`](checklists/) | Audit and inspection checklists (evidence to show, questions asked) |
 | [`templates/`](templates/) | Note template and reusable GRC templates (e.g. AI system classification worksheet) |
 | [`sources/`](sources/) | Index of official sources and reference documents |
-| [`texts/`](texts/) | Full official texts that may be redistributed (EU law from EUR-Lex, Luxembourg law from Legilux) |
+| [`texts/`](texts/) | Full official texts that may be redistributed (EU law from EUR-Lex, Luxembourg law from Legilux, ECB supervisory documents) |
 | [`scripts/`](scripts/) | Helper scripts (e.g. download EU texts) |
 | [`GLOSSARY.md`](GLOSSARY.md) | GRC and legal vocabulary |
 | [`VERIFICATION.md`](VERIFICATION.md) | Claims register: what was checked against official texts, open items, corrections log |
@@ -56,5 +56,6 @@ Personal study notes. Not legal advice. Always check the official, current text.
 | [`scripts/`](scripts/) | [MIT](scripts/LICENSE) |
 | [`texts/eu/`](texts/eu/) | © European Union, EUR-Lex reuse terms — see [`texts/eu/LICENSE.md`](texts/eu/LICENSE.md) |
 | [`texts/lu/`](texts/lu/) | Official Luxembourg legislation (Legilux) — see [`texts/lu/LICENSE.md`](texts/lu/LICENSE.md) |
+| [`texts/ecb/`](texts/ecb/) | © ECB — educational, non-commercial reproduction with source acknowledged — see [`texts/ecb/LICENSE.md`](texts/ecb/LICENSE.md) |
 
 ISO/IEC standards are not included: they are copyrighted and must be bought from ISO.
