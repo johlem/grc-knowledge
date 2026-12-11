@@ -5,7 +5,7 @@ jurisdiction: EU, Luxembourg
 source: DORA Art. 26–27, 46 (texts/eu/dora/) ; Delegated Regulation (EU) 2025/1190 — texts/eu/dora-rts-tlpt-2025-1190/ ; TIBER-LU Implementation Document (20.06.2025) — https://www.cssf.lu/wp-content/uploads/TIBER-LU_Implementation_Guide.pdf ; CSSF page "ICT and cyber risk – for DORA entities"
 version: DORA Art. 26, RTS 2025/1190 and TIBER-LU Implementation Document (20.06.2025) checked word-for-word 2026-12-11
 last_reviewed: 2026-12-11
-verification: verified   # verified | partial | unverified — see VERIFICATION.md
+verification: partial   # verified | partial | unverified — see VERIFICATION.md
 tags: [dora, tlpt, tiber-lu, tiber-eu, red-team, cssf, bcl, rts-2025-1190]
 ---
 
