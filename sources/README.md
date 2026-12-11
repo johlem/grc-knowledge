@@ -36,6 +36,19 @@ Store links here rather than copies of copyrighted documents (ISO standards are 
 | AI Act Article 73 | AI Act Service Desk | https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-73 | — |
 | AI Act implementation timeline | AI Act Service Desk | https://ai-act-service-desk.ec.europa.eu/en/ai-act/timeline/timeline-implementation-eu-ai-act | — |
 
+## EU — other
+| Text | Publisher | Link | Version / date used |
+|---|---|---|---|
+| Commission Implementing Decision (EU) 2026/2274 (EN 18286 citation) | EUR-Lex | https://eur-lex.europa.eu/eli/dec_impl/2026/2274/oj | OJ 14.10.2026 |
+| AI Act Art. 6 and Art. 27 | AI Act Service Desk | https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-6 | — |
+| EBA amends ICT guidelines (EBA/GL/2025/02) | EBA | https://www.eba.europa.eu/publications-and-media/press-releases/eba-amends-its-guidelines-ict-and-security-risk-management-measures-context-dora-application | 11.02.2025 |
+| Guidelines on ICT and security risk management | EBA | https://www.eba.europa.eu/activities/single-rulebook/regulatory-activities/internal-governance/guidelines-ict-and-security-risk-management | — |
+| Regulation (EU) 2024/1183 (eIDAS 2) | EUR-Lex | https://eur-lex.europa.eu/eli/reg/2024/1183/oj | 11.04.2024 |
+| Implementing Regulation (EU) 2024/2979 (wallet integrity) | EUR-Lex | https://eur-lex.europa.eu/eli/reg_impl/2024/2979/oj | 28.11.2024 |
+| Implementing Regulation (EU) 2025/848 (relying-party registration) | EUR-Lex | https://eur-lex.europa.eu/eli/reg_impl/2025/848/oj/eng | 06.05.2025 |
+| Regulation (EU) 2023/2854 (Data Act) | EUR-Lex | https://eur-lex.europa.eu/eli/reg/2023/2854/oj/eng | 13.12.2023 |
+| Delegated Regulation (EU) 2018/389 (PSD2 SCA RTS) | EUR-Lex | https://eur-lex.europa.eu/eli/reg_del/2018/389/oj/eng | 27.11.2017 |
+
 ## Luxembourg
 | Text | Publisher | Link | Version / date used |
 |---|---|---|---|
@@ -45,6 +58,8 @@ Store links here rather than copies of copyrighted documents (ISO standards are 
 | Circular CSSF 25/893 (major ICT-incident reporting) | CSSF | https://www.cssf.lu/wp-content/uploads/cssf25_893eng.pdf | — |
 | DORA RoI submission timeframe 2026 | CSSF | https://www.cssf.lu/en/2026/02/dora-submission-timeframe-for-register-of-information-edesk-portal-open-as-of-11-february-2026/ | Feb 2026 |
 | Guide for submission of the RoI | CSSF | https://www.cssf.lu/wp-content/uploads/CSSF-guide-for-submission-of-RoI.pdf | — |
+| Updates of CSSF circulars on ICT risk and ICT outsourcing (25/880, 25/881, 25/883) | CSSF | https://www.cssf.lu/en/2025/04/updates-of-several-cssf-circulars-related-to-ict-risk-management-and-use-of-ict-third-parties-ict-outsourcing/ | 09.04.2025 |
+| SCA RTS page | CSSF | https://www.cssf.lu/en/Document/regulatory-technical-standards-for-strong-customer-authentication-and-common-and-secure-open-standards-of-communication/ | — |
 | The NIS 2 Act | ILR | https://www.ilr.lu/en/sectors/niss/nis-2/ | — |
 | Règlement ILR/N26/10 | ILR | https://www.ilr.lu/cadre-legal/reglement-ilr-n26-10-du-26-octobre-2026/ | 26.10.2026 |
 | ILR présente la loi NIS 2 | gouvernement.lu | https://gouvernement.lu/fr/actualites/toutes_actualites/communiques/2026/07-juillet/06-cybersecurite-nis-2.html | 06.07.2026 |
@@ -53,5 +68,7 @@ Store links here rather than copies of copyrighted documents (ISO standards are 
 | Text | Publisher | Link | Version / date used |
 |---|---|---|---|
 | ISO/IEC 27001:2022 catalogue entry | ISO | https://www.iso.org/standard/27001 | Edition 3, Oct 2022 |
+| ISO/IEC 42001:2023 catalogue entry | ISO | https://www.iso.org/standard/42001 | Edition 1, Dec 2023 |
+| ISO 22301:2019 catalogue entry | ISO | https://www.iso.org/standard/75106.html | 2019 |
 | ISO/IEC 27000 family | ISO | https://www.iso.org/standard/iso-iec-27000-family | — |
 | NIST AI 100-1, AI RMF 1.0 | NIST | https://www.nist.gov/publications/artificial-intelligence-risk-management-framework-ai-rmf-10 | 26.01.2023 |

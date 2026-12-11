@@ -28,3 +28,14 @@ GRC and legal vocabulary used across the notes. Keep entries short; add the sour
 | **FRIA** | Fundamental-rights impact assessment required of certain deployers (AI Act Art. 27). |
 | **GPAI model** | General-purpose AI model, e.g. a large language model (AI Act Chapter V). |
 | **CELEX** | Unique document number used by EUR-Lex (e.g. 32022R2554 for DORA). |
+| **AIMS** | AI management system (ISO/IEC 42001). |
+| **Harmonised standard** | European standard cited in the Official Journal that gives a presumption of conformity with an EU law (e.g. EN 18286 for the AI Act provider QMS). |
+| **PCA / BCP** | Plan de continuité d'activité / business continuity plan. |
+| **PRA / DRP** | Plan de reprise d'activité / disaster recovery plan. |
+| **BIA** | Business impact analysis. |
+| **RTO / RPO** | Recovery time objective / recovery point objective. |
+| **SCA** | Strong customer authentication (PSD2 Art. 97, RTS 2018/389). |
+| **Dynamic linking** | SCA code tied to the specific amount and payee of a remote payment. |
+| **EUDI Wallet** | European Digital Identity Wallet (eIDAS 2). |
+| **Relying party** | A service that relies on a wallet for identification or attributes. |
+| **Switching (Data Act)** | Moving from one cloud/data-processing provider to another or to on-premises. |

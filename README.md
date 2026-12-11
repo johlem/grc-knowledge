@@ -8,12 +8,12 @@ Companion repos: `blueteam-knowledge` · `redteam-knowledge`.
 
 | Folder | Content |
 |---|---|
-| [`regulations/eu/`](regulations/eu/) | EU regulations and directives: DORA, NIS2, GDPR, AI Act, Cyber Resilience Act |
+| [`regulations/eu/`](regulations/eu/) | EU regulations and directives: DORA, NIS2, GDPR, AI Act, Cyber Resilience Act, eIDAS 2, Data Act, PSD2/PSD3, EBA ICT guidelines |
 | [`regulations/luxembourg/`](regulations/luxembourg/) | Luxembourg: CSSF circulars and national laws |
 | [`standards/`](standards/) | Standards and frameworks: ISO 27001/27002, ISO 22301, ISO 42001, NIST |
 | [`mappings/`](mappings/) | Cross-references between texts (e.g. DORA ↔ ISO 27001 controls) |
 | [`checklists/`](checklists/) | Audit and inspection checklists (evidence to show, questions asked) |
-| [`templates/`](templates/) | Note template and reusable GRC templates |
+| [`templates/`](templates/) | Note template and reusable GRC templates (e.g. AI system classification worksheet) |
 | [`sources/`](sources/) | Index of official sources and reference documents |
 | [`texts/`](texts/) | Full official texts that may be redistributed (EU law from EUR-Lex) |
 | [`scripts/`](scripts/) | Helper scripts (e.g. download EU texts) |
