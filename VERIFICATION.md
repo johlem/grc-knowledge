@@ -187,6 +187,15 @@ This file replaces `OPEN-QUESTIONS.md`.
 | ECB-12 | 2024 cyber resilience stress test: launched Jan 2024, 109 banks, 28 enhanced (actual IT recovery test, on-site visits), all preventive measures fail and core databases damaged, results 26.7.2024 | 🟡 | ECB press release 26.7.2024 — read, not stored | 2026-12-11 | Claude (sources found by Johnny) | ssm-priorities |
 | ECB-13 | Elderson interview 10.12.2026: ICT second-largest category of outstanding measures; almost half of banks insufficient DORA progress | 🟠 | Interview (not stored) | 2026-12-11 | research (Johnny) | ssm-priorities |
 
+### Tools (third-party)
+
+| ID | Claim | Status | Evidence | Checked | By | Notes using it |
+|---|---|---|---|---|---|---|
+| TOOL-01 | CISO Assistant community code AGPLv3; `enterprise/` and ghcr.io/intuitem/ binaries under intuitem Commercial Licence; README lists DORA RoI, DORA incident reporting, GDPR processings, and ISO 27001 / NIS2 / GDPR / DORA libraries | ✅ | Repo LICENSE.md and README (commit of 2026-12-11) | 2026-12-11 | Claude | tools |
+| TOOL-02 | cairn AGPLv3; OpenGRC Elastic License 2.0; dora-roi-validator MIT; DORA-Audit-Mapper MIT, RoI ITS not loaded | ✅ | Repo licence files and READMEs | 2026-12-11 | Claude | tools |
+| TOOL-03 | dora-roi-validator runs 116 ESA data-quality checks on xBRL-CSV (README: DPM 1.6, RoI 2026 cycle) | 🟡 | Project README (claims by the author, not tested) | 2026-12-11 | Claude | tools |
+| TOOL-04 | SimpleRisk open core with paid extras; eramba code accessible but not open source; lesleyxyz repo = 2024 dry-run Excel; grcskills / grc-os are prompt packs | 🟠 | Research only | 2026-12-11 | research (Johnny) | tools |
+
 ### Standards and guidance
 
 | ID | Claim | Status | Evidence | Checked | By | Notes using it |

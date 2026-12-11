@@ -14,6 +14,7 @@ Companion repos: `blueteam-knowledge` · `redteam-knowledge`.
 | [`mappings/`](mappings/) | Cross-references between texts (e.g. DORA ↔ ISO 27001 controls) |
 | [`checklists/`](checklists/) | Audit and inspection checklists (evidence to show, questions asked) |
 | [`templates/`](templates/) | Note template and reusable GRC templates (e.g. AI system classification worksheet) |
+| [`tools/`](tools/) | Third-party GRC software (open-source and source-available) with licences and limits |
 | [`sources/`](sources/) | Index of official sources and reference documents |
 | [`texts/`](texts/) | Full official texts that may be redistributed (EU law from EUR-Lex, Luxembourg law from Legilux, ECB supervisory documents) |
 | [`scripts/`](scripts/) | Helper scripts (e.g. download EU texts) |
