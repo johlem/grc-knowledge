@@ -6,4 +6,4 @@ Notes on: ISMS clauses, Annex A controls, Statement of Applicability, risk asses
 ISO texts are copyrighted: write notes in your own words, never commit the standard itself.
 
 ## Notes
-- _(none yet)_
+- [ISO/IEC 27001:2022 — what it is, and what it is not](iso-27001-overview.md)

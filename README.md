@@ -14,7 +14,12 @@ Companion repos: `blueteam-knowledge` · `redteam-knowledge`.
 | [`mappings/`](mappings/) | Cross-references between texts (e.g. DORA ↔ ISO 27001 controls) |
 | [`templates/`](templates/) | Note template and reusable GRC templates |
 | [`sources/`](sources/) | Index of official sources and reference documents |
+| [`texts/`](texts/) | Full official texts that may be redistributed (EU law from EUR-Lex) |
+| [`scripts/`](scripts/) | Helper scripts (e.g. download EU texts) |
 | [`GLOSSARY.md`](GLOSSARY.md) | GRC and legal vocabulary |
+| [`OPEN-QUESTIONS.md`](OPEN-QUESTIONS.md) | Points still to confirm from official sources |
+
+**Start here:** [How the instruments fit together for a Luxembourg bank](mappings/luxembourg-bank-regulatory-landscape.md)
 
 ## Conventions
 

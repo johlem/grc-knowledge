@@ -1,0 +1,78 @@
+---
+title: AI Act — overview, dates after the 2026 Digital Omnibus, and the bank angle
+domain: regulation
+jurisdiction: EU
+source: Regulation (EU) 2024/1689, consolidated 02024R1689-20260727 — https://eur-lex.europa.eu/eli/reg/2024/1689/2026-07-27/eng ; amended by Regulation (EU) 2026/1744 — https://eur-lex.europa.eu/eli/reg/2026/1744/oj/eng
+version: Consolidated text of 27 July 2026; read 2026-12-11
+last_reviewed: 2026-12-11
+tags: [ai-act, high-risk, provider, deployer, fria, digital-omnibus, credit-scoring]
+---
+
+# AI Act — Regulation (EU) 2024/1689
+
+## In one sentence
+Risk-based EU law on AI systems and general-purpose AI models; obligations depend on your **role** (provider, deployer…) and the **use case**, not on your sector.
+
+## Who it applies to
+- Providers, deployers, importers, distributors and other operators, **wherever established**, when the system is placed on the EU market, put into service in the EU, or its output is used in the EU (Art. 2–3).
+- A bank is in scope as a **provider** and/or **deployer**, not because it is a bank.
+- Entered into force **1 August 2024** (original OJ 12 July 2024). **Use the consolidated text** as amended by **Regulation (EU) 2026/1744** (Digital Omnibus on AI, 8 July 2026, OJ 24 July 2026).
+
+## Application dates (amended Art. 113)
+
+| What | From |
+|---|---|
+| Chapters I–II (incl. prohibited practices, AI literacy) | 2 Feb 2025 |
+| Art. 5(1)(ba)–(bb) and Art. 5(1a)–(1b) (omnibus-added prohibitions) | **2 Dec 2026** |
+| Chapter III Section 4, Chapter V (GPAI), Chapter VII, Chapter XII, Art. 78 (except Art. 101) | 2 Aug 2025 |
+| Chapter III Sections 1–3 (except Art. 6(5)) — high-risk under Art. 6(2) / **Annex III** | **2 Dec 2027** |
+| Chapter III Sections 1–3 — high-risk under Art. 6(1) / **Annex I** | **2 Aug 2028** |
+| High-risk systems intended for public authorities (Art. 111) | 2 Aug 2030 |
+
+The general date is still stated as 2 August 2026, but the original high-risk timetable (2 Aug 2026 / 2 Aug 2027) is **superseded** on the points above.
+
+## Key requirements
+- **Art. 5** — prohibited practices.
+- **Art. 6** — high-risk: safety component under Annex I legislation, or an Annex III use case not caught by the Art. 6(3) derogation. Banking/insurance use cases (creditworthiness, life/health insurance pricing) sit in **Annex III**.
+- **High-risk provider duties:** risk-management system across the lifecycle (Art. 9); data governance (Art. 10); technical documentation, Annex IV (Art. 11); logging (Art. 12); transparency and instructions for use (Art. 13); human oversight (Art. 14); accuracy, robustness, cybersecurity (Art. 15); QMS (Art. 17); keep documentation **10 years** (Art. 18); conformity assessment before placing on the market (Art. 43); EU database registration where Art. 49 requires.
+- **Deployer duties (Art. 26):** follow instructions, assign human oversight, control input data, monitor.
+- **Art. 27 — fundamental-rights impact assessment (FRIA)** before deployment for certain deployers, including those of Annex III points 5(b)–(c) systems — the banking/insurance hook (recital 96).
+- **Art. 73** — serious-incident reporting by providers: generally **15 days**, **2 days** in specified widespread cases.
+- **Chapter V (Art. 51–55)** — GPAI models, extra duties for systemic-risk models.
+
+## What an auditor / regulator expects
+- A written **role and risk classification** (prohibited / high-risk / transparency-only / GPAI), with any Art. 6(3) derogation reasoned.
+- High-risk provider: risk-management file, data-governance records, Annex IV documentation, logs, instructions for use, oversight design, QMS, conformity-assessment decision, EU database registration, 10-year retention.
+- Bank as deployer: provider instructions, oversight assignment, input-data controls, monitoring records, FRIA before use where Art. 27 applies.
+- Serious-incident criteria and a reporting clock.
+
+## Practice (Luxembourg bank)
+- An **in-house credit-scoring model** for consumer credit is the classic Annex III case: the bank is **provider and deployer**; Chapter III Sections 1–3 duties apply from **2 December 2027**. Prohibited practices already apply.
+- A **vendor scorecard** the bank only deploys still triggers deployer duties, and Art. 27 if the annex point matches.
+- DORA still governs the ICT platform the model runs on; the AI Act governs the model itself.
+
+## Pitfalls
+- Citing the 12 July 2024 OJ dates for high-risk duties — the omnibus moved them.
+- "We use AI" is not a compliance status: classification is per role and use case.
+- Systems already on the market are not frozen unless Art. 111 conditions hold; a significant change brings the rules forward.
+- The omnibus amended more than dates.
+
+## Open points
+- Exact Annex III point numbers for credit and insurance after Regulation 2026/1744: confirm in the consolidated annex.
+- GPAI transition for models placed before 2 Aug 2025 (Art. 111(3) original: until 2 Aug 2027): re-check in the consolidated text.
+- Luxembourg national market-surveillance authority: not identified.
+
+## Vocabulary
+- **Provider**: develops an AI system (or has it developed) and places it on the market under its own name.
+- **Deployer**: uses an AI system under its authority in a professional context.
+- **Operator**: umbrella term for provider, deployer, importer, distributor, etc.
+- **Intended purpose**: the use the provider designed the system for.
+- **High-risk AI system**: a system under Art. 6 (Annex I or Annex III) subject to Chapter III.
+- **Annex I / Annex III**: Annex I lists product-safety legislation; Annex III lists high-risk use cases.
+- **GPAI model**: general-purpose AI model (e.g. a large language model).
+- **Systemic risk**: GPAI models with high-impact capabilities, with extra duties.
+- **Conformity assessment**: procedure showing a high-risk system meets the requirements before market placement.
+- **QMS**: quality management system.
+- **FRIA**: fundamental-rights impact assessment (Art. 27).
+- **Serious incident**: an incident causing death, serious harm, serious disruption of critical infrastructure, or breach of fundamental rights.
+- **Digital Omnibus on AI**: Regulation (EU) 2026/1744, which amended the AI Act.

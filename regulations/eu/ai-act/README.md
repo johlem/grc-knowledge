@@ -5,4 +5,4 @@ EU regulation on artificial intelligence, with a risk-based approach (prohibited
 See also `standards/iso-42001/` for the AI management system standard.
 
 ## Notes
-- _(none yet)_
+- [AI Act — overview, dates after the 2026 Digital Omnibus, and the bank angle](ai-act-overview.md)

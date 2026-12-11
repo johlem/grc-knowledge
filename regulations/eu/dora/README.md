@@ -5,4 +5,4 @@ EU regulation on ICT risk and digital operational resilience in the financial se
 Notes on: ICT risk management, incident reporting, resilience testing (incl. TLPT), third-party risk, information sharing, related RTS/ITS.
 
 ## Notes
-- _(none yet)_
+- [DORA — overview for a Luxembourg bank](dora-overview.md)

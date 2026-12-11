@@ -3,6 +3,47 @@
 Index of official texts and reference documents used in the notes.
 Store links here rather than copies of copyrighted documents (ISO standards are paid and must not be committed).
 
+## EU — DORA
 | Text | Publisher | Link | Version / date used |
 |---|---|---|---|
-| | | | |
+| Regulation (EU) 2022/2554 (DORA) | EUR-Lex | https://eur-lex.europa.eu/eli/reg/2022/2554/oj/eng | OJ L 333, 27.12.2022; read 2026-12-11 |
+| Delegated Regulation (EU) 2024/1774 (ICT risk RTS) | EUR-Lex | https://eur-lex.europa.eu/eli/reg_del/2024/1774/oj/eng | OJ 25.06.2024 |
+| RTS on ICT risk management framework | EBA | https://www.eba.europa.eu/activities/single-rulebook/regulatory-activities/operational-resilience/regulatory-technical-standards-ict-risk-management-framework-and-simplified-ict-risk-management | — |
+| DORA level 2 acts | EIOPA | https://www.eiopa.europa.eu/digital-operational-resilience-act-dora_en | — |
+| DORA oversight | EIOPA | https://www.eiopa.europa.eu/digital-operational-resilience-act-dora/dora-oversight_en | — |
+| DORA incident reporting — operational instructions (RTS 2025/301) | EIOPA | https://www.eiopa.europa.eu/document/download/c008472b-9d24-4629-81e9-aedffc62a2c9_en?filename=DORA%20Incident%20Reporting%20-%20Operational%20Instructions.pdf | 16.09.2026 |
+
+## EU — NIS2
+| Text | Publisher | Link | Version / date used |
+|---|---|---|---|
+| Directive (EU) 2022/2555 (NIS2) | EUR-Lex | https://eur-lex.europa.eu/eli/dir/2022/2555/oj/eng | OJ L 333, 27.12.2022 |
+| NIS2 summary | EUR-Lex | https://eur-lex.europa.eu/EN/legal-content/summary/cybersecurity-of-network-and-information-systems.html | — |
+| NIS2 policy page | European Commission | https://digital-strategy.ec.europa.eu/en/policies/nis2-directive | — |
+| Implementing Regulation (EU) 2024/2690 | EUR-Lex | https://eur-lex.europa.eu/eli/reg_impl/2024/2690/oj/eng | 17.10.2024 |
+| NIS2 Technical Implementation Guidance | ENISA | https://www.enisa.europa.eu/publications/nis2-technical-implementation-guidance | v1.0, June 2025 |
+| Mapping table (2024/2690 ↔ ISO 27001, NIST CSF 2.0, ETSI, CEN) | ENISA | https://www.enisa.europa.eu/sites/default/files/2025-09/ENISA_Technical_Implementation_Guidance_Mapping_table_version_1.2.xlsx | v1.2, Sept 2025 |
+
+## EU — AI Act
+| Text | Publisher | Link | Version / date used |
+|---|---|---|---|
+| Regulation (EU) 2024/1689 (original) | EUR-Lex | https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng | OJ 12.07.2024 |
+| AI Act consolidated 02024R1689-20260727 | EUR-Lex | https://eur-lex.europa.eu/eli/reg/2024/1689/2026-07-27/eng | 27.07.2026 |
+| Regulation (EU) 2026/1744 (Digital Omnibus on AI) | EUR-Lex | https://eur-lex.europa.eu/eli/reg/2026/1744/oj/eng | OJ 24.07.2026 |
+| AI Act implementation timeline | AI Act Service Desk | https://ai-act-service-desk.ec.europa.eu/en/ai-act/timeline/timeline-implementation-eu-ai-act | — |
+
+## Luxembourg
+| Text | Publisher | Link | Version / date used |
+|---|---|---|---|
+| Loi du 5 mai 2026 (NIS2), Mémorial A n° 225 | Legilux | https://legilux.public.lu/eli/etat/leg/loi/2026/05/05/a225/jo | published 06.05.2026 |
+| Loi du 5 mai 2026 | CSSF | https://www.cssf.lu/fr/Document/loi-du-5-mai-2026/ | — |
+| DORA and third-country branches (Circulars 25/882, 25/892, 25/893, 26/915) | CSSF | https://www.cssf.lu/en/2026/08/application-of-the-digital-operational-resilience-act-dora-to-third-country-branches-in-luxembourg/ | 27.08.2026 |
+| The NIS 2 Act | ILR | https://www.ilr.lu/en/sectors/niss/nis-2/ | — |
+| Règlement ILR/N26/10 | ILR | https://www.ilr.lu/cadre-legal/reglement-ilr-n26-10-du-26-octobre-2026/ | 26.10.2026 |
+| ILR présente la loi NIS 2 | gouvernement.lu | https://gouvernement.lu/fr/actualites/toutes_actualites/communiques/2026/07-juillet/06-cybersecurite-nis-2.html | 06.07.2026 |
+
+## Standards
+| Text | Publisher | Link | Version / date used |
+|---|---|---|---|
+| ISO/IEC 27001:2022 catalogue entry | ISO | https://www.iso.org/standard/27001 | Edition 3, Oct 2022 |
+| ISO/IEC 27000 family | ISO | https://www.iso.org/standard/iso-iec-27000-family | — |
+| NIST AI 100-1, AI RMF 1.0 | NIST | https://www.nist.gov/publications/artificial-intelligence-risk-management-framework-ai-rmf-10 | 26.01.2023 |
