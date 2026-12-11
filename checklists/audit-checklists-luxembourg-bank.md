@@ -43,7 +43,7 @@ For each regime: the evidence to show and the questions an inspector or auditor 
 ## NIS2
 
 **Show:**
-- [ ] **Scope memo first**: DORA is the sectoral regime (NIS2 Art. 4); the Law of 5 May 2026 makes the CSSF the authority for banking
+- [ ] **Scope memo first**: DORA is the sectoral regime (NIS2 Art. 4, transposed by **Art. 1(8)** of the Law of 5 May 2026 — not Art. 1(5)); the same law makes the CSSF the authority for banking
 - If a residual NIS2 duty remains:
 - [ ] Management-body approval, oversight, training (Art. 20)
 - [ ] Measures mapped to Art. 21(2)(a)–(j)

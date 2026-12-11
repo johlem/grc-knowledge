@@ -28,7 +28,7 @@ One outage at a Luxembourg bank can start up to four separate reporting clocks; 
 
 ## How a bank should run the clocks
 - **DORA is the operating clock.** 2025/301 Art. 5 sets the 4 h / 24 h / 72 h / one-month cascade; Circular CSSF 25/893 points banks to it and to eDesk. The 72 h run from **submission of the initial notification**, not from awareness. The month runs from the **intermediate report**, not from the incident.
-- **NIS2 is a different cascade**: 24 h and 72 h both from awareness; final report one month after the 72 h notification. For a bank, **do not file a second ICT report to the ILR**: NIS2 Art. 4 disapplies NIS2 reporting where DORA is equivalent, and the Law of 5 May 2026 makes the CSSF the authority for banking. Confirm the national equivalence article covers the incident before dropping the NIS2 file.
+- **NIS2 is a different cascade**: 24 h and 72 h both from awareness; final report one month after the 72 h notification. For a bank, **do not file a second ICT report to the ILR**: NIS2 Art. 4 disapplies NIS2 reporting where DORA is equivalent, and the Law of 5 May 2026 makes the CSSF the authority for banking. The national equivalence rule is **Art. 1(8) of the Law of 5 May 2026** (it doesn't name DORA; DORA is the sectoral act that triggers it). Record that analysis in the scope memo.
 - **GDPR is independent** (RTS 2024/1772 recital 15 confirms it): if personal data is exposed or lost, the CNPD file is due within 72 h of awareness unless risk to individuals is unlikely.
 - **AI Act**: only if a **high-risk AI system** is involved and a **serious incident** is in play. A core-banking outage with no AI system is not an Art. 73 report. Art. 73 is in Chapter IX and applies from the general date, **2 August 2026** (consolidated Art. 113).
 
@@ -48,7 +48,6 @@ Separately: the DORA **client notice** where clients' financial interests are af
 - Forgetting that an incident not classified as **major** does not start the DORA clock — see `regulations/eu/dora/dora-major-incident-classification.md` (RTS 2024/1772).
 
 ## Open points
-- Exact Luxembourg article copying NIS2 Art. 4 for banks: not re-read in Mémorial A 225.
 - Luxembourg AI Act market-surveillance authority: not identified.
 - CNPD's current notification form: not opened.
 

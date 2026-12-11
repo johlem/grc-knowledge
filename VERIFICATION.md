@@ -65,7 +65,8 @@ This file replaces `OPEN-QUESTIONS.md`.
 |---|---|---|---|---|---|---|
 | LU-01 | NIS2 Law of 5 May 2026 (Mémorial A n° 225) in force 10 May 2026 | 🟡 | Legilux / ILR pages | — | — | nis2-law, nis2-overview |
 | LU-02 | CSSF (not ILR) is the NIS2 competent authority for banking and FMIs (Art. 3 of the law) | 🟡 | Legilux | — | — | nis2-law, landscape, incident-reporting |
-| LU-03 | Article of the law implementing NIS2 Art. 4 DORA equivalence | 🟠 | Secondary commentary only | — | — | nis2-law, incident-reporting |
+| LU-03 | Art. 1(8) of the Law of 5 May 2026 transposes NIS2 Art. 4: equivalent sectoral act (DORA) → law's provisions incl. Chapter 6 don't apply; equivalence via Art. 12(1)–(2) or Art. 14(1)–(6) | 🟡 | Verbatim text quoted from Mémorial A 225 by research; bill 8364 commission report (15.04.2026); PDF not yet stored | 2026-12-11 | research (Johnny) | nis2-law, landscape, incident-reporting, checklists |
+| LU-10 | Art. 1(5): law does not apply to entities excluded from DORA under DORA Art. 2(4) (scope exclusion, not lex specialis) | 🟡 | Research quoting Mémorial A 225 | 2026-12-11 | research (Johnny) | nis2-law |
 | LU-04 | CSSF NIS2 modalities for banks (registration, Art. 12 notification); national fines | 🟠 | Not found | — | — | nis2-law |
 | LU-05 | DORA incident reports via CSSF eDesk / S3 API; fallback ictrisksupervision@cssf.lu (Circular 25/893) | 🟡 | CSSF circular (not stored) | — | — | incident-reporting, checklists |
 | LU-06 | Circulars 25/882, 25/892, 25/893, 26/915 form the DORA layer; 20/750 and 22/806 realigned | 🟡 | CSSF communiqué 27.08.2026 | — | — | cssf-circulars, dora-overview |
@@ -144,7 +145,7 @@ This file replaces `OPEN-QUESTIONS.md`.
 |---|---|---|
 | 2 | Check NIS2 Art. 4 and Art. 21(2) word-for-word | NIS2-04, NIS2-05 |
 | 3 | Check 2024/1774 business-continuity articles | DORA-15 |
-| 4 | Read Mémorial A 225 for the NIS2 Art. 4 equivalence article | LU-03 |
+| 4 | Store the Mémorial A 225 PDF in `texts/lu/` (check Legilux reuse terms) and check Art. 1(5), 1(8), 3 word-for-word | LU-01, LU-02, LU-03, LU-10 |
 | 5 | Check Data Act Art. 30(5) export wording; check consolidated PSD2 for later amendments to Art. 95 | data-act, EU-09 |
 | 7 | Re-check PSD3/PSR status (monthly while pending) | EU-07 |
 

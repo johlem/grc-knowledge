@@ -56,6 +56,8 @@ Store links here rather than copies of copyrighted documents (ISO standards are 
 | Text | Publisher | Link | Version / date used |
 |---|---|---|---|
 | Loi du 5 mai 2026 (NIS2), Mémorial A n° 225 | Legilux | https://legilux.public.lu/eli/etat/leg/loi/2026/05/05/a225/jo | published 06.05.2026 |
+| Loi du 5 mai 2026 — PDF (pdfa) | Legilux | https://legilux.public.lu/filestore/eli/etat/leg/loi/2026/05/05/a225/jo/fr/pdfa/eli-etat-leg-loi-2026-05-05-a225-jo-fr-pdfa.pdf | Mémorial A n° 225 |
+| Bill 8364 — commission report | Chambre des Députés | https://wdocs-pub.chd.lu/docs/Dossiers_parlementaires/8364/20260415_RapportCommission.pdf | 15.04.2026 |
 | Loi du 5 mai 2026 | CSSF | https://www.cssf.lu/fr/Document/loi-du-5-mai-2026/ | — |
 | DORA and third-country branches (Circulars 25/882, 25/892, 25/893, 26/915) | CSSF | https://www.cssf.lu/en/2026/08/application-of-the-digital-operational-resilience-act-dora-to-third-country-branches-in-luxembourg/ | 27.08.2026 |
 | Circular CSSF 25/893 (major ICT-incident reporting) | CSSF | https://www.cssf.lu/wp-content/uploads/cssf25_893eng.pdf | — |

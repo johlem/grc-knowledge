@@ -25,7 +25,7 @@ For a Luxembourg credit institution, DORA is the main cyber/ICT law, NIS2 is lar
 | **NIST AI RMF 1.0** | Voluntary US framework | Optional method, e.g. to structure an AI Act Art. 9 risk process | None |
 
 ## Key interactions
-- **DORA ↔ NIS2.** NIS2 Article 4 (lex specialis): where a sector-specific Union act imposes at least equivalent cybersecurity risk-management and incident-notification duties, including supervision and enforcement, the matching NIS2 provisions do not apply. DORA is that act for a bank. A major ICT incident is a **DORA Art. 19 report to the CSSF**, not an ILR notification. Do not build a second incident regime.
+- **DORA ↔ NIS2.** NIS2 Article 4 (lex specialis), transposed in Luxembourg by **Art. 1(8) of the Law of 5 May 2026**: where a sector-specific Union act imposes at least equivalent cybersecurity risk-management and incident-notification duties, including supervision and enforcement, the matching NIS2 provisions do not apply. DORA is that act for a bank. A major ICT incident is a **DORA Art. 19 report to the CSSF**, not an ILR notification. Do not build a second incident regime.
 - **DORA ↔ AI Act.** They do not cancel each other: DORA governs the ICT platform a model runs on; the AI Act governs the model's risk, data, oversight and conformity.
 - **DORA ↔ ISO 27001.** An ISMS can serve as the management system under DORA Art. 5–16, but the CSSF still expects DORA artefacts (register of information, major-incident reports, TLPT if designated, Delegated Regulation 2024/1774 elements). A certificate is not a register of information, and its scope is often narrower than the legal entity.
 - **AI Act ↔ NIST AI RMF / ISO 42001.** Voluntary frameworks can organise the work but do not demonstrate AI Act conformity.
@@ -37,7 +37,6 @@ For a Luxembourg credit institution, DORA is the main cyber/ICT law, NIS2 is lar
 - AI Act high-risk dates were moved by the 2026 Digital Omnibus: don't use the 2024 OJ timetable.
 
 ## Open points
-- Exact article of the Law of 5 May 2026 implementing the NIS2 Art. 4 DORA equivalence: not verified.
 - Whether the CSSF has issued NIS2-law modalities for banks (registration, measures notification): not found.
 - Luxembourg AI Act market-surveillance authority: not identified.
 
