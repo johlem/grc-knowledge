@@ -1839,11 +1839,11 @@
   {
    "id": "EU-07",
    "section_id": "other-eu-texts",
-   "claim": "PSD3/PSR not adopted or published as of 11 Dec 2026; Parliament second-reading vote scheduled 15 Dec 2026 (Council position 29 Oct 2026; ECON 1 Dec 2026)",
+   "claim": "PSD3/PSR adopted: Parliament approved the Council first-reading position at second reading on 15 Dec 2026 (Council position 29 Oct 2026; ECON recommendations A10-0322/2026 and A10-0323/2026); signature and OJ publication pending as of 16 Dec 2026",
    "status": "official",
    "corrected": "no",
-   "evidence": "Parliament agenda and legislative train pages (not stored); **volatile — re-check after 15 Dec 2026**",
-   "checked": "2026-12-11",
+   "evidence": "Parliament press release 20261210IPR49330 and A10-0322/0323/2026 (not stored); **volatile — re-check on OJ publication**",
+   "checked": "2026-12-16",
    "by": "research (Johnny)",
    "used_in": "psd2",
    "status_label": "🟡"
@@ -1994,7 +1994,7 @@
   },
   {
    "priority": "7",
-   "action": "Re-check PSD3/PSR after the 15 Dec 2026 plenary vote, then on OJ publication: store the texts and verify EU-10, EU-11; add Instant Payments Regulation 2024/886 for EU-12",
+   "action": "Adopted 15 Dec 2026 (second reading); on OJ publication: store the PSR and PSD3 texts, verify EU-10, EU-11 and fix application dates; add Instant Payments Regulation 2024/886 for EU-12",
    "unlocks": "EU-07, EU-10 … EU-12"
   },
   {

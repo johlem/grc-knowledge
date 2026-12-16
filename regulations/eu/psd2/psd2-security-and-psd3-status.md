@@ -3,8 +3,8 @@ title: PSD2 security (Art. 95, 97, RTS 2018/389) and the status of PSD3 / PSR
 domain: regulation
 jurisdiction: EU, Luxembourg
 source: Directive (EU) 2015/2366 ; Delegated Regulation (EU) 2018/389 — https://eur-lex.europa.eu/eli/reg_del/2018/389/oj/eng ; CSSF page on the SCA RTS
-version: PSD2 Art. 95, 97 (original OJ text) and RTS 2018/389 Art. 4, 5, 9, 21 checked against texts/eu/ on 2026-12-11; PSD3/PSR status as of that date (secondary)
-last_reviewed: 2026-12-11
+version: PSD2 Art. 95, 97 (original OJ text) and RTS 2018/389 Art. 4, 5, 9, 21 checked against texts/eu/ on 2026-12-11; PSD3/PSR status as of 2026-12-16 (official press release + secondary)
+last_reviewed: 2026-12-16
 verification: partial   # verified | partial | unverified — see VERIFICATION.md
 tags: [psd2, sca, rts-2018-389, psd3, psr, payments, dynamic-linking, eidas2, dora]
 ---
@@ -12,7 +12,7 @@ tags: [psd2, sca, rts-2018-389, psd3, psr, payments, dynamic-linking, eidas2, do
 # PSD2 security, and PSD3 / PSR status
 
 ## In one sentence
-PSD2 (Directive (EU) 2015/2366) is still the payment-security rulebook; PSD3 and the Payment Services Regulation are **not yet law** (as of 11 Dec 2026).
+PSD2 (Directive (EU) 2015/2366) is still the payment-security rulebook; PSD3 and the Payment Services Regulation were **adopted by Parliament on 15 Dec 2026** but are **not yet published** in the Official Journal, so they do not apply yet (as of 16 Dec 2026).
 
 ## Who it applies to
 Payment service providers: credit institutions, payment and e-money institutions, AISPs, PISPs.
@@ -23,8 +23,8 @@ Payment service providers: credit institutions, payment and e-money institutions
 - **Delegated Regulation (EU) 2018/389** (27 Nov 2017): two or more **independent** elements (knowledge, possession, inherence) producing an **authentication code**; for remote payments, **dynamic linking** to amount and payee. Each element's breach must not compromise the others (**independence**, Art. 9). Exemptions exist (Art. 10–18) — to use them, record and monitor fraud data **at least quarterly**, split remote / non-remote (Art. 21), and be able to show it to the CSSF and EBA. Third-party providers access accounts via a **dedicated interface** using the same authentication offered to the customer.
 - The remaining EBA ICT guideline (3.8, via Circular CSSF 25/880) covers payment-user relationship management — see `regulations/eu/eba-ict-guidelines/eba-ict-guidelines-after-dora.md`.
 
-## PSD3 / PSR status (as of 11 Dec 2026 — volatile, re-check after 15 Dec 2026)
-> ⚠️ **Not adopted, not published.** Agreed texts awaiting Parliament's second-reading vote. Application dates are **relative** until OJ publication. Sources: Parliament pages (official, not stored) and secondary trackers.
+## PSD3 / PSR status (as of 16 Dec 2026 — volatile, re-check on OJ publication)
+> ⚠️ **Adopted, not published.** Parliament approved the Council's first-reading position at second reading on 15 Dec 2026, which ends the legislative procedure. Signature and Official Journal publication are still pending; application dates stay **relative** until then. Sources: Parliament press release 20261210IPR49330 and second-reading recommendations A10-0322/2026 (PSR) and A10-0323/2026 (PSD3) (official, not stored); secondary trackers.
 
 | Step | Date | Status |
 |---|---|---|
@@ -34,13 +34,14 @@ Payment service providers: credit institutions, payment and e-money institutions
 | ECON approval of agreed text | 5 May 2026 | Done |
 | Council first-reading position | 29 Oct 2026 | Done |
 | ECON second-reading recommendation | 1 Dec 2026 | Done |
-| **Parliament plenary, second reading** | **15 Dec 2026** | **Scheduled** (early second-reading agreement: Council text expected to pass unamended) |
-| Signature and OJ publication | — | Not done; market expects early 2027 |
+| ECON recommendations published — A10-0322/2026 (PSR), A10-0323/2026 (PSD3) | 3 Dec 2026 | Done |
+| **Parliament plenary, second reading** | **15 Dec 2026** | **Done — approved** (Council position accepted; vote counts not in the press release) |
+| Signature and OJ publication | — | **Pending**; market expects early 2027 |
 
-Procedures: [2023/0209(COD)](https://oeil.secure.europarl.europa.eu/oeil/en/procedure-file?reference=2023/0209(COD)) (PSD3), [2023/0210(COD)](https://oeil.secure.europarl.europa.eu/oeil/en/procedure-file?reference=2023/0210(COD)) (PSR); [Parliament agenda item](https://www.europarl.europa.eu/news/en/agenda/plenary-news/2026-12-14/12/new-eu-payment-services-rules-to-protect-customers-from-fraud-and-hidden-fees).
+Procedures: [2023/0209(COD)](https://oeil.secure.europarl.europa.eu/oeil/en/procedure-file?reference=2023/0209(COD)) (PSD3), [2023/0210(COD)](https://oeil.secure.europarl.europa.eu/oeil/en/procedure-file?reference=2023/0210(COD)) (PSR); [Parliament agenda item](https://www.europarl.europa.eu/news/en/agenda/plenary-news/2026-12-14/12/new-eu-payment-services-rules-to-protect-customers-from-fraud-and-hidden-fees); [press release of the vote](https://www.europarl.europa.eu/news/en/press-room/20261210IPR49330/new-eu-payment-rules-for-better-protection-against-fraud-and-hidden-fees).
 
 **Application (per the Council text, secondary sources — confirm in the OJ text):**
-- Entry into force 20 days after OJ publication.
+- Entry into force 20 days after OJ publication (confirmed by Parliament's press release of 15 Dec 2026, which also gives 21 months for transposing most PSD3 provisions).
 - **PSR** generally applies **21 months** after entry into force; **verification of payee for all credit transfers and related liability (Art. 51, 58)** after **27 months**; SCA exemption for certain payee-initiated recurring credit transfers (Art. 92) and e-money-token transitional rules (Art. 118) from entry into force.
 - **PSD3**: transposition and application within **21 months**; existing e-money institutions may continue without a new licence until **27 months**.
 - If published Jan–Mar 2027: general application ≈ Nov 2028–Jan 2029; full name check ≈ May–Jul 2029.
@@ -69,17 +70,17 @@ A customer pays from a phone using a wallet:
 - **Data Act**: can the bank leave the cloud provider hosting it without a security gap?
 
 ## Pitfalls
-- Treating PSD3/PSR compromise text as applicable law.
+- Treating PSD3/PSR as applicable law: adopted on 15 Dec 2026, but nothing applies before OJ publication + 20 days, and most rules ~21 months later.
 - Using SCA exemptions without fraud-rate monitoring.
 - Assuming wallet acceptance satisfies SCA.
 
 ## Open points
-- PSD3/PSR adoption and publication: re-check (volatile).
+- PSD3/PSR OJ publication: re-check; then store the OJ texts and verify EU-10, EU-11 and the application dates.
 - `texts/eu/psd2/` is the original 2015 OJ text: check EUR-Lex for later amendments (consolidated version) before quoting Art. 95.
 
 ## Vocabulary
 - **PSD2 / PSD3**: second / third Payment Services Directive.
-- **PSR**: Payment Services Regulation (proposed).
+- **PSR**: Payment Services Regulation (adopted 15 Dec 2026, not yet published).
 - **SCA**: strong customer authentication.
 - **Authentication code**: the result of an SCA procedure.
 - **Dynamic linking**: code tied to the specific amount and payee.
