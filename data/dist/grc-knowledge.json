@@ -12,10 +12,10 @@
   "secondary": "🟠"
  },
  "summary": {
-  "claims": 213,
+  "claims": 214,
   "by_status": {
    "verified": 122,
-   "official": 63,
+   "official": 64,
    "secondary": 14,
    "verified-bill": 3,
    "verified-partly": 1,
@@ -2632,6 +2632,18 @@
    "by": "Claude",
    "used_in": "iso-27001-official-mappings",
    "status_label": "✅"
+  },
+  {
+   "id": "STD-14",
+   "section_id": "standards-and-guidance",
+   "claim": "Glossary EN/FR/DE terms for DORA, NIS2, GDPR and the AI Act read in the French and German versions on EUR-Lex",
+   "status": "official",
+   "corrected": "no",
+   "evidence": "EUR-Lex FR and DE HTML of 32022R2554, 32022L2555, 32016R0679, 32024R1689 (not stored)",
+   "checked": "2026-12-17",
+   "by": "Claude",
+   "used_in": "glossary",
+   "status_label": "🟡"
   }
  ],
  "corrections": [

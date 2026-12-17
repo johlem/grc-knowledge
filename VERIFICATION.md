@@ -255,6 +255,7 @@ This file replaces `OPEN-QUESTIONS.md`.
 | STD-11 | ISO/IEC 27001:2022/Amd 1:2024 (Climate action changes) published 23 Feb 2024; ISO/IEC 27001:2013 certificates expired or withdrawn by 31 Oct 2025 (IAF MD 26 transition) | 🟡 | ISO catalogue 88435; IEC webstore; IAF MD 26 as applied by certification and accreditation bodies | 2026-12-17 | Claude | iso-27001-overview |
 | STD-12 | NIST AI RMF core functions GOVERN, MAP, MEASURE, MANAGE; Generative AI Profile NIST AI 600-1 released 26 July 2024 | 🟡 | nist.gov publication pages | 2026-12-17 | Claude | nist-ai-rmf |
 | STD-13 | IR 2024/2690 recital 3: requirements based on standards such as ISO/IEC 27001, ISO/IEC 27002, ETSI EN 319401 and technical specifications such as CEN/TS 18026:2024 | ✅ | IR 2024/2690 recital 3 — `texts/eu/nis2-implementing-regulation-2024-2690/` | 2026-12-17 | Claude | iso-27001-official-mappings |
+| STD-14 | Glossary EN/FR/DE terms for DORA, NIS2, GDPR and the AI Act read in the French and German versions on EUR-Lex | 🟡 | EUR-Lex FR and DE HTML of 32022R2554, 32022L2555, 32016R0679, 32024R1689 (not stored) | 2026-12-17 | Claude | glossary |
 
 ### Other EU texts (not yet stored)
 

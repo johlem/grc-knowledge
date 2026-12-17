@@ -39,3 +39,76 @@ GRC and legal vocabulary used across the notes. Keep entries short; add the sour
 | **EUDI Wallet** | European Digital Identity Wallet (eIDAS 2). |
 | **Relying party** | A service that relies on a wallet for identification or attributes. |
 | **Switching (Data Act)** | Moving from one cloud/data-processing provider to another or to on-premises. |
+
+## Official terms in English, French and German
+
+The words the law itself uses in each language — useful in Luxembourg, where the CSSF publishes in French and English and the Legilux texts are in French, and for German-speaking groups. Each term was read in the French and German versions of the act on EUR-Lex (2026-12-17). Only the EU text published in the Official Journal is authentic.
+
+### DORA — Regulation (EU) 2022/2554
+
+| English | Français | Deutsch | Where |
+|---|---|---|---|
+| digital operational resilience | résilience opérationnelle numérique | digitale operationale Resilienz | Art. 3(1) |
+| ICT risk | risque lié aux TIC | IKT-Risiko | Art. 3(5) |
+| ICT-related incident | incident lié aux TIC | IKT-bezogener Vorfall | Art. 3(8) |
+| major ICT-related incident | incident majeur lié aux TIC | schwerwiegender IKT-bezogener Vorfall | Art. 3(10) |
+| significant cyber threat | cybermenace importante | erhebliche Cyberbedrohung | Art. 3(13) |
+| threat-led penetration testing (TLPT) | tests de pénétration fondés sur la menace | bedrohungsorientierte Penetrationstests | Art. 3(17) |
+| ICT third-party service provider | prestataire tiers de services TIC | IKT-Drittdienstleister | Art. 3(19) |
+| ICT intra-group service provider | prestataire de services TIC intra-groupe | gruppeninterner IKT-Dienstleister | Art. 3(20) |
+| critical or important function | fonction critique ou importante | kritische oder wichtige Funktion | Art. 3(22) |
+| critical ICT third-party service provider | prestataire tiers critique de services TIC | kritischer IKT-Drittdienstleister | Art. 3(23) |
+| ICT concentration risk | risque de concentration de TIC | IKT-Konzentrationsrisiko | Art. 3(29) |
+| management body | organe de direction | Leitungsorgan | Art. 3(30) |
+| register of information | registre d'informations | Informationsregister | Art. 28(3) |
+| exit strategies | stratégies de sortie | Ausstiegsstrategien | Art. 28(8) |
+| Lead Overseer | superviseur principal | federführende Überwachungsbehörde | Art. 3(61), 31 |
+| Oversight Forum | forum de supervision | Überwachungsforum | Art. 32 |
+
+### NIS2 — Directive (EU) 2022/2555
+
+| English | Français | Deutsch | Where |
+|---|---|---|---|
+| essential entity / important entity | entité essentielle / entité importante | wesentliche Einrichtung / wichtige Einrichtung | Art. 3 |
+| near miss | incident évité | Beinahe-Vorfall | Art. 6(5) |
+| incident | incident | Sicherheitsvorfall | Art. 6(6) |
+| significant cyber threat | cybermenace importante | erhebliche Cyberbedrohung | Art. 6(11) |
+| managed service provider | fournisseur de services gérés | Anbieter verwalteter Dienste | Art. 6(39) |
+| managed security service provider | fournisseur de services de sécurité gérés | Anbieter verwalteter Sicherheitsdienste | Art. 6(40) |
+| single point of contact | point de contact unique | zentrale Anlaufstelle | Art. 8(3) |
+| management bodies | organes de direction | Leitungsorgane | Art. 20 (DE: recital 137) |
+| all-hazards approach | approche « tous risques » | gefahrenübergreifender Ansatz | Art. 21(2) |
+| supply chain security | sécurité de la chaîne d'approvisionnement | Sicherheit der Lieferkette | Art. 21(2)(d) |
+| cyber hygiene (basic practices) | cyberhygiène (« pratiques de base en matière de cyberhygiène ») | Cyberhygiene | Art. 21(2)(g) |
+| significant incident | incident important | erheblicher Sicherheitsvorfall | Art. 23(1), (3) |
+| early warning | alerte précoce | Frühwarnung | Art. 23(4)(a) |
+| incident notification | notification d'incident | Meldung über den Sicherheitsvorfall | Art. 23(4)(b) |
+| final report | rapport final | Abschlussbericht | Art. 23(4)(d) |
+
+Note: a NIS2 **significant** incident is an *incident important* in French, while a DORA **major** incident is an *incident majeur*; in German the pair is *erheblicher Sicherheitsvorfall* / *schwerwiegender IKT-bezogener Vorfall*.
+
+### GDPR — Regulation (EU) 2016/679
+
+| English | Français | Deutsch | Where |
+|---|---|---|---|
+| personal data | données à caractère personnel | personenbezogene Daten | Art. 4(1) |
+| processing | traitement | Verarbeitung | Art. 4(2) |
+| pseudonymisation | pseudonymisation | Pseudonymisierung | Art. 4(5) |
+| controller | responsable du traitement | Verantwortlicher | Art. 4(7) |
+| processor | sous-traitant | Auftragsverarbeiter | Art. 4(8) |
+| personal data breach | violation de données à caractère personnel | Verletzung des Schutzes personenbezogener Daten | Art. 4(12) |
+| supervisory authority | autorité de contrôle | Aufsichtsbehörde | Art. 4(21) |
+
+Watch out: the GDPR *sous-traitant* is a **processor**, not a subcontractor in the DORA sense.
+
+### AI Act — Regulation (EU) 2024/1689
+
+| English | Français | Deutsch | Where |
+|---|---|---|---|
+| AI system | système d'IA | KI-System | Art. 3(1) |
+| provider | fournisseur | Anbieter | Art. 3(3) |
+| deployer | déployeur | Betreiber | Art. 3(4) |
+| serious incident | incident grave | schwerwiegender Vorfall | Art. 3(49) |
+| AI literacy | maîtrise de l'IA | KI-Kompetenz | Art. 3(56), 4 |
+| general-purpose AI model | modèle d'IA à usage général | KI-Modell mit allgemeinem Verwendungszweck | Art. 3(63) |
+| high-risk AI system | système d'IA à haut risque | Hochrisiko-KI-System | Art. 6 |
