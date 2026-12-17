@@ -202,6 +202,11 @@ This file replaces `OPEN-QUESTIONS.md`.
 | AI-23 | Preparatory example: references to legal provisions, jurisdiction and internal guidelines without analysing the case | 🟡 | Service Desk "Horizontal issues" text (stored); not found in the stored draft PDF — possibly updated wording | 2026-12-11 | research (Johnny) | ai-act-overview |
 | AI-24 | Profiling blocks the filter: recruiter-deviation tool evaluating recruiters' personal characteristics; customs consignment risk is not profiling | ✅ (draft) | General part para. 109–112 and examples | 2026-12-11 | Claude | ai-act-overview |
 | AI-20 | Art. 6(3) examples: factual chatbot, summaries, translation, speech-to-text with human review → filter; personalised legal-answer chatbot and decisive fraud flagging → high-risk | ✅ (draft) | AI Act Service Desk "Essential Services" print (11.12.2026), stored | 2026-12-11 | Claude (found by Johnny) | ai-act-overview, worksheet |
+| AI-25 | Regulation (EU) 2026/1744 (8.7.2026, OJ 24.7.2026) in force on the third day after publication; Art. 102–110 apply from 27 July 2026 | ✅ | Reg. 2026/1744 Art. 1(40), Art. 4 — `texts/eu/ai-act-digital-omnibus-2026-1744/` | 2026-12-17 | Claude | digital-omnibus |
+| AI-26 | AI literacy (new Art. 4): providers and deployers take measures to support AI literacy of staff; no obligation to guarantee a specific level for any individual | ✅ | Reg. 2026/1744 Art. 1(5) | 2026-12-17 | Claude | digital-omnibus |
+| AI-27 | New Art. 4a: providers of high-risk systems may exceptionally process special categories of personal data for bias detection and correction, under conditions (a)–(f) | ✅ | Reg. 2026/1744 Art. 1(6) | 2026-12-17 | Claude | digital-omnibus |
+| AI-28 | New Art. 6(1a)–(1c): AI used only for non-safety assistance, optimisation, efficiency, automation, convenience or quality control is not a safety component, unless its failure would endanger health and safety | ✅ | Reg. 2026/1744 Art. 1(8) | 2026-12-17 | Claude | digital-omnibus |
+| AI-29 | Art. 111 transition: legacy high-risk systems covered only if significantly changed; systems for public authorities comply by 2 August 2030; generative systems placed on the market before 2 August 2026 meet Art. 50(2) by 2 December 2026 | ✅ | Reg. 2026/1744 Art. 1(39) | 2026-12-17 | Claude | digital-omnibus |
 
 ### ECB Banking Supervision (SSM)
 
@@ -240,6 +245,10 @@ This file replaces `OPEN-QUESTIONS.md`.
 | STD-04 | ISO/IEC 42001:2023 Edition 1, Dec 2023 | 🟡 | ISO catalogue page | — | — | iso-42001 |
 | STD-05 | NIST AI RMF 1.0 (NIST AI 100-1), 26 Jan 2023 | 🟡 | NIST page | — | — | nist-ai-rmf |
 | STD-06 | EBA/GL/2025/02 applies from 20 May 2025; only payment-user relationship management (old GL 3.8) remains | 🟡 | EBA press release | — | — | eba |
+| STD-07 | NIST CSF 2.0 (CSWP 29, 26 Feb 2024): 6 functions incl. new GOVERN, 22 categories; profiles; tiers Partial, Risk Informed, Repeatable, Adaptive | 🟡 | NIST CSWP 29 PDF (nvlpubs.nist.gov) — not stored | 2026-12-17 | Claude | nist-csf-2 |
+| STD-08 | ISO/IEC 27005:2022, Edition 4, published October 2022 (2022-10-25), guidance to fulfil ISO/IEC 27001 risk requirements; replaces 27005:2018 | 🟡 | ISO catalogue 80585; IEC webstore | 2026-12-17 | Claude | iso-27005 |
+| STD-09 | ISO/IEC 27005:2022 content (event-based and asset-based risk identification; annex examples) | 🟠 | Described from the table of contents and general knowledge; standard text not consulted | — | — | iso-27005 |
+| STD-10 | ISO/IEC 27701:2025, Edition 2, published 14 October 2025, standalone PIMS (no longer an extension to 27001/27002), replaces 27701:2019; EN ISO/IEC 27701:2025 supersedes EN ISO/IEC 27701:2021 | 🟡 | ISO catalogue 85819; IEC webstore; BSI/CEN preview | 2026-12-17 | Claude | iso-27701 |
 
 ### Other EU texts (not yet stored)
 
@@ -260,6 +269,13 @@ This file replaces `OPEN-QUESTIONS.md`.
 | EU-11 | Agreed PSR security changes: VoP, next-business-day refunds, bank-impersonation refunds, platform liability, SCA independence, AISP 180 days, SCA delegation = outsourcing | 🟠 | Parliament legislative train + law-firm summary; confirm in OJ text | 2026-12-11 | research (Johnny) | psd2 |
 | EU-13 | PSR Art. 60 bank impersonation limited to the consumer's own PSP and its channels; 15 business days; unauthorised even with SCA; SCA logs not enough proof; failed-controls liability; platform recourse | 🟠 | Parliament press release 21.11.2025 (official, not stored) + secondary (lawyerd, feedzai); confirm in OJ text | 2026-12-11 | research (Johnny) | psd2 |
 | EU-12 | Euro verification of payee under Instant Payments Regulation (EU) 2024/886: euro-area PSPs since 9 Oct 2025; non-euro Member States by 9 July 2027 | 🟠 | Secondary; regulation not stored | 2026-12-11 | research (Johnny) | psd2 |
+| EU-14 | COM(2025) 837 (19.11.2025, 2025/0360(COD)) proposes an ENISA-run single-entry point for NIS2, CER, DORA, GDPR and eIDAS notifications (channel only), applying 18 months after entry into force (extendable to 24); GDPR Art. 33 notification only for high risk, within 96 h | 🟡 | EPRS briefing PE 785.675 (March 2026) — proposal not stored | 2026-12-17 | Claude | digital-omnibus |
+| EU-15 | Council mandate on COM(2025) 837 (21 Oct 2026): national entry point in each Member State plus an EU-level incident reporting information point instead of the single EU entry point | 🟡 | Council press release 21.10.2026 (consilium.europa.eu) | 2026-12-17 | Claude | digital-omnibus |
+| EU-16 | COM(2025) 837 in Parliament: ITRE and LIBE jointly responsible; draft report 22 June 2026; over 1 750 amendments; no plenary position when read | 🟡 | EP Legislative Train (europarl.europa.eu) | 2026-12-17 | Claude | digital-omnibus |
+| EU-17 | Cybersecurity Act 2019/881 (OJ L 151, 7.6.2019): ENISA set up for an indefinite period (Art. 68); assurance levels basic/substantial/high (Art. 52); self-assessment only at basic (Art. 53); certification voluntary unless law requires (Art. 56(2)); Art. 58, 60, 61, 63–65 apply from 28 June 2021 (Art. 69) | 🟡 | Reg. 2019/881 — EUR-Lex (not stored) | 2026-12-17 | Claude | cybersecurity-act |
+| EU-18 | Regulation (EU) 2025/37 (19.12.2024; OJ 15.1.2025) extends the certification framework to managed security services | 🟡 | EUR-Lex; EP Legislative Observatory 2023/0108(COD) | 2026-12-17 | Claude | cybersecurity-act |
+| EU-19 | EUCC (Impl. Reg. 2024/482, OJ 7.2.2024) applies from 27 February 2025; Common Criteria ISO/IEC 15408 and CEM ISO/IEC 18045; substantial = AVA_VAN.1–2, high = AVA_VAN.3–5; certificate validity ≤ 5 years unless the national authority approves | 🟡 | Impl. Reg. 2024/482 Art. 2, 4, 12, 50 — EUR-Lex (not stored) | 2026-12-17 | Claude | cybersecurity-act |
+| EU-20 | Commission proposed a Cybersecurity Act 2 on 20 January 2026 (COM(2026) 11, 2026/0011(COD)) repealing 2019/881: ENISA mandate, certification framework, ICT supply chain security | 🟡 | Commission digital-strategy page; EP Legislative Observatory | 2026-12-17 | Claude | cybersecurity-act |
 
 ### Cyber Resilience Act — Regulation (EU) 2024/2847
 

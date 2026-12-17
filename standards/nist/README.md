@@ -4,3 +4,4 @@ US frameworks often used as references in Europe too: Cybersecurity Framework (C
 
 ## Notes
 - [NIST AI RMF 1.0](nist-ai-rmf.md)
+- [NIST CSF 2.0](nist-csf-2.md)
