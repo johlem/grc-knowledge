@@ -3,9 +3,9 @@ title: ISO/IEC 27001:2022 — what it is, and what it is not, for a regulated ba
 domain: standard
 jurisdiction: International
 source: ISO catalogue entry — https://www.iso.org/standard/27001 ; ISO/IEC 27000 family — https://www.iso.org/standard/iso-iec-27000-family
-version: Edition 3, published October 2022 (stage 60.60 on 25 Oct 2022); read 2026-12-11
-last_reviewed: 2026-12-11
-verification: unverified   # verified | partial | unverified — see VERIFICATION.md
+version: Edition 3, published 25 October 2022; Amendment 1:2024 (23 February 2024); catalogue re-checked 2026-12-17
+last_reviewed: 2026-12-17
+verification: partial   # verified | partial | unverified — see VERIFICATION.md
 tags: [iso-27001, isms, soa, certification, dora]
 ---
 
@@ -15,7 +15,8 @@ tags: [iso-27001, isms, soa, certification, dora]
 The voluntary international standard for an Information Security Management System (ISMS); certification is optional and is **not**, by itself, compliance with DORA, NIS2 or the AI Act.
 
 ## Who it applies to
-Any organisation, any size or sector, that chooses to use it. Full title: *Information security, cybersecurity and privacy protection — Information security management systems — Requirements*. The 2013 edition is withdrawn; certificates should state 27001:2022.
+Any organisation, any size or sector, that chooses to use it. Full title: *Information security, cybersecurity and privacy protection — Information security management systems — Requirements*. The 2013 edition is withdrawn. Under the accreditation transition rules (IAF MD 26), certificates to ISO/IEC 27001:2013 expired or were withdrawn by **31 October 2025**; certificates should state 27001:2022.
+- **Amendment 1:2024 — Climate action changes** (ISO/IEC 27001:2022/Amd 1:2024, published 23 February 2024, free of charge): added to many ISO management system standards at the same time; it asks the organisation to determine whether **climate change** is a relevant issue for its management system and to consider related requirements of interested parties (ISO–IAF joint communiqué, February 2024).
 
 ## Key requirements (structure only)
 - **Management-system clauses 4–10:** context, leadership, planning, support, operation, performance evaluation, improvement.

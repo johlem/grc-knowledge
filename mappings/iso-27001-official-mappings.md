@@ -3,9 +3,9 @@ title: ISO/IEC 27001:2022 — what official mappings exist (NIS2, DORA, AI Act)
 domain: mapping
 jurisdiction: EU, International
 source: ENISA NIS2 Technical Implementation Guidance, mapping table v1.2 (Sept 2025) — https://www.enisa.europa.eu/sites/default/files/2025-09/ENISA_Technical_Implementation_Guidance_Mapping_table_version_1.2.xlsx ; Implementing Regulation (EU) 2024/2690 — https://eur-lex.europa.eu/eli/reg_impl/2024/2690/oj/eng
-version: ENISA mapping table v1.2, September 2025; read 2026-12-11
-last_reviewed: 2026-12-11
-verification: unverified   # verified | partial | unverified — see VERIFICATION.md
+version: ENISA mapping table v1.2 (file in the 2025-09 folder of the ENISA guidance page, guidance v1.0 of 26 June 2025); recital 3 of 2024/2690 checked against texts/ 2026-12-17; table rows not re-read (Excel not reachable from the workspace)
+last_reviewed: 2026-12-17
+verification: partial   # verified | partial | unverified — see VERIFICATION.md
 tags: [iso-27001, mapping, nis2, dora, ai-act, enisa, implementing-regulation-2024-2690]
 ---
 
@@ -21,7 +21,8 @@ The ENISA table concerns the digital-entity types of **NIS2 Art. 21(5)**: DNS pr
 - Links each annex point of **Implementing Regulation (EU) 2024/2690** (17 October 2024) to ISO/IEC 27001:2022, NIST CSF 2.0, ETSI EN 319 401 and CEN/TS 18026:2024.
 - The cover page says it is **not legally binding and advisory only**. A match is **not equivalence** and not proof that an ISO control fully covers the legal requirement.
 - Maps to horizontal standards only; topic-specific standards appear in footnotes of the guidance.
-- Recital 3 of the Implementing Regulation says its technical requirements are based on ISO/IEC 27001, ISO/IEC 27002 and ETSI EN 319 401.
+- Recital 3 of the Implementing Regulation says its technical requirements are based on European and international standards "such as ISO/IEC 27001, ISO/IEC 27002 and ETSI EN 319401", and technical specifications "such as CEN/TS 18026:2024" (checked against `texts/eu/nis2-implementing-regulation-2024-2690/`).
+- The table is an additional material of the **ENISA NIS2 Technical Implementation Guidance** (v1.0, published 26 June 2025), which offers practical advice, examples of evidence and mappings; the requirements themselves are set by the Implementing Regulation.
 
 Two rows confirmed in v1.2:
 

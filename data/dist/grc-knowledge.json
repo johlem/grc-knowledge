@@ -12,16 +12,16 @@
   "secondary": "🟠"
  },
  "summary": {
-  "claims": 207,
+  "claims": 213,
   "by_status": {
-   "verified": 121,
-   "official": 58,
+   "verified": 122,
+   "official": 63,
    "secondary": 14,
    "verified-bill": 3,
    "verified-partly": 1,
    "verified-draft": 10
   },
-  "corrected": 5,
+  "corrected": 6,
   "links": 11
  },
  "sections": [
@@ -788,14 +788,14 @@
   {
    "id": "LU-25",
    "section_id": "luxembourg-cssf",
-   "claim": "eDesk filing: LuxTrust account + IT Incident Notifier role (assigned by Advanced User); procedure names; sections in order; Submit + pop-up confirmation = filing; attachments sent with their section; significant cyber threats separate",
+   "claim": "eDesk filing: IT Incident Notifier role (assigned by the Advanced User); S3 role IT Expert; procedure names; sections in order; Submit greyed out until saved and complete, pop-up confirmation = filing; PDF attachments sent with their section; comments sent with Publish; significant cyber threats in a separate report",
    "status": "official",
-   "corrected": "no",
-   "evidence": "CSSF user guide (not stored)",
-   "checked": "2026-12-11",
-   "by": "research (Johnny)",
+   "corrected": "yes",
+   "evidence": "CSSF Major ICT-related Incident Notification user guide (17.01.2025) — re-read on cssf.lu (not stored)",
+   "checked": "2026-12-17",
+   "by": "Claude",
    "used_in": "cssf-edesk-incident-filing",
-   "status_label": "🟡"
+   "status_label": "🟡 ❌"
   },
   {
    "id": "LU-26",
@@ -2560,6 +2560,78 @@
    "by": "Claude",
    "used_in": "iso-27701",
    "status_label": "🟡"
+  },
+  {
+   "id": "LU-33",
+   "section_id": "luxembourg-cssf",
+   "claim": "Circular 25/893 (28 May 2025, amended by 26/915) and 25/892 (28 May 2025, applies Joint ESA Guidelines JC 2024 34) addressed to DORA entity types; 25/893 repealed 21/787",
+   "status": "official",
+   "corrected": "no",
+   "evidence": "CSSF circular pages (cssf.lu) — not stored",
+   "checked": "2026-12-17",
+   "by": "Claude",
+   "used_in": "cssf-circulars",
+   "status_label": "🟡"
+  },
+  {
+   "id": "LU-34",
+   "section_id": "luxembourg-cssf",
+   "claim": "On 17 Dec 2026 the CSSF page lists Circular 24/847 (5 Jan 2024) with no repeal or amendment notice",
+   "status": "official",
+   "corrected": "no",
+   "evidence": "CSSF page circular-cssf-24-847 (read 2026-12-17)",
+   "checked": "2026-12-17",
+   "by": "Claude",
+   "used_in": "cssf-circulars",
+   "status_label": "🟡"
+  },
+  {
+   "id": "LU-35",
+   "section_id": "luxembourg-cssf",
+   "claim": "CSSF communiqué 9 April 2025: requirements of 20/750 that also applied to non-DORA entities remain applicable to them; 25/880 transposes EBA/GL/2025/02 for PSPs and adds Art. 105-1(2) LPS reporting",
+   "status": "official",
+   "corrected": "no",
+   "evidence": "CSSF communiqué 09.04.2025 (cssf.lu)",
+   "checked": "2026-12-17",
+   "by": "Claude",
+   "used_in": "eba, cssf-circulars",
+   "status_label": "🟡"
+  },
+  {
+   "id": "STD-11",
+   "section_id": "standards-and-guidance",
+   "claim": "ISO/IEC 27001:2022/Amd 1:2024 (Climate action changes) published 23 Feb 2024; ISO/IEC 27001:2013 certificates expired or withdrawn by 31 Oct 2025 (IAF MD 26 transition)",
+   "status": "official",
+   "corrected": "no",
+   "evidence": "ISO catalogue 88435; IEC webstore; IAF MD 26 as applied by certification and accreditation bodies",
+   "checked": "2026-12-17",
+   "by": "Claude",
+   "used_in": "iso-27001-overview",
+   "status_label": "🟡"
+  },
+  {
+   "id": "STD-12",
+   "section_id": "standards-and-guidance",
+   "claim": "NIST AI RMF core functions GOVERN, MAP, MEASURE, MANAGE; Generative AI Profile NIST AI 600-1 released 26 July 2024",
+   "status": "official",
+   "corrected": "no",
+   "evidence": "nist.gov publication pages",
+   "checked": "2026-12-17",
+   "by": "Claude",
+   "used_in": "nist-ai-rmf",
+   "status_label": "🟡"
+  },
+  {
+   "id": "STD-13",
+   "section_id": "standards-and-guidance",
+   "claim": "IR 2024/2690 recital 3: requirements based on standards such as ISO/IEC 27001, ISO/IEC 27002, ETSI EN 319401 and technical specifications such as CEN/TS 18026:2024",
+   "status": "verified",
+   "corrected": "no",
+   "evidence": "IR 2024/2690 recital 3 — `texts/eu/nis2-implementing-regulation-2024-2690/`",
+   "checked": "2026-12-17",
+   "by": "Claude",
+   "used_in": "iso-27001-official-mappings",
+   "status_label": "✅"
   }
  ],
  "corrections": [
@@ -2639,6 +2711,13 @@
    "research_said": "\"Significant institutions still file [the register of information] through the CSSF, not directly to the ECB\"",
    "official_text_says": "CSSF guidance tables (Table 1): an ECB-supervised group reports the consolidated register to the ECB; the 2026 eDesk filing excludes entities under direct ECB supervision",
    "error_source": "Research note (templates)"
+  },
+  {
+   "date": "2026-12-17",
+   "claim_id": "LU-25",
+   "research_said": "eDesk filing requires a LuxTrust account",
+   "official_text_says": "The incident user guide does not name LuxTrust; it refers to the eDesk Authentication User Guide for connection prerequisites",
+   "error_source": "Research note (eDesk runbook)"
   }
  ],
  "open_items": [
