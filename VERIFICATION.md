@@ -146,6 +146,13 @@ This file replaces `OPEN-QUESTIONS.md`.
 | NIS2-04 | Art. 21(2)(a)–(j) minimum measures list | ✅ | Art. 21(2) — `texts/eu/nis2/` | 2026-12-11 | Claude | nis2-overview, checklists |
 | NIS2-05 | Art. 4: sector-specific Union acts with equivalent obligations displace NIS2 provisions incl. Chapter VII | ✅ | Art. 4(1)–(2) | 2026-12-11 | Claude | landscape, nis2-overview |
 | NIS2-06 | Medium-sized = < 250 staff and turnover ≤ €50m and/or balance sheet ≤ €43m (small < 50 / €10m; micro < 10 / €2m) | ✅ | Rec. 2003/361/EC Annex Art. 2 — `texts/eu/sme-definition-recommendation-2003-361/` | 2026-12-11 | Claude | nis2-overview |
+| NIS2-07 | Management bodies approve the Art. 21 measures, oversee implementation, can be held liable; members must follow training | ✅ | NIS2 Art. 20 — `texts/eu/nis2/` | 2026-12-17 | Claude | nis2-measures |
+| NIS2-08 | Significant incident = severe operational disruption or financial loss for the entity, or considerable material or non-material damage to others; notify recipients where appropriate; notification does not increase liability | ✅ | NIS2 Art. 23(1)–(3) | 2026-12-17 | Claude | nis2-measures |
+| NIS2-09 | Trust service providers notify incidents affecting trust services within 24 h (instead of 72 h); CSIRT replies within 24 h of the early warning where possible | ✅ | NIS2 Art. 23(4) last subparagraph and 23(5) | 2026-12-17 | Claude | nis2-measures |
+| NIS2-10 | IR 2024/2690 (17.10.2024, OJ 18.10.2024) applies to DNS, TLD, cloud, data centre, CDN, MSP, MSSP, marketplaces, search engines, social networks, trust services; in force on the twentieth day after publication | ✅ | IR 2024/2690 title, Art. 1, 16 — `texts/eu/nis2-implementing-regulation-2024-2690/` | 2026-12-17 | Claude | nis2-measures |
+| NIS2-11 | IR 2024/2690 significant incident: direct financial loss > €500 000 or 5 % of turnover (lower), trade-secret exfiltration, death, health damage, successful suspectedly malicious unauthorised access able to cause severe disruption, recurring rule, Art. 5–14 thresholds | ✅ | IR 2024/2690 Art. 3 | 2026-12-17 | Claude | nis2-measures |
+| NIS2-12 | IR 2024/2690 recurring incidents: ≥ 2 in 6 months, same apparent root cause, together meeting the Art. 3(1)(a) financial-loss criterion | ✅ | IR 2024/2690 Art. 4 | 2026-12-17 | Claude | nis2-measures |
+| NIS2-13 | IR 2024/2690 Annex: 13 sections; security policy reviewed at least annually (1.1.2); risk assessment and treatment plan at least annually (2.1.4); backups not in the same network, integrity checks, recovery tests (4.2) | ✅ | IR 2024/2690 Annex | 2026-12-17 | Claude | nis2-measures |
 
 ### GDPR — Regulation (EU) 2016/679
 
@@ -248,6 +255,18 @@ This file replaces `OPEN-QUESTIONS.md`.
 | EU-11 | Agreed PSR security changes: VoP, next-business-day refunds, bank-impersonation refunds, platform liability, SCA independence, AISP 180 days, SCA delegation = outsourcing | 🟠 | Parliament legislative train + law-firm summary; confirm in OJ text | 2026-12-11 | research (Johnny) | psd2 |
 | EU-13 | PSR Art. 60 bank impersonation limited to the consumer's own PSP and its channels; 15 business days; unauthorised even with SCA; SCA logs not enough proof; failed-controls liability; platform recourse | 🟠 | Parliament press release 21.11.2025 (official, not stored) + secondary (lawyerd, feedzai); confirm in OJ text | 2026-12-11 | research (Johnny) | psd2 |
 | EU-12 | Euro verification of payee under Instant Payments Regulation (EU) 2024/886: euro-area PSPs since 9 Oct 2025; non-euro Member States by 9 July 2027 | 🟠 | Secondary; regulation not stored | 2026-12-11 | research (Johnny) | psd2 |
+
+### Cyber Resilience Act — Regulation (EU) 2024/2847
+
+| ID | Claim | Status | Evidence | Checked | By | Notes using it |
+|---|---|---|---|---|---|---|
+| CRA-01 | CRA applies from 11 December 2027; Art. 14 from 11 September 2026; Chapter IV (Art. 35–51) from 11 June 2026 | ✅ | CRA Art. 71(2) — `texts/eu/cyber-resilience-act/` | 2026-12-17 | Claude | cra-overview |
+| CRA-02 | Products placed on the market before 11 December 2027 are covered only if substantially modified — but Art. 14 reporting applies to them | ✅ | CRA Art. 69(2)–(3) | 2026-12-17 | Claude | cra-overview |
+| CRA-03 | Actively exploited vulnerability: early warning ≤ 24 h, notification ≤ 72 h, final report ≤ 14 days after a corrective measure is available; severe incident: 24 h, 72 h, final ≤ one month after notification; via the single reporting platform to the coordinator CSIRT and ENISA | ✅ | CRA Art. 14(1)–(4) | 2026-12-17 | Claude | cra-overview |
+| CRA-04 | Support period at least five years unless expected use is shorter; each security update available ≥ 10 years or the rest of the support period, whichever is longer | ✅ | CRA Art. 13(8)–(9) | 2026-12-17 | Claude | cra-overview |
+| CRA-05 | Fines up to €15m or 2.5 % (Annex I, Art. 13–14), €10m or 2 %, €5m or 1 %; Art. 64(10) carve-outs for micro/small manufacturers missing the 24 h early warning and for open-source stewards | ✅ | CRA Art. 64 | 2026-12-17 | Claude | cra-overview |
+| CRA-06 | Excluded: medical devices (2017/745), IVD (2017/746), motor vehicles (2019/2144), aviation (2018/1139), marine equipment (2014/90/EU); cloud services outside a manufacturer's responsibility are not covered, NIS2 covers cloud (recital 12) | ✅ | CRA Art. 2(2)–(4), recital 12 | 2026-12-17 | Claude | cra-overview |
+| CRA-07 | Annex III class I includes password managers, VPN, SIEM, operating systems, routers; class II hypervisors, firewalls, IDS/IPS; Annex IV critical: security boxes, smart meter gateways, smartcards and secure elements | ✅ | CRA Annex III–IV | 2026-12-17 | Claude | cra-overview |
 
 ---
 

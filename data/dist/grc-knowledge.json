@@ -12,9 +12,9 @@
   "secondary": "🟠"
  },
  "summary": {
-  "claims": 172,
+  "claims": 186,
   "by_status": {
-   "verified": 102,
+   "verified": 116,
    "official": 43,
    "secondary": 13,
    "verified-bill": 3,
@@ -22,7 +22,7 @@
    "verified-draft": 10
   },
   "corrected": 5,
-  "links": 9
+  "links": 11
  },
  "sections": [
   {
@@ -69,6 +69,11 @@
    "section_id": "other-eu-texts",
    "title": "Other EU texts (not yet stored)",
    "order": "9"
+  },
+  {
+   "section_id": "cra",
+   "title": "Cyber Resilience Act — Regulation (EU) 2024/2847",
+   "order": "10"
   }
  ],
  "claims": [
@@ -2135,6 +2140,174 @@
    "by": "Claude",
    "used_in": "resilience-testing",
    "status_label": "✅"
+  },
+  {
+   "id": "NIS2-07",
+   "section_id": "nis2",
+   "claim": "Management bodies approve the Art. 21 measures, oversee implementation, can be held liable; members must follow training",
+   "status": "verified",
+   "corrected": "no",
+   "evidence": "NIS2 Art. 20 — `texts/eu/nis2/`",
+   "checked": "2026-12-17",
+   "by": "Claude",
+   "used_in": "nis2-measures",
+   "status_label": "✅"
+  },
+  {
+   "id": "NIS2-08",
+   "section_id": "nis2",
+   "claim": "Significant incident = severe operational disruption or financial loss for the entity, or considerable material or non-material damage to others; notify recipients where appropriate; notification does not increase liability",
+   "status": "verified",
+   "corrected": "no",
+   "evidence": "NIS2 Art. 23(1)–(3)",
+   "checked": "2026-12-17",
+   "by": "Claude",
+   "used_in": "nis2-measures",
+   "status_label": "✅"
+  },
+  {
+   "id": "NIS2-09",
+   "section_id": "nis2",
+   "claim": "Trust service providers notify incidents affecting trust services within 24 h (instead of 72 h); CSIRT replies within 24 h of the early warning where possible",
+   "status": "verified",
+   "corrected": "no",
+   "evidence": "NIS2 Art. 23(4) last subparagraph and 23(5)",
+   "checked": "2026-12-17",
+   "by": "Claude",
+   "used_in": "nis2-measures",
+   "status_label": "✅"
+  },
+  {
+   "id": "NIS2-10",
+   "section_id": "nis2",
+   "claim": "IR 2024/2690 (17.10.2024, OJ 18.10.2024) applies to DNS, TLD, cloud, data centre, CDN, MSP, MSSP, marketplaces, search engines, social networks, trust services; in force on the twentieth day after publication",
+   "status": "verified",
+   "corrected": "no",
+   "evidence": "IR 2024/2690 title, Art. 1, 16 — `texts/eu/nis2-implementing-regulation-2024-2690/`",
+   "checked": "2026-12-17",
+   "by": "Claude",
+   "used_in": "nis2-measures",
+   "status_label": "✅"
+  },
+  {
+   "id": "NIS2-11",
+   "section_id": "nis2",
+   "claim": "IR 2024/2690 significant incident: direct financial loss > €500 000 or 5 % of turnover (lower), trade-secret exfiltration, death, health damage, successful suspectedly malicious unauthorised access able to cause severe disruption, recurring rule, Art. 5–14 thresholds",
+   "status": "verified",
+   "corrected": "no",
+   "evidence": "IR 2024/2690 Art. 3",
+   "checked": "2026-12-17",
+   "by": "Claude",
+   "used_in": "nis2-measures",
+   "status_label": "✅"
+  },
+  {
+   "id": "NIS2-12",
+   "section_id": "nis2",
+   "claim": "IR 2024/2690 recurring incidents: ≥ 2 in 6 months, same apparent root cause, together meeting the Art. 3(1)(a) financial-loss criterion",
+   "status": "verified",
+   "corrected": "no",
+   "evidence": "IR 2024/2690 Art. 4",
+   "checked": "2026-12-17",
+   "by": "Claude",
+   "used_in": "nis2-measures",
+   "status_label": "✅"
+  },
+  {
+   "id": "NIS2-13",
+   "section_id": "nis2",
+   "claim": "IR 2024/2690 Annex: 13 sections; security policy reviewed at least annually (1.1.2); risk assessment and treatment plan at least annually (2.1.4); backups not in the same network, integrity checks, recovery tests (4.2)",
+   "status": "verified",
+   "corrected": "no",
+   "evidence": "IR 2024/2690 Annex",
+   "checked": "2026-12-17",
+   "by": "Claude",
+   "used_in": "nis2-measures",
+   "status_label": "✅"
+  },
+  {
+   "id": "CRA-01",
+   "section_id": "cra",
+   "claim": "CRA applies from 11 December 2027; Art. 14 from 11 September 2026; Chapter IV (Art. 35–51) from 11 June 2026",
+   "status": "verified",
+   "corrected": "no",
+   "evidence": "CRA Art. 71(2) — `texts/eu/cyber-resilience-act/`",
+   "checked": "2026-12-17",
+   "by": "Claude",
+   "used_in": "cra-overview",
+   "status_label": "✅"
+  },
+  {
+   "id": "CRA-02",
+   "section_id": "cra",
+   "claim": "Products placed on the market before 11 December 2027 are covered only if substantially modified — but Art. 14 reporting applies to them",
+   "status": "verified",
+   "corrected": "no",
+   "evidence": "CRA Art. 69(2)–(3)",
+   "checked": "2026-12-17",
+   "by": "Claude",
+   "used_in": "cra-overview",
+   "status_label": "✅"
+  },
+  {
+   "id": "CRA-03",
+   "section_id": "cra",
+   "claim": "Actively exploited vulnerability: early warning ≤ 24 h, notification ≤ 72 h, final report ≤ 14 days after a corrective measure is available; severe incident: 24 h, 72 h, final ≤ one month after notification; via the single reporting platform to the coordinator CSIRT and ENISA",
+   "status": "verified",
+   "corrected": "no",
+   "evidence": "CRA Art. 14(1)–(4)",
+   "checked": "2026-12-17",
+   "by": "Claude",
+   "used_in": "cra-overview",
+   "status_label": "✅"
+  },
+  {
+   "id": "CRA-04",
+   "section_id": "cra",
+   "claim": "Support period at least five years unless expected use is shorter; each security update available ≥ 10 years or the rest of the support period, whichever is longer",
+   "status": "verified",
+   "corrected": "no",
+   "evidence": "CRA Art. 13(8)–(9)",
+   "checked": "2026-12-17",
+   "by": "Claude",
+   "used_in": "cra-overview",
+   "status_label": "✅"
+  },
+  {
+   "id": "CRA-05",
+   "section_id": "cra",
+   "claim": "Fines up to €15m or 2.5 % (Annex I, Art. 13–14), €10m or 2 %, €5m or 1 %; Art. 64(10) carve-outs for micro/small manufacturers missing the 24 h early warning and for open-source stewards",
+   "status": "verified",
+   "corrected": "no",
+   "evidence": "CRA Art. 64",
+   "checked": "2026-12-17",
+   "by": "Claude",
+   "used_in": "cra-overview",
+   "status_label": "✅"
+  },
+  {
+   "id": "CRA-06",
+   "section_id": "cra",
+   "claim": "Excluded: medical devices (2017/745), IVD (2017/746), motor vehicles (2019/2144), aviation (2018/1139), marine equipment (2014/90/EU); cloud services outside a manufacturer's responsibility are not covered, NIS2 covers cloud (recital 12)",
+   "status": "verified",
+   "corrected": "no",
+   "evidence": "CRA Art. 2(2)–(4), recital 12",
+   "checked": "2026-12-17",
+   "by": "Claude",
+   "used_in": "cra-overview",
+   "status_label": "✅"
+  },
+  {
+   "id": "CRA-07",
+   "section_id": "cra",
+   "claim": "Annex III class I includes password managers, VPN, SIEM, operating systems, routers; class II hypervisors, firewalls, IDS/IPS; Annex IV critical: security boxes, smart meter gateways, smartcards and secure elements",
+   "status": "verified",
+   "corrected": "no",
+   "evidence": "CRA Annex III–IV",
+   "checked": "2026-12-17",
+   "by": "Claude",
+   "used_in": "cra-overview",
+   "status_label": "✅"
   }
  ],
  "corrections": [
@@ -2306,7 +2479,7 @@
    "name": "NIS2 — Directive (EU) 2022/2555",
    "official_text": "texts/eu/nis2",
    "imported_library": "data/imported/ciso-assistant/json/nis2-directive.json",
-   "scope_note": "Imported library covers Art. 21 only"
+   "scope_note": "Imported library covers Art. 21 only; other articles are checked against the official text"
   },
   {
    "id": "gdpr",
@@ -2327,7 +2500,14 @@
    "name": "Cyber Resilience Act — Regulation (EU) 2024/2847",
    "official_text": "texts/eu/cyber-resilience-act",
    "imported_library": "data/imported/ciso-assistant/json/cra-regulation-annexes.json",
-   "scope_note": "Imported library covers the annexes only"
+   "scope_note": "Imported library covers the annexes only; articles are checked against the official text"
+  },
+  {
+   "id": "nis2-ir-2024-2690",
+   "name": "NIS2 Implementing Regulation (EU) 2024/2690",
+   "official_text": "texts/eu/nis2-implementing-regulation-2024-2690",
+   "imported_library": "",
+   "scope_note": ""
   }
  ],
  "links": [
@@ -2428,6 +2608,28 @@
     "DORA-38"
    ],
    "note": "Final report costs and losses follow the economic-impact definition of RTS 2024/1772 Art. 7"
+  },
+  {
+   "id": "L-010",
+   "from": "cra:14.2.a",
+   "to": "nis2:23.4.a",
+   "relation": "parallel",
+   "claims": [
+    "CRA-03",
+    "NIS2-02"
+   ],
+   "note": "Same 24 h early warning, but CRA reports go to the coordinator CSIRT and ENISA via the single reporting platform; a manufacturer that is also a NIS2 entity may have to do both"
+  },
+  {
+   "id": "L-011",
+   "from": "nis2-ir-2024-2690:3.1",
+   "to": "nis2:23.3",
+   "relation": "implements",
+   "claims": [
+    "NIS2-08",
+    "NIS2-11"
+   ],
+   "note": "IR 2024/2690 Art. 3 sets the cases in which an incident is significant under NIS2 Art. 23(3) for the listed digital entity types"
   }
  ],
  "library_checks": [

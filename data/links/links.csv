@@ -8,3 +8,5 @@ L-006,dora-rts-2025-301:5.1.a,ai-act:73.2,parallel,DORA-02;AI-07,An incident cau
 L-007,dora-rts-2025-301:5.5,dora-rts-2025-301:5.4,limits,DORA-06,Weekend and bank-holiday relief does not apply to credit institutions' initial notification and intermediate report
 L-008,dora-rts-2025-301:3,dora-rts-2024-1772:8,depends-on,DORA-34,The intermediate report must show how the classification criteria of RTS 2024/1772 Art. 1–8 were met
 L-009,dora-rts-2025-301:4.e,dora-rts-2024-1772:7,depends-on,DORA-37;DORA-38,Final report costs and losses follow the economic-impact definition of RTS 2024/1772 Art. 7
+L-010,cra:14.2.a,nis2:23.4.a,parallel,CRA-03;NIS2-02,"Same 24 h early warning, but CRA reports go to the coordinator CSIRT and ENISA via the single reporting platform; a manufacturer that is also a NIS2 entity may have to do both"
+L-011,nis2-ir-2024-2690:3.1,nis2:23.3,implements,NIS2-08;NIS2-11,IR 2024/2690 Art. 3 sets the cases in which an incident is significant under NIS2 Art. 23(3) for the listed digital entity types

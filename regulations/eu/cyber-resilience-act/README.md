@@ -3,4 +3,4 @@
 EU regulation on cybersecurity requirements for products with digital elements (hardware and software).
 
 ## Notes
-- _(none yet)_
+- [Cyber Resilience Act — overview, dates, reporting](cra-overview.md)

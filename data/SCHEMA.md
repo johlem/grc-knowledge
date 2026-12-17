@@ -69,6 +69,8 @@ Requirement references use the article numbering of the official text. Points ar
 | `claims` | claim ids that support the link, separated by `;` (at least one) |
 | `note` | one line, plain language |
 
+When a catalogue has an imported library, each reference is looked up in it; a reference outside the library's scope is then checked against the article headings of the official text (`Article 23`), and `check` only warns if the article is missing there too or the text cannot be read.
+
 A link is only as strong as its weakest claim: `check` warns when a link relies on a claim that is not verified.
 
 ## Generated files (don't edit)

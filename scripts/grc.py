@@ -304,8 +304,12 @@ def check_links(d, rep, claim_ids, cats):
                 ref = (m.group(2) + m.group(3))
                 refs = lib_refs[cat["id"]]
                 if ref not in refs and not any(r.startswith(ref + ".") for r in refs):
-                    rep.warn(f"{where}: {l[end]} not found in the imported {cat['id']} library"
-                             + (f" ({cat['scope_note']})" if cat["scope_note"] else ""))
+                    # outside the library's scope: fall back to the article headings of the official text
+                    found = article_in_official_text(cat, m.group(2))
+                    if found is None or not found:
+                        rep.warn(f"{where}: {l[end]} not found in the imported {cat['id']} library"
+                                 + (f" ({cat['scope_note']})" if cat["scope_note"] else "")
+                                 + ("" if found is None else f"; Article {m.group(2)} not found in {cat['official_text']} either"))
         ids = [x for x in l["claims"].split(";") if x]
         if not ids:
             rep.error(f"{where}: at least one supporting claim is required")
@@ -317,6 +321,26 @@ def check_links(d, rep, claim_ids, cats):
 
 
 # ------------------------------------------------- library vs official text
+
+_ARTICLES = {}
+
+
+def official_articles(cat):
+    """Article numbers found as headings ("Article 23") in the official text of a catalogue, or None if unreadable."""
+    if cat["id"] not in _ARTICLES:
+        try:
+            text = official_text(cat["official_text"])
+            _ARTICLES[cat["id"]] = set(re.findall(r"(?m)^\s*(?:Article|Art\.)\s+(\d+[a-z]?)\s*$", text))
+        except (FileNotFoundError, subprocess.CalledProcessError, OSError):
+            _ARTICLES[cat["id"]] = None
+    return _ARTICLES[cat["id"]]
+
+
+def article_in_official_text(cat, article):
+    """True/False when the official text could be read, None when it could not."""
+    arts = official_articles(cat)
+    return None if arts is None else article in arts
+
 
 QUOTES = {"‘": "'", "’": "'", "“": '"', "”": '"', "«": '"', "»": '"'}
 

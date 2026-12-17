@@ -102,5 +102,29 @@ class Generated(unittest.TestCase):
             self.assertEqual(fh.read(), grc.render_verification(d), "run: python3 scripts/grc.py build")
 
 
+class OfficialArticles(unittest.TestCase):
+    """A link outside an imported library falls back to the article headings of the official text."""
+
+    def setUp(self):
+        self.saved = grc.official_text
+        grc._ARTICLES.clear()
+        grc.official_text = lambda folder: "Article 21\nMeasures\n  Article 23\nReporting obligations\n"
+
+    def tearDown(self):
+        grc.official_text = self.saved
+        grc._ARTICLES.clear()
+
+    def test_heading_found_and_missing(self):
+        cat = {"id": "x", "official_text": "texts/eu/x"}
+        self.assertTrue(grc.article_in_official_text(cat, "23"))
+        self.assertFalse(grc.article_in_official_text(cat, "99"))
+
+    def test_unreadable_text(self):
+        def boom(folder):
+            raise FileNotFoundError("no text")
+        grc.official_text = boom
+        self.assertIsNone(grc.article_in_official_text({"id": "y", "official_text": "texts/eu/y"}, "23"))
+
+
 if __name__ == "__main__":
     unittest.main()
