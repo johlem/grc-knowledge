@@ -79,8 +79,28 @@ This file replaces `OPEN-QUESTIONS.md`.
 | DORA-43 | CSSF expects named systems in 3.28, non-empty 3.34, specific 4.6 | 🟠 | CSSF instructions (see LU-24), not stored | 2026-12-11 | research (Johnny) | dora-intermediate-final |
 | DORA-44 | ITS 2024/2956 of 29.11.2024 (OJ 2.12.2024): 15 linked templates B_01.01–B_99.01; technology-neutral open tables linked by keys | ✅ | ITS 2024/2956 title, recitals, Annex I | 2026-12-11 | Claude | register |
 | DORA-45 | Filing is an xBRL-CSV package under the ESA taxonomy; EBA page hosts data model, validation rules, DPM 4.0 layout, taxonomy, sample xBRL-CSV package, and the 2024 dry-run xlsb (not the filing format) | 🟡 | EBA DORA preparation page (not stored) | 2026-12-11 | research (Johnny) | register |
-| DORA-15 | Del. Reg. 2024/1774 business-continuity components (activation, BIA-based plans, alternative recovery path) | 🟡 | Text in `texts/` but not checked paragraph by paragraph | — | — | pra-pca |
+| DORA-15 | Del. Reg. 2024/1774 business continuity: policy states criteria to activate and deactivate plans (Art. 24(1)(a)(iv)); response and recovery plans based on the BIA (Art. 26(1)); alternative options when primary recovery is not feasible (Art. 26(3)) | ✅ | RTS 2024/1774 Art. 24, 26 — `texts/eu/dora-rts-ict-risk-2024-1774/` | 2026-12-17 | Claude | pra-pca, ict-risk-framework |
 | DORA-16 | Corrigenda to the 27.12.2022 OJ text | 🟠 | Not checked | — | — | dora-overview |
+| DORA-46 | Entity remains fully responsible for compliance when it uses ICT services (Art. 28(1)(a)); strategy on ICT third-party risk incl. CIF policy, not required from microenterprises and Art. 16(1) entities (Art. 28(2)) | ✅ | DORA Art. 28(1)–(2) — `texts/eu/dora/` | 2026-12-17 | Claude | ict-third-party-risk |
+| DORA-47 | Authority informed in a timely manner of any planned CIF arrangement and when a function becomes critical or important; yearly report on new arrangements | ✅ | DORA Art. 28(3) | 2026-12-17 | Claude | ict-third-party-risk |
+| DORA-48 | Before contracting: CIF assessment, supervisory conditions, all risks incl. concentration, due diligence, conflicts of interest (Art. 28(4)); four minimum termination grounds (Art. 28(7)); exit strategies and tested exit plans for CIF (Art. 28(8)) | ✅ | DORA Art. 28(4)–(8) | 2026-12-17 | Claude | ict-third-party-risk |
+| DORA-49 | Concentration check: provider not easily substitutable or several CIF arrangements with the same or closely connected providers; subcontracting: third-country risk, insolvency law, long or complex chains | ✅ | DORA Art. 29 | 2026-12-17 | Claude | ict-third-party-risk |
+| DORA-50 | Contract in one written document incl. SLAs; Art. 30(2) minimum clauses for all ICT contracts (a)–(i), incl. incident assistance at no extra cost or a cost set ex ante; Art. 30(3) extra clauses for CIF (a)–(f), incl. TLPT participation, unrestricted access/inspection/audit rights, transition period | ✅ | DORA Art. 30 | 2026-12-17 | Claude | ict-third-party-risk |
+| DORA-51 | CTPP designation criteria (systemic impact, G-SII/O-SII reliance, CIF reliance, substitutability); exclusions (financial entities providing ICT to others, Eurosystem-overseen, intra-group, single-Member-State providers); reasoned statement within 6 weeks; oversight starts ≤ 1 month after notification; list updated yearly | ✅ | DORA Art. 31(1)–(9) | 2026-12-17 | Claude | ict-third-party-risk |
+| DORA-52 | Third-country CTPP may be used only if it sets up an EU subsidiary within 12 months of designation | ✅ | DORA Art. 31(12) | 2026-12-17 | Claude | ict-third-party-risk |
+| DORA-53 | CTPP answers Lead Overseer recommendations within 60 calendar days; authorities may, as a last resort, require entities to suspend or terminate the use of a CTPP service | ✅ | DORA Art. 42(1)–(6) | 2026-12-17 | Claude | ict-third-party-risk |
+| DORA-54 | ESAs published the first list of designated CTPPs on 18 November 2025 | 🟡 | ESA press release 18.11.2025 (EBA, ESMA, EIOPA sites) — list PDF not stored | 2026-12-17 | Claude | ict-third-party-risk |
+| DORA-55 | RTS 2024/1773: adopted 13.3.2024, OJ 25.6.2024, in force 15.7.2024; management body reviews the CIF policy at least once a year; named senior manager; independent review and audit plan for CIF services | 🟡 | Del. Reg. 2024/1773 Art. 3, 11 — EUR-Lex CELEX 32024R1773 (not stored) | 2026-12-17 | Claude | ict-third-party-risk |
+| DORA-56 | RTS 2024/1773: certifications and audit reports may not be relied on solely over time (Art. 8(3)); a documented, periodically reviewed and tested exit plan for each CIF arrangement (Art. 10) | 🟡 | Del. Reg. 2024/1773 Art. 8, 10 — EUR-Lex (not stored) | 2026-12-17 | Claude | ict-third-party-risk |
+| DORA-57 | RTS 2025/532 (adopted 24.3.2025, OJ 2.7.2025): conditions for subcontracting CIF services; material changes notified well in time with a notice period to approve or object; termination right if changes are made despite objection or CIF subcontracting not permitted | 🟡 | Del. Reg. 2025/532 Art. 3–6 — EUR-Lex (not stored) | 2026-12-17 | Claude | ict-third-party-risk |
+| DORA-58 | RTS 2024/1774: automated vulnerability scanning at least weekly on ICT assets supporting critical or important functions; track third-party and open-source libraries; responsible disclosure procedures | ✅ | RTS 2024/1774 Art. 10 — `texts/eu/dora-rts-ict-risk-2024-1774/` | 2026-12-17 | Claude | ict-risk-framework |
+| DORA-59 | RTS 2024/1774: access rights reviewed at least every 6 months for systems supporting critical or important functions, at least yearly for others; strong authentication for remote, privileged, CIF and public-facing access | ✅ | RTS 2024/1774 Art. 21(e)(iv) and (f)(ii) | 2026-12-17 | Claude | ict-risk-framework |
+| DORA-60 | RTS 2024/1774: logging of access, capacity, change, operations, network traffic; logs protected against tampering and deletion; logging failures detected; clocks synchronised | ✅ | RTS 2024/1774 Art. 12 | 2026-12-17 | Claude | ict-risk-framework |
+| DORA-61 | RTS 2024/1774: inventory of accepted residual ICT risks with justification, reviewed at least once a year | ✅ | RTS 2024/1774 Art. 3(d) | 2026-12-17 | Claude | ict-risk-framework |
+| DORA-62 | RTS 2024/1774: CCP maximum recovery time and CSD RTO ≤ 2 hours; trading venues resume trading within or close to 2 hours | ✅ | RTS 2024/1774 Art. 24(2)–(4) | 2026-12-17 | Claude | ict-risk-framework |
+| DORA-63 | Testing programme for all except microenterprises; independent testers; all ICT systems and applications supporting critical or important functions tested at least yearly | ✅ | DORA Art. 24(1)–(6) — `texts/eu/dora/` | 2026-12-17 | Claude | resilience-testing |
+| DORA-64 | TLPT testers: suitability, TI/pentest/red-team expertise, certification or code of conduct, assurance on risk management, professional indemnity insurance; internal testers need authority approval and an external TI provider | ✅ | DORA Art. 27 | 2026-12-17 | Claude | resilience-testing, tlpt-tiber-lu |
+| DORA-65 | Information sharing within trusted communities, protecting confidentiality, GDPR and competition rules; authority notified on validation and cessation of membership | ✅ | DORA Art. 45 | 2026-12-17 | Claude | resilience-testing |
 
 ### Luxembourg / CSSF
 
@@ -235,7 +255,6 @@ This file replaces `OPEN-QUESTIONS.md`.
 
 | Priority | Action | Unlocks |
 |---|---|---|
-| 3 | Check 2024/1774 business-continuity articles | DORA-15 |
 | 4 | Store ITS 2025/302 (CELEX 32025R0302) and check fields 3.x, 4.x, glossary, 3.35 scope and 4.12 wording | DORA-40 … DORA-42, LU-24 |
 | 5 | Check Data Act Art. 30(5) export wording; check consolidated PSD2 for later amendments to Art. 95 | data-act, EU-09 |
 | 7 | Adopted 15 Dec 2026 (second reading); on OJ publication: store the PSR and PSD3 texts, verify EU-10, EU-11 and fix application dates; add Instant Payments Regulation 2024/886 for EU-12 | EU-07, EU-10 … EU-12 |
@@ -243,6 +262,7 @@ This file replaces `OPEN-QUESTIONS.md`.
 | 8 | Re-check bill 8476 status and amended text (committee report, adoption) | LU-09, LU-15 … LU-17 |
 | 10 | Confirm LU-19 (ECB TIBER-EU SSM guide for significant institutions) on ecb.europa.eu / bankingsupervision.europa.eu | LU-19 |
 | 9 | Replace the draft Art. 6 guidelines with the adopted version when published and re-check AI-14 … AI-18 | AI-13 … AI-18 |
+| 3 | Store RTS 2024/1773 (CELEX 32024R1773) and RTS 2025/532 (CELEX 32025R0532) with scripts/fetch-eu-texts.sh and check them word for word | DORA-55 … DORA-57 |
 
 ## Recheck schedule
 - **Volatile** (re-check monthly): PSD3/PSR status, CSSF circulars, Luxembourg NIS2 modalities, AI Act guidelines and harmonised standards.
