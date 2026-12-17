@@ -7,3 +7,4 @@ priority,action,unlocks
 10,Confirm LU-19 (ECB TIBER-EU SSM guide for significant institutions) on ecb.europa.eu / bankingsupervision.europa.eu,LU-19
 9,Replace the draft Art. 6 guidelines with the adopted version when published and re-check AI-14 … AI-18,AI-13 … AI-18
 3,Store RTS 2024/1773 (CELEX 32024R1773) and RTS 2025/532 (CELEX 32025R0532) with scripts/fetch-eu-texts.sh and check them word for word,DORA-55 … DORA-57
+12,"Check CSSF reuse terms; if allowed, store Circulars 22/806 (consolidated), 25/882, 25/883, 26/915 and the consolidated LFS (Art. 41) in texts/lu/ and re-check LU-28 … LU-32 word for word",LU-28 … LU-32

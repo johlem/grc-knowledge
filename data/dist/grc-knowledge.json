@@ -12,10 +12,10 @@
   "secondary": "🟠"
  },
  "summary": {
-  "claims": 186,
+  "claims": 191,
   "by_status": {
    "verified": 116,
-   "official": 43,
+   "official": 48,
    "secondary": 13,
    "verified-bill": 3,
    "verified-partly": 1,
@@ -2308,6 +2308,66 @@
    "by": "Claude",
    "used_in": "cra-overview",
    "status_label": "✅"
+  },
+  {
+   "id": "LU-28",
+   "section_id": "luxembourg-cssf",
+   "claim": "Circular 25/883 (9.4.2025, immediate effect): for DORA entities fully covered by 22/806, Part I still applies to non-ICT outsourcing and Part II (ICT) no longer applies; DORA entities covered only for ICT are removed from scope; non-DORA entities keep Parts I and II; Art. 125-1 UCITS ManCos keep 22/806 in full; cloud clauses duplicating DORA repealed",
+   "status": "official",
+   "corrected": "no",
+   "evidence": "Circular CSSF 25/883 points 3–4 — cssf.lu PDF (not stored)",
+   "checked": "2026-12-17",
+   "by": "Claude",
+   "used_in": "cssf-22-806, cssf-circulars",
+   "status_label": "🟡"
+  },
+  {
+   "id": "LU-29",
+   "section_id": "luxembourg-cssf",
+   "claim": "22/806: prior notification of critical or important outsourcing at least 3 months before it takes effect (1 month for a Luxembourg support PFS, Art. 29-1 to 29-6 LFS); late or non-conforming = not notified",
+   "status": "official",
+   "corrected": "no",
+   "evidence": "Circular CSSF 22/806 (as amended by 25/883 and 26/915) point 59 — cssf.lu PDF (not stored)",
+   "checked": "2026-12-17",
+   "by": "Claude",
+   "used_in": "cssf-22-806",
+   "status_label": "🟡"
+  },
+  {
+   "id": "LU-30",
+   "section_id": "luxembourg-cssf",
+   "claim": "25/882: DORA entities notify planned ICT arrangements supporting critical or important functions at least 3 months ahead (1 month for support PFS under Art. 29-3, 29-5, 29-6 LFS), on CSSF forms; register of information submitted yearly",
+   "status": "official",
+   "corrected": "no",
+   "evidence": "Circular CSSF 25/882 points 11–20 — cssf.lu PDF (not stored)",
+   "checked": "2026-12-17",
+   "by": "Claude",
+   "used_in": "cssf-22-806, ict-third-party-risk",
+   "status_label": "🟡"
+  },
+  {
+   "id": "LU-31",
+   "section_id": "luxembourg-cssf",
+   "claim": "25/882: access to data covered by professional secrecy must comply with Art. 41(2a) LFS; a provider without such access may access the data only under the supervision of a person in charge of ICT at the entity",
+   "status": "official",
+   "corrected": "no",
+   "evidence": "Circular CSSF 25/882 points 5, 7 — cssf.lu PDF (not stored)",
+   "checked": "2026-12-17",
+   "by": "Claude",
+   "used_in": "cssf-22-806",
+   "status_label": "🟡"
+  },
+  {
+   "id": "LU-32",
+   "section_id": "luxembourg-cssf",
+   "claim": "Art. 41 LFS: secrecy punished under Art. 458 Criminal Code; no secrecy toward Luxembourg providers supervised by CSSF/ECB/CAA and bound by criminal secrecy (2bis, 1st subpara.); other providers only if the client accepted the outsourcing, the type of information and the country, and the people with access are bound by law or a confidentiality agreement (2bis, 2nd subpara.)",
+   "status": "official",
+   "corrected": "no",
+   "evidence": "LFS Art. 41(1), (2bis) — CSSF consolidated version (page updated 11.7.2026), not stored",
+   "checked": "2026-12-17",
+   "by": "Claude",
+   "used_in": "cssf-22-806",
+   "status_label": "🟡"
   }
  ],
  "corrections": [
@@ -2429,6 +2489,11 @@
    "priority": "3",
    "action": "Store RTS 2024/1773 (CELEX 32024R1773) and RTS 2025/532 (CELEX 32025R0532) with scripts/fetch-eu-texts.sh and check them word for word",
    "unlocks": "DORA-55 … DORA-57"
+  },
+  {
+   "priority": "12",
+   "action": "Check CSSF reuse terms; if allowed, store Circulars 22/806 (consolidated), 25/882, 25/883, 26/915 and the consolidated LFS (Art. 41) in texts/lu/ and re-check LU-28 … LU-32 word for word",
+   "unlocks": "LU-28 … LU-32"
   }
  ],
  "catalogues": [

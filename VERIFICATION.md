@@ -135,6 +135,11 @@ This file replaces `OPEN-QUESTIONS.md`.
 | LU-15 | Bill 8476 still in committee after the Conseil d'État opinion of 10 July 2026; not adopted | 🟡 | Parliamentary dossier chd.lu (not stored); re-check | 2026-12-11 | research (Johnny) | ai-act-bill-8476 |
 | LU-16 | Notifying authorities: ILNAS/OLAS and CGPD; ALMPS for Annex I 11–12; CNPD notified body for law-enforcement/immigration/asylum systems | ✅ (bill) | Bill 8476 Art. 2, 6 | 2026-12-11 | Claude | ai-act-bill-8476 |
 | LU-17 | Bill fines: €35m/7 % (Art. 5), €15m/3 % (incl. deployers, Art. 50), €7.5m/1 % (misleading info); SMEs lower amount; CSSF/CAA collect their own | ✅ (bill) | Bill 8476 Art. 16 | 2026-12-11 | Claude | ai-act-bill-8476 |
+| LU-28 | Circular 25/883 (9.4.2025, immediate effect): for DORA entities fully covered by 22/806, Part I still applies to non-ICT outsourcing and Part II (ICT) no longer applies; DORA entities covered only for ICT are removed from scope; non-DORA entities keep Parts I and II; Art. 125-1 UCITS ManCos keep 22/806 in full; cloud clauses duplicating DORA repealed | 🟡 | Circular CSSF 25/883 points 3–4 — cssf.lu PDF (not stored) | 2026-12-17 | Claude | cssf-22-806, cssf-circulars |
+| LU-29 | 22/806: prior notification of critical or important outsourcing at least 3 months before it takes effect (1 month for a Luxembourg support PFS, Art. 29-1 to 29-6 LFS); late or non-conforming = not notified | 🟡 | Circular CSSF 22/806 (as amended by 25/883 and 26/915) point 59 — cssf.lu PDF (not stored) | 2026-12-17 | Claude | cssf-22-806 |
+| LU-30 | 25/882: DORA entities notify planned ICT arrangements supporting critical or important functions at least 3 months ahead (1 month for support PFS under Art. 29-3, 29-5, 29-6 LFS), on CSSF forms; register of information submitted yearly | 🟡 | Circular CSSF 25/882 points 11–20 — cssf.lu PDF (not stored) | 2026-12-17 | Claude | cssf-22-806, ict-third-party-risk |
+| LU-31 | 25/882: access to data covered by professional secrecy must comply with Art. 41(2a) LFS; a provider without such access may access the data only under the supervision of a person in charge of ICT at the entity | 🟡 | Circular CSSF 25/882 points 5, 7 — cssf.lu PDF (not stored) | 2026-12-17 | Claude | cssf-22-806 |
+| LU-32 | Art. 41 LFS: secrecy punished under Art. 458 Criminal Code; no secrecy toward Luxembourg providers supervised by CSSF/ECB/CAA and bound by criminal secrecy (2bis, 1st subpara.); other providers only if the client accepted the outsourcing, the type of information and the country, and the people with access are bound by law or a confidentiality agreement (2bis, 2nd subpara.) | 🟡 | LFS Art. 41(1), (2bis) — CSSF consolidated version (page updated 11.7.2026), not stored | 2026-12-17 | Claude | cssf-22-806 |
 
 ### NIS2 — Directive (EU) 2022/2555
 
@@ -282,6 +287,7 @@ This file replaces `OPEN-QUESTIONS.md`.
 | 10 | Confirm LU-19 (ECB TIBER-EU SSM guide for significant institutions) on ecb.europa.eu / bankingsupervision.europa.eu | LU-19 |
 | 9 | Replace the draft Art. 6 guidelines with the adopted version when published and re-check AI-14 … AI-18 | AI-13 … AI-18 |
 | 3 | Store RTS 2024/1773 (CELEX 32024R1773) and RTS 2025/532 (CELEX 32025R0532) with scripts/fetch-eu-texts.sh and check them word for word | DORA-55 … DORA-57 |
+| 12 | Check CSSF reuse terms; if allowed, store Circulars 22/806 (consolidated), 25/882, 25/883, 26/915 and the consolidated LFS (Art. 41) in texts/lu/ and re-check LU-28 … LU-32 word for word | LU-28 … LU-32 |
 
 ## Recheck schedule
 - **Volatile** (re-check monthly): PSD3/PSR status, CSSF circulars, Luxembourg NIS2 modalities, AI Act guidelines and harmonised standards.
