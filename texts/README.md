@@ -2,6 +2,8 @@
 
 Full official texts that may legally be redistributed, kept next to the notes for offline reading and diffs.
 
+Each PDF has a plain-text copy (`.txt`, same name) made by `python3 scripts/grc.py extract`, for searching and for the tools; it is the same text, under the same terms as the PDF. Fingerprints are kept in `data/texts-manifest.csv`, and a weekly job compares each text with its official source (`grc.py watch`).
+
 ## What goes here
 | Source | Allowed? | Why |
 |---|---|---|

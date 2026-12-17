@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<!-- SPDX-License-Identifier: Apache-2.0 — Copyright 2026 Johnny Lemarquis (JOHLEM) — see NOTICE -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>grc-knowledge — verified cyber law and GRC facts</title>
+<meta name="description" content="Claims register, key dates and cross-links for DORA, NIS2, GDPR, the AI Act, the CRA and Luxembourg rules, each traced to the official text.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <h1>grc-knowledge</h1>
+    <p class="lead">Cyber law and GRC facts — DORA, NIS2, GDPR, AI Act, CRA, Luxembourg — each claim traced to the official text, with its verification status.</p>
+    <p id="summary" class="summary" aria-live="polite">Loading…</p>
+    <nav aria-label="Sections">
+      <button class="tab active" data-tab="claims">Claims</button>
+      <button class="tab" data-tab="timeline">Key dates</button>
+      <button class="tab" data-tab="links">Cross-links</button>
+      <button class="tab" data-tab="open">Open items</button>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <section id="claims" class="panel">
+    <div class="filters">
+      <label>Search <input id="q" type="search" placeholder="e.g. 72 h, register, TLPT, Art. 28"></label>
+      <label>Topic <select id="section"><option value="">All topics</option></select></label>
+      <label>Status <select id="status"><option value="">All statuses</option></select></label>
+    </div>
+    <p id="count" class="muted"></p>
+    <div class="table-wrap"><table>
+      <thead><tr><th>ID</th><th>Claim</th><th>Status</th><th>Evidence</th><th>Checked</th></tr></thead>
+      <tbody id="rows"></tbody>
+    </table></div>
+    <details class="legend"><summary>What the statuses mean</summary>
+      <ul>
+        <li>✅ checked word for word against an official text stored in the repository</li>
+        <li>✅ (draft) / ✅ (bill) checked against a stored draft or bill (not adopted law)</li>
+        <li>🟡 official source, not stored or not re-read</li>
+        <li>🟠 secondary source, or not yet checked</li>
+        <li>❌ the original research was wrong and was corrected</li>
+      </ul>
+    </details>
+  </section>
+
+  <section id="timeline" class="panel" hidden>
+    <p>Add these dates to your calendar: <a href="data/grc-calendar.ics" download>grc-calendar.ics</a></p>
+    <ol id="dates" class="dates"></ol>
+  </section>
+
+  <section id="links" class="panel" hidden>
+    <p class="muted">How provisions of different texts relate (implements, parallel clocks, dependencies, limits).</p>
+    <div class="table-wrap"><table>
+      <thead><tr><th>From</th><th>Relation</th><th>To</th><th>Note</th><th>Claims</th></tr></thead>
+      <tbody id="linkrows"></tbody>
+    </table></div>
+  </section>
+
+  <section id="open" class="panel" hidden>
+    <p class="muted">Checks still to do, by priority.</p>
+    <div class="table-wrap"><table>
+      <thead><tr><th>Priority</th><th>Action</th><th>Unlocks</th></tr></thead>
+      <tbody id="openrows"></tbody>
+    </table></div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>Personal study notes, not legal advice. Always check the official, current text.</p>
+    <p>Data: <a href="https://github.com/johlem/grc-knowledge">github.com/johlem/grc-knowledge</a> — notes and data CC BY-SA 4.0, code Apache 2.0. Credit: <em>grc-knowledge by Johnny Lemarquis (JOHLEM)</em>.</p>
+    <p>An independent project by <a href="https://johlem.net">johlem.net</a></p>
+  </div>
+</footer>
+<script src="app.js"></script>
+</body>
+</html>

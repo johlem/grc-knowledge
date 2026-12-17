@@ -1,0 +1,164 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//johlem//grc-knowledge//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:grc-knowledge — regulatory dates
+BEGIN:VEVENT
+UID:742763a3861441e9@grc-knowledge
+DTSTAMP:20241017T000000Z
+DTSTART;VALUE=DATE:20241017
+DTEND;VALUE=DATE:20241018
+SUMMARY:NIS2 transposition deadline for Member States
+DESCRIPTION:NIS2 (EU) 2022/2555 — deadline. Claims: NIS2-01. https://gith
+ ub.com/johlem/grc-knowledge/blob/main/TIMELINE.md
+END:VEVENT
+BEGIN:VEVENT
+UID:bbda1dc70d71ab5a@grc-knowledge
+DTSTAMP:20250117T000000Z
+DTSTART;VALUE=DATE:20250117
+DTEND;VALUE=DATE:20250118
+SUMMARY:DORA applies
+DESCRIPTION:DORA (EU) 2022/2554 — application. Claims: DORA-01. https://g
+ ithub.com/johlem/grc-knowledge/blob/main/TIMELINE.md
+END:VEVENT
+BEGIN:VEVENT
+UID:0cb70916f536ff3d@grc-knowledge
+DTSTAMP:20250227T000000Z
+DTSTART;VALUE=DATE:20250227
+DTEND;VALUE=DATE:20250228
+SUMMARY:EUCC certification scheme applies
+DESCRIPTION:Impl. Reg. (EU) 2024/482 — application. Claims: EU-19. https:
+ //github.com/johlem/grc-knowledge/blob/main/TIMELINE.md
+END:VEVENT
+BEGIN:VEVENT
+UID:700d2510deaab2da@grc-knowledge
+DTSTAMP:20250520T000000Z
+DTSTART;VALUE=DATE:20250520
+DTEND;VALUE=DATE:20250521
+SUMMARY:Amended EBA ICT guidelines (EBA/GL/2025/02) apply
+DESCRIPTION:EBA/GL/2019/04 as amended — application. Claims: STD-06. http
+ s://github.com/johlem/grc-knowledge/blob/main/TIMELINE.md
+END:VEVENT
+BEGIN:VEVENT
+UID:5b277071c7b46278@grc-knowledge
+DTSTAMP:20250912T000000Z
+DTSTART;VALUE=DATE:20250912
+DTEND;VALUE=DATE:20250913
+SUMMARY:Data Act applies
+DESCRIPTION:Data Act (EU) 2023/2854 — application. Claims: EU-04. https:/
+ /github.com/johlem/grc-knowledge/blob/main/TIMELINE.md
+END:VEVENT
+BEGIN:VEVENT
+UID:0c561c83a622e02c@grc-knowledge
+DTSTAMP:20251031T000000Z
+DTSTART;VALUE=DATE:20251031
+DTEND;VALUE=DATE:20251101
+SUMMARY:ISO/IEC 27001:2013 certificates expired or withdrawn (end of transi
+ tion)
+DESCRIPTION:ISO/IEC 27001 — deadline. Claims: STD-11. https://github.com/
+ johlem/grc-knowledge/blob/main/TIMELINE.md
+END:VEVENT
+BEGIN:VEVENT
+UID:767fa868082ee86b@grc-knowledge
+DTSTAMP:20260331T000000Z
+DTSTART;VALUE=DATE:20260331
+DTEND;VALUE=DATE:20260401
+SUMMARY:End of the 2026 register-of-information filing window at the CSSF (
+ opened 11 February)
+DESCRIPTION:DORA / CSSF — deadline. Claims: LU-08. https://github.com/joh
+ lem/grc-knowledge/blob/main/TIMELINE.md
+END:VEVENT
+BEGIN:VEVENT
+UID:9c34e66ca634f800@grc-knowledge
+DTSTAMP:20260510T000000Z
+DTSTART;VALUE=DATE:20260510
+DTEND;VALUE=DATE:20260511
+SUMMARY:Luxembourg NIS2 law of 5 May 2026 in force
+DESCRIPTION:Loi du 5 mai 2026 — application. Claims: LU-01b. https://gith
+ ub.com/johlem/grc-knowledge/blob/main/TIMELINE.md
+END:VEVENT
+BEGIN:VEVENT
+UID:0c118babd5e17125@grc-knowledge
+DTSTAMP:20260611T000000Z
+DTSTART;VALUE=DATE:20260611
+DTEND;VALUE=DATE:20260612
+SUMMARY:CRA Chapter IV (conformity assessment bodies) applies
+DESCRIPTION:CRA (EU) 2024/2847 — application. Claims: CRA-01. https://git
+ hub.com/johlem/grc-knowledge/blob/main/TIMELINE.md
+END:VEVENT
+BEGIN:VEVENT
+UID:9db577f1678cf28a@grc-knowledge
+DTSTAMP:20260727T000000Z
+DTSTART;VALUE=DATE:20260727
+DTEND;VALUE=DATE:20260728
+SUMMARY:AI Act Art. 102–110 apply\; Digital Omnibus on AI in force
+DESCRIPTION:AI Act / Reg. (EU) 2026/1744 — application. Claims: AI-03\, A
+ I-25. https://github.com/johlem/grc-knowledge/blob/main/TIMELINE.md
+END:VEVENT
+BEGIN:VEVENT
+UID:6d120703e609e73e@grc-knowledge
+DTSTAMP:20260911T000000Z
+DTSTART;VALUE=DATE:20260911
+DTEND;VALUE=DATE:20260912
+SUMMARY:CRA Art. 14 reporting of actively exploited vulnerabilities and sev
+ ere incidents applies
+DESCRIPTION:CRA (EU) 2024/2847 — application. Claims: CRA-01\, CRA-02. ht
+ tps://github.com/johlem/grc-knowledge/blob/main/TIMELINE.md
+END:VEVENT
+BEGIN:VEVENT
+UID:c4176670a26b3a93@grc-knowledge
+DTSTAMP:20261202T000000Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:AI Act new prohibitions Art. 5(1)(ba)–(bb) apply\; legacy generat
+ ive AI systems must meet Art. 50(2)
+DESCRIPTION:AI Act as amended by 2026/1744 — application. Claims: AI-02\,
+  AI-29. https://github.com/johlem/grc-knowledge/blob/main/TIMELINE.md
+END:VEVENT
+BEGIN:VEVENT
+UID:63a1a84eb6360025@grc-knowledge
+DTSTAMP:20270112T000000Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:Data Act: switching charges prohibited (reduced charges allowed unt
+ il then)
+DESCRIPTION:Data Act (EU) 2023/2854 — deadline. Claims: EU-04. https://gi
+ thub.com/johlem/grc-knowledge/blob/main/TIMELINE.md
+END:VEVENT
+BEGIN:VEVENT
+UID:6133f2f4fc5aa051@grc-knowledge
+DTSTAMP:20271202T000000Z
+DTSTART;VALUE=DATE:20271202
+DTEND;VALUE=DATE:20271203
+SUMMARY:AI Act high-risk duties apply to Annex III systems
+DESCRIPTION:AI Act as amended by 2026/1744 — application. Claims: AI-01. 
+ https://github.com/johlem/grc-knowledge/blob/main/TIMELINE.md
+END:VEVENT
+BEGIN:VEVENT
+UID:a2d85a98393523c7@grc-knowledge
+DTSTAMP:20271211T000000Z
+DTSTART;VALUE=DATE:20271211
+DTEND;VALUE=DATE:20271212
+SUMMARY:CRA applies in full
+DESCRIPTION:CRA (EU) 2024/2847 — application. Claims: CRA-01. https://git
+ hub.com/johlem/grc-knowledge/blob/main/TIMELINE.md
+END:VEVENT
+BEGIN:VEVENT
+UID:f13c5a72e0882bfb@grc-knowledge
+DTSTAMP:20280802T000000Z
+DTSTART;VALUE=DATE:20280802
+DTEND;VALUE=DATE:20280803
+SUMMARY:AI Act high-risk duties apply to Annex I (product) systems
+DESCRIPTION:AI Act as amended by 2026/1744 — application. Claims: AI-01. 
+ https://github.com/johlem/grc-knowledge/blob/main/TIMELINE.md
+END:VEVENT
+BEGIN:VEVENT
+UID:db0f800758509102@grc-knowledge
+DTSTAMP:20300802T000000Z
+DTSTART;VALUE=DATE:20300802
+DTEND;VALUE=DATE:20300803
+SUMMARY:High-risk AI systems used by public authorities must comply
+DESCRIPTION:AI Act as amended by 2026/1744 — deadline. Claims: AI-29. htt
+ ps://github.com/johlem/grc-knowledge/blob/main/TIMELINE.md
+END:VEVENT
+END:VCALENDAR

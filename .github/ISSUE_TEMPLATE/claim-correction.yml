@@ -1,0 +1,44 @@
+name: Report a wrong or outdated claim
+description: A date, deadline, threshold, article number or authority that does not match the official text.
+title: "[correction] "
+labels: ["correction"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you. Corrections are the most useful contribution. Please point to the **official** text (EUR-Lex, Legilux, CSSF, ECB, ISO catalogue…), not a blog post.
+  - type: input
+    id: claim
+    attributes:
+      label: Claim id or note
+      description: The id from VERIFICATION.md (e.g. DORA-02) or the note's file name.
+      placeholder: DORA-02 / regulations/eu/dora/dora-overview.md
+    validations:
+      required: true
+  - type: textarea
+    id: says
+    attributes:
+      label: What the repository says
+    validations:
+      required: true
+  - type: textarea
+    id: official
+    attributes:
+      label: What the official text says
+      description: Quote the exact article / paragraph (short quote) and its version or date.
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Link to the official source
+      placeholder: https://eur-lex.europa.eu/…
+    validations:
+      required: true
+  - type: checkboxes
+    id: rights
+    attributes:
+      label: Licence
+      options:
+        - label: I agree that my contribution is published under the repository's licences (see CONTRIBUTING.md).
+          required: true

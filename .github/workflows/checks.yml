@@ -1,0 +1,25 @@
+# SPDX-License-Identifier: Apache-2.0
+# Runs the tests and validates the data on every push and pull request.
+name: checks
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Tests
+        run: python3 -m unittest discover -s scripts/tests
+      - name: Generated files are up to date
+        run: python3 scripts/grc.py build --check
+      - name: Data, links and text fingerprints
+        run: python3 scripts/grc.py check

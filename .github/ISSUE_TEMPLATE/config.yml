@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: How claims are checked
+    url: https://github.com/johlem/grc-knowledge/blob/main/VERIFICATION.md
+    about: Status codes, open items and the corrections log.

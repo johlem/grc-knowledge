@@ -1,6 +1,8 @@
 # grc-knowledge
 
-Cybersecurity law & GRC knowledge base: regulations, standards and compliance notes (DORA, NIS2, GDPR, AI Act, ISO 27001…).
+[![checks](https://github.com/johlem/grc-knowledge/actions/workflows/checks.yml/badge.svg)](https://github.com/johlem/grc-knowledge/actions/workflows/checks.yml)
+
+Cybersecurity law & GRC knowledge base: regulations, standards and compliance notes (DORA, NIS2, GDPR, AI Act, CRA, ISO 27001…).
 
 Companion repos: `blueteam-knowledge` · `redteam-knowledge`.
 
@@ -16,13 +18,16 @@ Companion repos: `blueteam-knowledge` · `redteam-knowledge`.
 | [`templates/`](templates/) | Note template and reusable GRC templates (e.g. AI system classification worksheet) |
 | [`tools/`](tools/) | Third-party GRC software (open-source and source-available) with licences and limits |
 | [`sources/`](sources/) | Index of official sources and reference documents |
-| [`texts/`](texts/) | Full official texts that may be redistributed (EU law from EUR-Lex, Luxembourg law from Legilux, ECB supervisory documents) |
+| [`texts/`](texts/) | Full official texts that may be redistributed (EU law from EUR-Lex, Luxembourg law from Legilux, ECB supervisory documents), each with a searchable `.txt` copy |
+| [`site/`](site/) | Small web page (GitHub Pages) to browse the claims, key dates, cross-links and open items |
 | [`data/`](data/) | The data behind the notes, editable without any tool: claims register, corrections, cross-links, catalogues of official texts, checked framework libraries. Format: [`data/SCHEMA.md`](data/SCHEMA.md) |
 | [`scripts/`](scripts/) | `grc.py` (build, check, report — no dependencies) and helper scripts (e.g. download EU texts) |
 | [`GLOSSARY.md`](GLOSSARY.md) | GRC and legal vocabulary |
 | [`VERIFICATION.md`](VERIFICATION.md) | Claims register: what was checked against official texts, open items, corrections log (generated from `data/`) |
+| [`TIMELINE.md`](TIMELINE.md) | Key application dates and deadlines, backed by claims; also as a calendar file [`data/dist/grc-calendar.ics`](data/dist/grc-calendar.ics) (generated) |
+| [`CHANGELOG.md`](CHANGELOG.md) | What changed, version by version |
 
-**Start here:** [How the instruments fit together for a Luxembourg bank](mappings/luxembourg-bank-regulatory-landscape.md) · [Incident reporting cheat sheet](mappings/incident-reporting-dora-nis2-gdpr-ai-act.md) · [Audit checklists](checklists/audit-checklists-luxembourg-bank.md)
+**Start here:** [How the instruments fit together for a Luxembourg bank](mappings/luxembourg-bank-regulatory-landscape.md) · [Incident reporting cheat sheet](mappings/incident-reporting-dora-nis2-gdpr-ai-act.md) · [Audit checklists](checklists/audit-checklists-luxembourg-bank.md) · [DORA third-party risk](regulations/eu/dora/dora-ict-third-party-risk.md) · [Key dates](TIMELINE.md)
 
 ## Conventions
 
@@ -51,10 +56,15 @@ python3 scripts/grc.py build                # regenerate VERIFICATION.md and dat
 python3 scripts/grc.py check                # validate the data: ids, statuses, dates, evidence paths, cross-links
 python3 scripts/grc.py check --libraries    # also compare each imported framework library word for word with the official text
 python3 scripts/grc.py report               # status of every note and of the claims register, stale reviews
+python3 scripts/grc.py extract              # after adding or replacing a PDF in texts/: .txt copy, article index, fingerprints
+python3 scripts/grc.py article dora 28      # print one article of a stored text
+python3 scripts/grc.py watch                # compare stored texts with their official source (network, pdftotext)
 python3 -m unittest discover -s scripts/tests   # tests of the tool
 ```
 
-`data/dist/grc-knowledge.json` bundles the claims, corrections, cross-links, catalogues and library checks in one file for other tools, such as the CyberRamen GRC hub.
+GitHub Actions run the tests and `check` on every push, publish the browsable page in `site/` to GitHub Pages, and run `watch` every Monday (a failed run means an official text changed). One-time setup for the page: *Settings → Pages → Source: GitHub Actions*.
+
+`data/dist/grc-knowledge.json` bundles the claims, corrections, cross-links, catalogues, library checks and key dates in one file for other tools, such as the CyberRamen GRC hub. How to cite: [`CITATION.cff`](CITATION.cff).
 
 ## Disclaimer
 

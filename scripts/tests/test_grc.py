@@ -126,5 +126,43 @@ class OfficialArticles(unittest.TestCase):
         self.assertIsNone(grc.article_in_official_text({"id": "y", "official_text": "texts/eu/y"}, "23"))
 
 
+class Texts(unittest.TestCase):
+    TEXT = "Preamble\nArticle 1\nSubject\ntext one\nArticle 2\nScope\ntext two\nArt. 3.\nFrench style\nArt. 1er.\n"
+
+    def test_index_and_article(self):
+        idx = grc.index_articles(self.TEXT)
+        self.assertEqual(idx["1"], [2, 10])
+        self.assertEqual(idx["3"], [8])
+        self.assertEqual(grc.article_text(self.TEXT, "2"), "Article 2\nScope\ntext two\n")
+        self.assertIsNone(grc.article_text(self.TEXT, "9"))
+
+    def test_source_url_from_celex(self):
+        tmp = tempfile.mkdtemp()
+        try:
+            with open(os.path.join(tmp, "SOURCE.md"), "w", encoding="utf-8") as fh:
+                fh.write("- CELEX: `32022R2554`\n")
+            open(os.path.join(tmp, "dora.pdf"), "wb").close()
+            self.assertEqual(grc.source_url(os.path.join(tmp, "dora.pdf")),
+                             "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX:32022R2554")
+        finally:
+            shutil.rmtree(tmp)
+
+
+class Calendar(unittest.TestCase):
+    def test_ics_lines_are_folded(self):
+        line = grc.ics_fold("DESCRIPTION:" + "é" * 100)
+        for part in line.split("\r\n"):
+            self.assertLessEqual(len(part.encode("utf-8")), 75)
+
+    def test_real_calendar_is_valid(self):
+        d = grc.load_all()
+        rep = grc.Report()
+        grc.check_data(d, rep, max_age=100000)
+        self.assertFalse([e for e in rep.errors if e.startswith("deadlines")])
+        ics = grc.render_ics(d)
+        self.assertTrue(ics.startswith("BEGIN:VCALENDAR\r\n") and ics.endswith("END:VCALENDAR\r\n"))
+        self.assertEqual(ics.count("BEGIN:VEVENT"), len(d["deadlines"]))
+
+
 if __name__ == "__main__":
     unittest.main()

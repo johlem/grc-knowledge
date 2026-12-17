@@ -1,0 +1,25 @@
+# SPDX-License-Identifier: Apache-2.0
+# Every Monday, download each stored official text again and compare it with the copy in texts/.
+# A failed run means at least one text changed at the source: read it, update texts/ and the notes.
+name: watch official sources
+
+on:
+  schedule:
+    - cron: "17 6 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  watch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install pdftotext
+        run: sudo apt-get update && sudo apt-get install -y poppler-utils
+      - name: Compare stored texts with their official source
+        run: python3 scripts/grc.py watch

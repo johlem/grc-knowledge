@@ -9,6 +9,11 @@
   python3 scripts/grc.py check --libraries  also check each imported library word for word against its
                                             official text and write data/checks/library-checks.csv
   python3 scripts/grc.py report [--max-age N]  status of every note and of the claims register
+  python3 scripts/grc.py extract            turn every PDF in texts/ into a .txt next to it, index its articles
+                                            and record SHA-256 fingerprints in data/texts-manifest.csv (needs pdftotext)
+  python3 scripts/grc.py article dora 28    print one article of a stored text (from the .txt files)
+  python3 scripts/grc.py watch              download each stored text again from its official source and report
+                                            any text that changed (needs network and pdftotext)
 
 Run from anywhere inside the repository. Exit code 1 when errors are found.
 The data format is described in data/SCHEMA.md.
@@ -38,7 +43,13 @@ P = {
     "library_checks": os.path.join(DATA, "checks", "library-checks.csv"),
     "export": os.path.join(DATA, "dist", "grc-knowledge.json"),
     "verification_md": os.path.join(ROOT, "VERIFICATION.md"),
+    "deadlines": os.path.join(DATA, "calendar", "deadlines.csv"),
+    "timeline_md": os.path.join(ROOT, "TIMELINE.md"),
+    "ics": os.path.join(DATA, "dist", "grc-calendar.ics"),
+    "manifest": os.path.join(DATA, "texts-manifest.csv"),
+    "texts_index": os.path.join(DATA, "texts-index.json"),
 }
+TEXTS = os.path.join(ROOT, "texts")
 
 STATUS = {
     "verified": "✅",
@@ -56,7 +67,10 @@ COLUMNS = {
     "open_items": ["priority", "action", "unlocks"],
     "catalogues": ["id", "name", "official_text", "imported_library", "scope_note"],
     "links": ["id", "from", "to", "relation", "claims", "note"],
+    "deadlines": ["date", "event", "instrument", "kind", "claims"],
 }
+MANIFEST_COLUMNS = ["pdf", "sha256", "bytes", "txt", "txt_sha256", "source_url"]
+KINDS = {"application", "deadline", "transition", "proposal"}
 RELATIONS = {"implements", "parallel", "depends-on", "limits", "see-also"}
 RE_CLAIM = re.compile(r"^[A-Z0-9]+-\d+[a-z]?$")
 RE_SLUG = re.compile(r"^[a-z0-9][a-z0-9-]*$")
@@ -166,21 +180,73 @@ def render_export(d):
         "catalogues": d["catalogues"],
         "links": [dict(l, claims=[x for x in l["claims"].split(";") if x]) for l in d["links"]],
         "library_checks": library_summary(),
+        "deadlines": [dict(x, claims=[c for c in x["claims"].split(";") if c]) for x in sorted(d["deadlines"], key=lambda r: r["date"])],
     }
     return json.dumps(payload, ensure_ascii=False, indent=1) + "\n"
 
 
+def render_timeline(d):
+    claims = {c["id"]: c for c in d["claims"]}
+    out = ["# Timeline", "", GENERATED_NOTE.replace("data/claims/*.csv", "data/calendar/deadlines.csv"), "",
+           "Key application dates and deadlines, each backed by the claims register (status as in `VERIFICATION.md`).",
+           "Calendar file for any agenda app: [`data/dist/grc-calendar.ics`](data/dist/grc-calendar.ics).", ""]
+    year = None
+    for x in sorted(d["deadlines"], key=lambda r: r["date"]):
+        if x["date"][:4] != year:
+            year = x["date"][:4]
+            out += ["", f"## {year}", "", "| Date | What | Instrument | Kind | Evidence |", "|---|---|---|---|---|"]
+        ev = ", ".join(f"{cid} {status_label(claims[cid])}" for cid in x["claims"].split(";") if cid in claims)
+        out.append(md_row([x["date"], x["event"], x["instrument"], x["kind"], ev]))
+    return "\n".join(out).replace("\n\n\n", "\n\n") + "\n"
+
+
+def ics_escape(text):
+    return text.replace("\\", "\\\\").replace(";", "\\;").replace(",", "\\,").replace("\n", "\\n")
+
+
+def ics_fold(line):
+    raw = line.encode("utf-8")
+    if len(raw) <= 75:
+        return line
+    parts, cur = [], b""
+    for ch in line:
+        b = ch.encode("utf-8")
+        if len(cur) + len(b) > (75 if not parts else 74):
+            parts.append(cur.decode("utf-8"))
+            cur = b""
+        cur += b
+    parts.append(cur.decode("utf-8"))
+    return "\r\n ".join(parts)
+
+
+def render_ics(d):
+    import hashlib
+    lines = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//johlem//grc-knowledge//EN", "CALSCALE:GREGORIAN",
+             "X-WR-CALNAME:grc-knowledge — regulatory dates"]
+    for x in sorted(d["deadlines"], key=lambda r: r["date"]):
+        day = x["date"].replace("-", "")
+        nxt = (dt.date.fromisoformat(x["date"]) + dt.timedelta(days=1)).strftime("%Y%m%d")
+        uid = hashlib.sha1((x["date"] + x["event"]).encode("utf-8")).hexdigest()[:16] + "@grc-knowledge"
+        desc = f"{x['instrument']} — {x['kind']}. Claims: {x['claims'].replace(';', ', ')}. https://github.com/johlem/grc-knowledge/blob/main/TIMELINE.md"
+        lines += ["BEGIN:VEVENT", f"UID:{uid}", f"DTSTAMP:{day}T000000Z", f"DTSTART;VALUE=DATE:{day}",
+                  f"DTEND;VALUE=DATE:{nxt}", ics_fold("SUMMARY:" + ics_escape(x["event"])),
+                  ics_fold("DESCRIPTION:" + ics_escape(desc)), "END:VEVENT"]
+    lines.append("END:VCALENDAR")
+    return "\r\n".join(lines) + "\r\n"
+
+
 def cmd_build(args):
     d = load_all()
-    targets = {P["verification_md"]: render_verification(d), P["export"]: render_export(d)}
+    targets = {P["verification_md"]: render_verification(d), P["export"]: render_export(d),
+               P["timeline_md"]: render_timeline(d), P["ics"]: render_ics(d)}
     stale = []
     for path, content in targets.items():
-        current = open(path, encoding="utf-8").read() if os.path.exists(path) else None
+        current = open(path, encoding="utf-8", newline="").read() if os.path.exists(path) else None
         if current != content:
             stale.append(rel(path))
             if not args.check:
                 os.makedirs(os.path.dirname(path), exist_ok=True)
-                with open(path, "w", encoding="utf-8", newline="\n") as fh:
+                with open(path, "w", encoding="utf-8", newline="" if path == P["ics"] else "\n") as fh:
                     fh.write(content)
     if args.check:
         if stale:
@@ -249,6 +315,18 @@ def check_data(d, rep, max_age):
     for c in d["claims"]:
         if c["corrected"] == "yes" and c["id"] not in corrected_logged:
             rep.warn(f"claims {c['id']}: marked corrected but not in corrections.csv")
+    for x in d.get("deadlines", []):
+        where = f"deadlines {x['date']} {x['event'][:40]}"
+        if not parse_date(x["date"]):
+            rep.error(f"{where}: date must be YYYY-MM-DD")
+        if x["kind"] not in KINDS:
+            rep.error(f"{where}: unknown kind '{x['kind']}' (allowed: {', '.join(sorted(KINDS))})")
+        ids = [c for c in x["claims"].split(";") if c]
+        if not ids:
+            rep.error(f"{where}: at least one supporting claim is required")
+        for cid in ids:
+            if cid not in claim_ids:
+                rep.error(f"{where}: unknown claim {cid}")
     for o in d["open_items"]:
         if not o["priority"].isdigit():
             rep.error(f"open-items: priority must be a number ('{o['action'][:40]}…')")
@@ -330,7 +408,7 @@ def official_articles(cat):
     if cat["id"] not in _ARTICLES:
         try:
             text = official_text(cat["official_text"])
-            _ARTICLES[cat["id"]] = set(re.findall(r"(?m)^\s*(?:Article|Art\.)\s+(\d+[a-z]?)\s*$", text))
+            _ARTICLES[cat["id"]] = set(index_articles(text))
         except (FileNotFoundError, subprocess.CalledProcessError, OSError):
             _ARTICLES[cat["id"]] = None
     return _ARTICLES[cat["id"]]
@@ -359,6 +437,8 @@ def normalise(text):
 def official_text(folder):
     pdfs = sorted(f for f in os.listdir(os.path.join(ROOT, folder)) if f.lower().endswith(".pdf"))
     txts = sorted(f for f in os.listdir(os.path.join(ROOT, folder)) if f.lower().endswith(".txt"))
+    if pdfs and pdfs[0][:-4] + ".txt" in txts:          # text extracted by `grc.py extract`
+        txts = [pdfs[0][:-4] + ".txt"]
     if txts:
         with open(os.path.join(ROOT, folder, txts[0]), encoding="utf-8") as fh:
             return fh.read()
@@ -439,9 +519,11 @@ def cmd_check(args):
     if args.libraries:
         run_library_checks(d, rep, args.verbose)
     # generated files must be current
-    expected = {P["verification_md"]: render_verification(d), P["export"]: render_export(d)}
+    check_manifest(rep)
+    expected = {P["verification_md"]: render_verification(d), P["export"]: render_export(d),
+                P["timeline_md"]: render_timeline(d), P["ics"]: render_ics(d)}
     for path, content in expected.items():
-        if not os.path.exists(path) or open(path, encoding="utf-8").read() != content:
+        if not os.path.exists(path) or open(path, encoding="utf-8", newline="").read() != content:
             msg = f"{rel(path)} is out of date: run python3 scripts/grc.py build"
             # fresh library results always change the export: that is expected, not an error
             (rep.warn if args.libraries and path == P["export"] else rep.error)(msg)
@@ -496,6 +578,178 @@ def cmd_report(args):
     return 0
 
 
+# ------------------------------------------------------- texts: extract, index, fingerprints, watch
+
+RE_HEADING = re.compile(r"^\s*(?:Article|Art\.|Artikel)\s+(\d+[a-z]?(?:-\d+)?)(?:er)?\.?\s*$")
+
+
+def sha256_file(path):
+    import hashlib
+    h = hashlib.sha256()
+    with open(path, "rb") as fh:
+        for chunk in iter(lambda: fh.read(1 << 16), b""):
+            h.update(chunk)
+    return h.hexdigest()
+
+
+def stored_pdfs():
+    out = []
+    for base, dirs, files in os.walk(TEXTS):
+        dirs.sort()
+        out += [os.path.join(base, f) for f in sorted(files) if f.lower().endswith(".pdf")]
+    return out
+
+
+def pdf_to_text(path):
+    if not shutil.which("pdftotext"):
+        raise FileNotFoundError("pdftotext not installed (package poppler-utils)")
+    return subprocess.run(["pdftotext", "-enc", "UTF-8", path, "-"], capture_output=True, text=True, check=True).stdout
+
+
+def index_articles(text):
+    """{article: [line numbers]} for every heading line such as 'Article 23' (1-based)."""
+    idx = {}
+    for i, line in enumerate(text.splitlines(), 1):
+        m = RE_HEADING.match(line)
+        if m:
+            idx.setdefault(m.group(1), []).append(i)
+    return idx
+
+
+def source_url(pdf_path):
+    """Official download URL of a stored PDF, read from the SOURCE.md next to it (CELEX → EUR-Lex PDF)."""
+    folder = os.path.dirname(pdf_path)
+    src = os.path.join(folder, "SOURCE.md")
+    if not os.path.exists(src):
+        return ""
+    text = open(src, encoding="utf-8").read()
+    if len([f for f in os.listdir(folder) if f.lower().endswith(".pdf")]) != 1:
+        urls = [u for u in re.findall(r"https?://[^\s)>`]+", text) if os.path.basename(pdf_path) in u]
+        return urls[0] if urls else ""
+    m = re.search(r"CELEX:?\s*`?([0-9A-Z]{9,}(?:-\d{8})?)`?", text)
+    if m:
+        return f"https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX:{m.group(1)}"
+    pdf_urls = [u for u in re.findall(r"https?://[^\s)>`]+", text) if u.lower().endswith(".pdf")]
+    return pdf_urls[0] if pdf_urls else ""
+
+
+def read_manifest():
+    if not os.path.exists(P["manifest"]):
+        return []
+    with open(P["manifest"], encoding="utf-8", newline="") as fh:
+        return list(csv.DictReader(fh))
+
+
+def cmd_extract(args):
+    rows, index = [], {}
+    for pdf in stored_pdfs():
+        txt = pdf[:-4] + ".txt"
+        text = pdf_to_text(pdf)
+        with open(txt, "w", encoding="utf-8", newline="\n") as fh:
+            fh.write(text)
+        index[rel(pdf)] = index_articles(text)
+        rows.append({"pdf": rel(pdf), "sha256": sha256_file(pdf), "bytes": str(os.path.getsize(pdf)),
+                     "txt": rel(txt), "txt_sha256": sha256_file(txt), "source_url": source_url(pdf)})
+        print(f"  {rel(pdf)}  ({len(index[rel(pdf)])} articles)")
+    with open(P["manifest"], "w", encoding="utf-8", newline="") as fh:
+        w = csv.DictWriter(fh, fieldnames=MANIFEST_COLUMNS, lineterminator="\n")
+        w.writeheader()
+        w.writerows(rows)
+    with open(P["texts_index"], "w", encoding="utf-8", newline="\n") as fh:
+        json.dump(index, fh, ensure_ascii=False, indent=1, sort_keys=True)
+        fh.write("\n")
+    print(f"Written: {rel(P['manifest'])}, {rel(P['texts_index'])} and {len(rows)} .txt files")
+    return 0
+
+
+def check_manifest(rep):
+    rows = read_manifest()
+    if not rows:
+        rep.warn("data/texts-manifest.csv missing: run python3 scripts/grc.py extract")
+        return
+    known = {r["pdf"]: r for r in rows}
+    for pdf in stored_pdfs():
+        r = known.pop(rel(pdf), None)
+        if r is None:
+            rep.error(f"texts: {rel(pdf)} is not in the manifest: run python3 scripts/grc.py extract")
+        elif sha256_file(pdf) != r["sha256"]:
+            rep.error(f"texts: {rel(pdf)} changed since its fingerprint was recorded: check it, then run extract")
+        elif not os.path.exists(os.path.join(ROOT, r["txt"])) or sha256_file(os.path.join(ROOT, r["txt"])) != r["txt_sha256"]:
+            rep.error(f"texts: {r['txt']} missing or edited by hand: run python3 scripts/grc.py extract")
+    for gone in known:
+        rep.error(f"texts: {gone} is in the manifest but not in texts/: run python3 scripts/grc.py extract")
+
+
+def article_text(text, article):
+    lines = text.splitlines()
+    starts = index_articles(text).get(article)
+    if not starts:
+        return None
+    start = starts[0]
+    end = len(lines)
+    for i in range(start, len(lines)):
+        m = RE_HEADING.match(lines[i])
+        if m and m.group(1) != article:
+            end = i
+            break
+    return "\n".join(lines[start - 1:end]).rstrip() + "\n"
+
+
+def cmd_article(args):
+    cats = {c["id"]: c for c in read_csv("catalogues")}
+    cat = cats.get(args.catalogue)
+    if not cat:
+        print(f"Unknown catalogue '{args.catalogue}'. Known: {', '.join(sorted(cats))}")
+        return 1
+    try:
+        text = official_text(cat["official_text"])
+    except (FileNotFoundError, subprocess.CalledProcessError) as exc:
+        print(exc)
+        return 1
+    out = article_text(text, args.article)
+    if out is None:
+        print(f"Article {args.article} not found in {cat['official_text']}")
+        return 1
+    print(f"# {cat['name']} — Article {args.article}  ({cat['official_text']})\n")
+    print(out, end="")
+    return 0
+
+
+def cmd_watch(args):
+    import tempfile
+    import urllib.request
+    rows = [r for r in read_manifest() if r["source_url"]]
+    if not rows:
+        print("Nothing to watch: run python3 scripts/grc.py extract first (no source URLs found).")
+        return 1
+    changed, failed = [], []
+    for r in rows:
+        try:
+            req = urllib.request.Request(r["source_url"], headers={"User-Agent": "grc-knowledge-watch (+https://github.com/johlem/grc-knowledge)"})
+            with urllib.request.urlopen(req, timeout=args.timeout) as resp:
+                data = resp.read()
+            if not data.startswith(b"%PDF"):
+                raise ValueError("not a PDF")
+            with tempfile.NamedTemporaryFile(suffix=".pdf", delete=False) as tmp:
+                tmp.write(data)
+            try:
+                fresh = normalise(pdf_to_text(tmp.name))
+            finally:
+                os.unlink(tmp.name)
+            stored = normalise(open(os.path.join(ROOT, r["txt"]), encoding="utf-8").read())
+            same = fresh == stored
+            print(f"{'same   ' if same else 'CHANGED'}  {r['pdf']}")
+            if not same:
+                changed.append(r["pdf"])
+        except Exception as exc:  # network errors are reported, not fatal
+            print(f"ERROR    {r['pdf']}: {exc}")
+            failed.append(r["pdf"])
+    print(f"\n{len(rows)} checked, {len(changed)} changed, {len(failed)} could not be checked")
+    if changed:
+        print("Changed texts: read the new official version, update texts/ and the notes, then run extract.")
+    return 1 if changed else 0
+
+
 # ---------------------------------------------------------------- main
 
 def main(argv=None):
@@ -509,8 +763,15 @@ def main(argv=None):
     c.add_argument("--verbose", action="store_true", help="list every library requirement that does not match")
     r = sub.add_parser("report", help="status of notes and claims")
     r.add_argument("--max-age", type=int, default=180, help="flag notes reviewed more than N days ago (default 180)")
+    sub.add_parser("extract", help="extract stored PDFs to .txt, index articles, record fingerprints")
+    a = sub.add_parser("article", help="print one article of a stored text")
+    a.add_argument("catalogue", help="catalogue id from data/catalogues.csv, e.g. dora")
+    a.add_argument("article", help="article number, e.g. 28")
+    w = sub.add_parser("watch", help="compare stored texts with their official source (network)")
+    w.add_argument("--timeout", type=int, default=60)
     args = ap.parse_args(argv)
-    return {"build": cmd_build, "check": cmd_check, "report": cmd_report}[args.cmd](args)
+    return {"build": cmd_build, "check": cmd_check, "report": cmd_report, "extract": cmd_extract,
+            "article": cmd_article, "watch": cmd_watch}[args.cmd](args)
 
 
 if __name__ == "__main__":

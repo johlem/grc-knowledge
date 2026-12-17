@@ -1,0 +1,4 @@
+# Calendar files must keep CRLF line endings (RFC 5545)
+*.ics -text
+# Extracted official texts: plain text, LF
+texts/**/*.txt text eol=lf

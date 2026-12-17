@@ -1,0 +1,48 @@
+# SPDX-License-Identifier: Apache-2.0
+# Publishes the browsable site (site/ + data/dist) to GitHub Pages.
+# One-time setup: Settings → Pages → Build and deployment → Source: "GitHub Actions".
+name: pages
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Check the data before publishing
+        run: python3 scripts/grc.py build --check && python3 scripts/grc.py check
+      - name: Assemble the site
+        run: |
+          mkdir -p _site/data
+          cp site/* _site/
+          cp data/dist/grc-knowledge.json data/dist/grc-calendar.ics _site/data/
+          cp LICENSE LICENSE-CC-BY-SA-4.0 NOTICE _site/
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
